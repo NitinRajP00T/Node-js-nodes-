@@ -1,0 +1,27 @@
+
+6.12 Relationships and Data Modeling
+281. How does MongoDB represent relationships between documents?
+282. What is embedded document modeling?
+283. What is referencing in MongoDB?
+284. What is the difference between embedding and referencing?
+285. When should you embed documents?
+286. When should you reference documents?
+287. What are one-to-one relationships?
+288. How do you model one-to-one relationships?
+289. What are one-to-many relationships?
+290. How do you model one-to-many relationships?
+291. What are many-to-many relationships?
+292. How do you model many-to-many relationships?
+293. What is denormalization?
+294. What is normalization?
+295. What are the advantages of denormalization?
+296. What are the disadvantages of denormalization?
+297. What is the subset pattern?
+298. What is the bucket pattern?
+299. What is the attribute pattern?
+300. What is the computed pattern?
+301. What is the extended reference pattern?
+302. What is the polymorphic pattern?
+303. What is the document versioning pattern?
+304. How do you avoid unbounded document growth?
+305. How do you model a high-volume order management system?

@@ -1,0 +1,34 @@
+
+13.9 End-to-End Testing and Automation
+Subtopics
+1. End-to-End Testing Fundamentals
+2. E2E Testing vs Integration Testing
+3. Playwright
+4. Cypress
+5. Browser Automation
+6. API Workflow Testing
+7. Authentication Workflow Testing
+8. Registration Workflow
+9. Login Workflow
+10. Order Processing Workflow
+11. Test Environment Configuration
+12. Test Fixtures
+13. Test Data Cleanup
+14. Parallel Testing
+15. Continuous Testing
+Interview Questions
+171. What is end-to-end testing?
+172. What is the difference between E2E and integration testing?
+173. What is Playwright?
+174. What is Cypress?
+175. What is the difference between Playwright and Cypress?
+176. Can Playwright be used for API testing?
+177. How do you test a complete user registration workflow?
+178. How do you test a login workflow?
+179. How do you test an order-processing workflow?
+180. What are test fixtures?
+181. How do you manage test environments?
+182. What is parallel testing?
+183. How do you prevent test data conflicts during parallel execution?
+184. What is continuous testing?
+185. How do you integrate automated tests into a CI/CD pipeline?

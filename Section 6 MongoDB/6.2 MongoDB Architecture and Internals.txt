@@ -1,0 +1,22 @@
+
+6.2 MongoDB Architecture and Internals
+31. Explain the internal architecture of MongoDB.
+32. What are the major components of MongoDB architecture?
+33. What is the role of the MongoDB server?
+34. What is the MongoDB storage engine?
+35. What is WiredTiger?
+36. What are the responsibilities of the storage engine?
+37. What is the MongoDB query engine?
+38. What happens internally when a MongoDB query executes?
+39. How does MongoDB store documents on disk?
+40. What is a data file in MongoDB?
+41. What is a journal file?
+42. What is journaling in MongoDB?
+43. Why is journaling important?
+44. What is the WiredTiger cache?
+45. How does MongoDB manage memory?
+46. What is the role of the MongoDB connection handler?
+47. How does MongoDB handle concurrent client connections?
+48. What is the role of the MongoDB query planner?
+49. What is the role of the execution engine?
+50. What is the difference between logical and physical database storage?

@@ -1,0 +1,50 @@
+
+
+10.7 Distributed Systems and Backend Scalability
+Subtopics
+1. Distributed Systems Fundamentals
+2. Monolithic vs Microservices Architecture
+3. Service Communication
+4. Synchronous Communication
+5. Asynchronous Communication
+6. Message Queues
+7. RabbitMQ
+8. Kafka Fundamentals
+9. Redis in Distributed Systems
+10. Distributed Caching
+11. Distributed Locks
+12. Race Conditions
+13. Idempotency
+14. Retry Mechanism
+15. Exponential Backoff
+16. Circuit Breaker Pattern
+17. Service Discovery
+18. Event-Driven Architecture
+19. CAP Theorem
+20. Consistency and Availability
+Interview Questions
+126. What is a distributed system?
+127. What are the challenges of distributed systems?
+128. What is the difference between monolithic and microservices architecture?
+129. What is synchronous communication?
+130. What is asynchronous communication?
+131. What is a message queue?
+132. What is RabbitMQ?
+133. What is Apache Kafka?
+134. What is the difference between RabbitMQ and Kafka?
+135. How does Redis help in distributed systems?
+136. What is distributed caching?
+137. What is a distributed lock?
+138. What is a race condition?
+139. What is idempotency?
+140. Why is idempotency important in payment APIs?
+141. What is a retry mechanism?
+142. What is exponential backoff?
+143. What is the circuit breaker pattern?
+144. What is service discovery?
+145. What is event-driven architecture?
+146. What is the CAP theorem?
+147. Explain consistency, availability, and partition tolerance.
+148. What happens when a service becomes unavailable?
+149. How do you prevent cascading failures?
+150. How do you design a scalable backend system?

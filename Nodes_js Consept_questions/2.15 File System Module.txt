@@ -1,0 +1,25 @@
+
+2.15 File System Module
+1. What is the Node.js File System module?
+2. What is the fs module?
+3. What is the difference between fs and fs/promises?
+4. What is fs.readFile()?
+5. What is fs.readFileSync()?
+6. What is fs.writeFile()?
+7. What is fs.appendFile()?
+8. What is fs.unlink()?
+9. What is fs.mkdir()?
+10. What is fs.rmdir()?
+11. What is fs.readdir()?
+12. What is fs.stat()?
+13. What is fs.access()?
+14. What is fs.rename()?
+15. What is fs.createReadStream()?
+16. What is fs.createWriteStream()?
+17. What is the difference between writeFile() and createWriteStream()?
+18. How do you handle file-system errors?
+19. How do you check whether a file exists?
+20. How do you upload and store files using Node.js?
+21. How do you handle large file uploads?
+22. How do you read a file line by line?
+23. How do you avoid blocking the Event Loop during file operations?

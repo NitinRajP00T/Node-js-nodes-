@@ -1,0 +1,27 @@
+
+6.11 Aggregation Operators and Expressions
+256. What are aggregation expressions?
+257. What is the $sum accumulator?
+258. What is the $avg accumulator?
+259. What is the $min accumulator?
+260. What is the $max accumulator?
+261. What is the $first accumulator?
+262. What is the $last accumulator?
+263. What is the $push accumulator?
+264. What is the $addToSet accumulator?
+265. What is the $count accumulator?
+266. What is the $stdDevPop accumulator?
+267. What is the $stdDevSamp accumulator?
+268. What is the $cond expression?
+269. What is the $ifNull expression?
+270. What is the $switch expression?
+271. What is the $concat expression?
+272. What is the $toString expression?
+273. What is the $toInt expression?
+274. What is the $toDate expression?
+275. What is the $dateToString expression?
+276. What is the $arrayElemAt expression?
+277. What is the $filter expression?
+278. What is the $map expression?
+279. What is the $reduce expression?
+280. What is the difference between $map and $filter?

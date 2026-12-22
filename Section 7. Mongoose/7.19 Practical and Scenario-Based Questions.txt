@@ -1,0 +1,106 @@
+7.19 – Mongoose with Express.js Integration
+Next Section
+ Questions Only
+
+
+Question List
+Basic Interview Questions
+1. How do you integrate Mongoose with Express.js?
+2. Why do we use Mongoose in an Express application?
+3. How do you connect MongoDB with an Express server?
+4. What is the purpose of mongoose.connect()?
+5. Where should you establish the MongoDB connection in an Express application?
+6. What is the difference between connecting MongoDB before and after starting the Express server?
+7. How do you create a Mongoose model and use it inside an Express route?
+8. How do you perform CRUD operations using Express and Mongoose?
+9. What is the purpose of req.body in database operations?
+10. What is the purpose of express.json()?
+11. How do you create a POST API using Mongoose?
+12. How do you retrieve documents using Express and Mongoose?
+13. How do you retrieve a document by its ID?
+14. How do you update a document through an Express API?
+15. How do you delete a document through an Express API?
+16. What is the difference between req.params, req.query, and req.body?
+17. How do you pass MongoDB ObjectIds through Express route parameters?
+18. How do you return Mongoose query results using res.json()?
+19. What HTTP status codes are commonly used in Mongoose CRUD APIs?
+20. How do you handle a document-not-found scenario in Express?
+Intermediate Interview Questions
+21. How do you organize Mongoose models in an Express project?
+22. What is the MVC architecture in an Express and Mongoose application?
+23. What is the responsibility of the controller layer?
+24. What is the responsibility of the service layer?
+25. What is the responsibility of the model layer?
+26. What is the difference between controllers and services?
+27. Why should database logic be separated from route handlers?
+28. How do you implement reusable CRUD controllers?
+29. How do you implement centralized error handling for Mongoose APIs?
+30. How do you handle asynchronous Mongoose operations in Express?
+31. What is an async error wrapper?
+32. How do you validate request data before saving it to MongoDB?
+33. What is the difference between Express validation and Mongoose validation?
+34. How do you handle Mongoose ValidationError in an Express API?
+35. How do you handle duplicate key errors in Express?
+36. How do you handle invalid ObjectId errors?
+37. What is the purpose of next(err)?
+38. How do you implement pagination in an Express API using Mongoose?
+39. How do you implement filtering and sorting using query parameters?
+40. How do you implement search functionality using Mongoose?
+41. How do you implement population in an Express API?
+42. How do you implement authentication using Express and Mongoose?
+43. How do you implement JWT-based authentication with Mongoose?
+44. How do you implement role-based authorization?
+45. How do you protect database routes using Express middleware?
+Advanced Interview Questions
+46. How do you implement transactions in an Express application using Mongoose?
+47. How do you manage MongoDB connections in a production Express application?
+48. How do you handle database disconnections without crashing the application?
+49. How do you implement graceful shutdown for Express and Mongoose?
+50. How do you prevent duplicate API requests from creating duplicate documents?
+51. How do you implement idempotency in database-related APIs?
+52. How do you optimize Express APIs that use multiple Mongoose queries?
+53. How do you implement Redis caching with Express and Mongoose?
+54. How do you handle cache invalidation after database updates?
+55. How do you prevent NoSQL injection in Express and Mongoose?
+56. How do you prevent mass assignment vulnerabilities in CRUD APIs?
+57. How do you implement soft deletion through Express routes?
+58. How do you implement file uploads with MongoDB metadata using Mongoose?
+59. How do you implement an audit logging system for database operations?
+60. How do you handle concurrent updates through Express APIs?
+61. How do you implement multi-tenant architecture using Express and Mongoose?
+62. How do you handle multiple MongoDB connections in an Express application?
+63. How do you implement reusable database services?
+64. How do you manage Mongoose models in a large-scale Express project?
+65. How do you design a production-ready Express and Mongoose architecture?
+Practical / Scenario-Based Questions
+66. A user submits a registration form. How would you validate and save the user using Express and Mongoose?
+67. A user tries to register with an existing email. How would you handle the duplicate key error?
+68. An API returns all documents and becomes slow as the collection grows. How would you optimize it?
+69. An update API allows users to modify their role. How would you prevent this?
+70. An API returns a document belonging to another user. How would you fix the authorization issue?
+71. Your Express server starts before MongoDB is connected. How would you handle this?
+72. Multiple API requests try to update the same document simultaneously. How would you handle concurrency?
+73. Your application performs multiple database operations that must succeed together. How would you implement a transaction?
+74. Your API frequently queries the same data. How would you implement caching?
+75. How would you implement a complete authentication system using Express and Mongoose?
+76. How would you design a product management API with filtering, sorting, and pagination?
+77. How would you design an order management API with multiple related collections?
+78. How would you handle database errors consistently across all controllers?
+79. How would you prevent unauthorized users from deleting records?
+80. How would you structure an Express and Mongoose application for multiple developers?
+Output-Based / Coding Questions
+81. Predict the response of an Express API when a Mongoose validation error occurs.
+82. Predict the result when findById() receives an invalid ObjectId.
+83. Identify the problem in an API that directly passes req.body to Model.create().
+84. Write an Express API to create a user using Mongoose.
+85. Write an API to retrieve all users with pagination.
+86. Write an API to retrieve a user by ID with proper error handling.
+87. Write an API to update a user using findByIdAndUpdate().
+88. Write an API to delete a user with proper status codes.
+89. Implement centralized error-handling middleware for Mongoose errors.
+90. Create an async wrapper for Express controllers.
+91. Implement search, filtering, and sorting using Mongoose query methods.
+92. Implement JWT authentication using Express and Mongoose.
+93. Implement role-based authorization for admin-only routes.
+94. Implement a transaction involving User and Order collections.
+95. Build a reusable service and controller structure for Mongoose CRUD operations.

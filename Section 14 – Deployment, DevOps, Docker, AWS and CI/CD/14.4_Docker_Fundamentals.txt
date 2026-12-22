@@ -1,0 +1,31 @@
+
+14.4 Docker Fundamentals
+Subtopics
+- Containerization fundamentals
+- Docker architecture
+- Docker images and containers
+- Dockerfile instructions
+- Docker commands
+- Docker volumes
+- Container lifecycle
+Interview Questions
+61. What is Docker?
+62. What problem does Docker solve?
+63. What is containerization?
+64. What is the difference between a virtual machine and a Docker container?
+65. What is Docker Engine?
+66. Explain Docker architecture.
+67. What is a Docker image?
+68. What is a Docker container?
+69. What is the difference between a Docker image and a container?
+70. What is Docker Hub?
+71. What is a Dockerfile?
+72. What is the purpose of the FROM instruction?
+73. What is the difference between RUN and CMD?
+74. What is the difference between CMD and ENTRYPOINT?
+75. What are WORKDIR, COPY and ADD?
+76. What is the purpose of EXPOSE?
+77. What is the purpose of .dockerignore?
+78. How do you build a Docker image?
+79. How do you create and run a Docker container?
+80. How do you stop, remove and inspect a Docker container?

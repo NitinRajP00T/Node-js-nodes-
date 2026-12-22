@@ -1,0 +1,27 @@
+
+6.16 Sharding and Horizontal Scaling
+376. What is sharding in MongoDB?
+377. Why is sharding required?
+378. What is horizontal scaling?
+379. What is vertical scaling?
+380. What is the difference between replication and sharding?
+381. What is a shard?
+382. What is a shard key?
+383. What is a chunk?
+384. What is a balancer?
+385. What is a config server?
+386. What is a query router?
+387. What is mongos?
+388. What is a hashed shard key?
+389. What is a ranged shard key?
+390. What is the difference between hashed and ranged sharding?
+391. What is a targeted query?
+392. What is a scatter-gather query?
+393. What makes a good shard key?
+394. What are the disadvantages of a poor shard key?
+395. What is a hot shard?
+396. What is chunk migration?
+397. How does MongoDB distribute data across shards?
+398. What happens when a shard becomes unavailable?
+399. How does sharding affect query performance?
+400. When should you choose sharding for a production application?

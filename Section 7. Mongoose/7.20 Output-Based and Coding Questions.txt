@@ -1,0 +1,106 @@
+7.20 – Mongoose Real-World Projects and Architecture
+Next Section
+ Questions Only
+
+
+Question List
+Basic Interview Questions
+1. How is Mongoose used in real-world Node.js applications?
+2. How do you design a database for a real-world project?
+3. How do you identify entities and relationships before creating schemas?
+4. How do you decide how many collections an application needs?
+5. What is database schema planning?
+6. How do you organize models in a large Node.js project?
+7. What is the role of Mongoose models in project architecture?
+8. How do you create reusable database operations?
+9. How do you maintain consistency across multiple Mongoose models?
+10. How do you manage relationships between different collections?
+11. How do you handle common fields such as createdAt and updatedAt?
+12. How do you implement soft deletion in a real-world application?
+13. How do you implement pagination in production APIs?
+14. How do you manage database indexes in production?
+15. How do you handle database migrations when schema requirements change?
+Intermediate Interview Questions
+16. How would you design a user authentication database?
+17. How would you design a role-based access control system?
+18. How would you design an e-commerce database using Mongoose?
+19. How would you design product categories and subcategories?
+20. How would you manage product inventory using Mongoose?
+21. How would you design an order management system?
+22. How would you manage order status transitions?
+23. How would you design a payment transaction schema?
+24. How would you maintain order history?
+25. How would you design a shopping cart schema?
+26. How would you design a review and rating system?
+27. How would you design a notification system?
+28. How would you design a real-time chat application database?
+29. How would you store chat messages efficiently?
+30. How would you design a blog application with users, posts, and comments?
+31. How would you design a social media application with followers and following?
+32. How would you implement likes and comments efficiently?
+33. How would you design a booking and reservation system?
+34. How would you prevent double booking in a reservation application?
+35. How would you design a learning management system using Mongoose?
+36. How would you store courses, lessons, and student progress?
+37. How would you design a task management application?
+38. How would you design an employee management system?
+39. How would you design a multi-tenant SaaS application?
+40. How would you implement audit history across multiple collections?
+Advanced Architecture Questions
+41. What is the repository pattern in a Node.js and Mongoose application?
+42. What is the service layer pattern?
+43. What is the difference between repository, service, and controller layers?
+44. How do you implement dependency injection for database services?
+45. How do you implement a modular monolith using Express and Mongoose?
+46. How do you organize Mongoose models in a microservices architecture?
+47. Should multiple microservices share the same MongoDB collection?
+48. How do you maintain data consistency across microservices?
+49. What is eventual consistency?
+50. How do you implement event-driven database operations?
+51. How do you integrate RabbitMQ with Mongoose-based applications?
+52. How do you implement Redis caching in a large application?
+53. How do you handle cache invalidation across multiple services?
+54. How do you implement database transactions across multiple collections?
+55. What are the limitations of MongoDB transactions?
+56. How do you design a scalable read-heavy database architecture?
+57. How do you design a scalable write-heavy database architecture?
+58. How do you handle database connection pooling across multiple services?
+59. How do you implement database monitoring and query profiling?
+60. How do you manage database backups and recovery?
+61. How do you implement database versioning and schema evolution?
+62. How do you handle backward compatibility during schema changes?
+63. How do you implement data archiving for old records?
+64. How do you handle large collections containing millions of documents?
+65. How do you design a fault-tolerant Mongoose-based application?
+Practical / Scenario-Based Questions
+66. Design a complete authentication and authorization system using Mongoose.
+67. Design an e-commerce backend with Users, Products, Cart, Orders, and Payments collections.
+68. Design a fleet management backend with Vehicles, Drivers, Trips, and GPS tracking collections.
+69. Design a real-time chat backend with Conversations, Participants, and Messages collections.
+70. Design a notification service that handles millions of notifications.
+71. Design an inventory management system that prevents overselling.
+72. Design a payment system that prevents duplicate transactions.
+73. Design a booking system that prevents concurrent reservations.
+74. Design a social media backend that supports millions of users.
+75. Design a task management application with teams, projects, and tasks.
+76. Design a multi-tenant application where each company can access only its own data.
+77. Design an audit logging system that tracks changes made to important documents.
+78. Design a reporting system using aggregation pipelines.
+79. Design a scalable API that retrieves millions of records using cursor pagination.
+80. Design a database architecture for a high-traffic production application.
+Coding / Project-Based Questions
+81. Build a complete User CRUD module using Express and Mongoose.
+82. Build an authentication module with registration, login, logout, and refresh tokens.
+83. Build a role-based authorization system using Mongoose.
+84. Build an e-commerce Product and Category module.
+85. Build an Order module with embedded order items.
+86. Implement inventory deduction using MongoDB transactions.
+87. Build a notification module with read and unread status.
+88. Build a chat message persistence module using Mongoose.
+89. Implement a reusable pagination and filtering utility.
+90. Implement a reusable Mongoose soft-delete plugin.
+91. Build a Redis caching layer for frequently accessed Mongoose queries.
+92. Implement audit logging using Mongoose middleware.
+93. Build a multi-tenant database connection architecture.
+94. Implement a transaction-based money transfer between two accounts.
+95. Build a complete production-style backend using Express, Mongoose, Redis, JWT, and centralized error handling.

@@ -1,0 +1,113 @@
+8.3 – MongoDB Query Operators and Filtering
+Next Subsection
+ Questions Only
+
+Subtopics
+1. Query Operators Fundamentals
+2. Comparison Operators
+3. Logical Operators
+4. Element Query Operators
+5. Evaluation Operators
+6. Array Query Operators
+7. Embedded Document Queries
+8. Regular Expression Queries
+9. Null and Missing Field Queries
+10. Query Filtering Optimization
+11. Complex Query Combinations
+12. Practical Query Scenarios
+Interview Question List
+Basic Interview Questions
+1. What are query operators in MongoDB?
+2. What is the purpose of query filtering?
+3. What are comparison operators in MongoDB?
+4. What is the purpose of $eq?
+5. What is the purpose of $ne?
+6. What is the difference between $gt and $gte?
+7. What is the difference between $lt and $lte?
+8. What is the purpose of $in?
+9. What is the purpose of $nin?
+10. What are logical operators in MongoDB?
+11. What is the purpose of $and?
+12. What is the purpose of $or?
+13. What is the purpose of $nor?
+14. What is the purpose of $not?
+15. What is the difference between $and and $or?
+16. What is the purpose of $exists?
+17. What is the purpose of $type?
+18. How do you query documents where a field is null?
+19. How do you find documents where a field does not exist?
+20. What is the difference between a null field and a missing field?
+Intermediate Interview Questions
+21. What are array query operators in MongoDB?
+22. What is the purpose of $all?
+23. What is the purpose of $elemMatch?
+24. What is the difference between $all and $in?
+25. What is the difference between $elemMatch and dot notation?
+26. How do you query documents containing a specific array element?
+27. How do you query an array containing multiple values?
+28. How do you query an array based on element conditions?
+29. How do you filter embedded documents?
+30. How do you query nested fields using dot notation?
+31. How do you filter documents using multiple conditions?
+32. What is the purpose of $regex?
+33. How do you perform case-insensitive searches?
+34. What are regular expression options in MongoDB?
+35. What is the purpose of $expr?
+36. What is the purpose of $mod?
+37. What is the purpose of $regexMatch?
+38. What is the difference between $expr and normal query conditions?
+39. What is the purpose of $jsonSchema?
+40. How do you combine comparison and logical operators?
+Advanced Interview Questions
+41. What are evaluation query operators?
+42. What is the difference between query operators and aggregation expressions?
+43. How does $expr compare two fields within the same document?
+44. What is the purpose of $text?
+45. What is a text index?
+46. What is the difference between $text and $regex search?
+47. How does MongoDB perform geospatial queries?
+48. What is the purpose of $geoWithin?
+49. What is the purpose of $near?
+50. What is the difference between $near and $geoWithin?
+51. What is the purpose of $bitsAllSet?
+52. What is the purpose of $bitsAnySet?
+53. How does MongoDB handle queries on nested arrays?
+54. How do indexes improve query filtering?
+55. What is the impact of using $regex on query performance?
+56. Why can $nin and $ne be less efficient than equality queries?
+57. How do you analyze a complex query using explain()?
+58. What is index selectivity in query filtering?
+59. What is a covered query?
+60. How do you optimize queries involving multiple conditions?
+Practical / Scenario-Based Questions
+61. How would you find users whose age is greater than 25?
+62. How would you find products priced between ₹500 and ₹2,000?
+63. How would you retrieve users whose roles are either admin or manager?
+64. How would you find users whose email field is missing?
+65. How would you retrieve products that contain all specified tags?
+66. How would you find orders containing a particular product?
+67. How would you filter orders where an embedded item's quantity is greater than 5?
+68. How would you search usernames without considering letter case?
+69. How would you find documents where two numeric fields satisfy a comparison?
+70. How would you find users who are not in a given list of IDs?
+71. How would you search products using multiple optional filters?
+72. How would you implement a dynamic filtering API?
+73. How would you filter documents using nested array conditions?
+74. How would you optimize a search API with multiple query operators?
+75. How would you troubleshoot a complex MongoDB filter that returns unexpected results?
+Output-Based / Coding Questions
+76. Predict the result of a query using $in and $nin.
+77. Predict the result of a query combining $and and $or.
+78. Predict the result of a query using $exists: true.
+79. Predict the result of a query using $ne: null.
+80. Predict the result of a query using $elemMatch.
+81. Write a query to find employees earning more than ₹30,000.
+82. Write a query to find products within a price range.
+83. Write a query to find users matching multiple roles.
+84. Write a query to find documents where a field is missing.
+85. Write a query to find documents where a field is null.
+86. Write a query to search names using case-insensitive regex.
+87. Write a query to filter nested document fields.
+88. Write a query to find arrays containing all specified values.
+89. Write a query using $expr to compare two fields.
+90. Write a complex query combining comparison, logical, and array operators.

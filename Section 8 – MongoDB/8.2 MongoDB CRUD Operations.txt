@@ -1,0 +1,108 @@
+8.2 MongoDB CRUD Operations
+Subtopics:
+1. Insert Operations
+2. Read Operations
+3. Update Operations
+4. Delete Operations
+5. Query Filters
+6. Projection
+7. Sorting and Limiting
+8. Upsert Operations
+9. Atomic Update Operators
+10. CRUD Error Handling
+Interview Question List
+Basic Questions
+1. What are CRUD operations in MongoDB?
+2. What is the difference between insertOne() and insertMany()?
+3. How do you insert a document into a collection?
+4. How do you insert multiple documents?
+5. What is the difference between find() and findOne()?
+6. How do you retrieve a document using _id?
+7. What is the purpose of findById() in MongoDB?
+8. What is the difference between updateOne() and updateMany()?
+9. What is the difference between replaceOne() and updateOne()?
+10. What is the difference between deleteOne() and deleteMany()?
+11. What is the purpose of drop()?
+12. What is the purpose of countDocuments()?
+13. What is the purpose of distinct()?
+14. What is the purpose of sort()?
+15. What is the purpose of limit()?
+Intermediate Questions
+16. What is a query filter in MongoDB?
+17. What are comparison query operators?
+18. What is the difference between $eq and $ne?
+19. What is the difference between $gt, $gte, $lt, and $lte?
+20. What is the purpose of $in and $nin?
+21. What are logical query operators?
+22. What is the difference between $and, $or, $nor, and $not?
+23. What is the purpose of $exists?
+24. What is the purpose of $type?
+25. What is the purpose of $regex?
+26. What is projection in MongoDB?
+27. What is the difference between inclusion and exclusion projection?
+28. Why can't we normally mix inclusion and exclusion in projection?
+29. How do you retrieve only selected fields?
+30. How do you sort documents in ascending and descending order?
+31. How do you implement pagination using skip() and limit()?
+32. What is the difference between skip() and limit()?
+33. What is an upsert operation?
+34. What is the purpose of { upsert: true }?
+35. What is the difference between findOneAndUpdate() and updateOne()?
+Advanced Questions
+36. What are MongoDB update operators?
+37. What is the difference between $set and $unset?
+38. What is the purpose of $inc?
+39. What is the purpose of $push and $pull?
+40. What is the difference between $addToSet and $push?
+41. What is the purpose of $pop?
+42. What is the purpose of $rename?
+43. What is the purpose of $currentDate?
+44. What is the positional $ operator?
+45. What are $[] and $[identifier] operators?
+46. What is the difference between atomic updates and normal updates?
+47. What is the returnDocument option in findOneAndUpdate()?
+48. What is the difference between matchedCount and modifiedCount?
+49. What is the difference between upsertedCount and deletedCount?
+50. What is bulk CRUD execution in MongoDB?
+51. What is the difference between ordered and unordered bulk operations?
+52. What happens when one operation fails in an ordered bulk write?
+53. What is the purpose of bulkWrite()?
+54. How do you handle duplicate key errors during insertion?
+55. How do you optimize CRUD operations for large collections?
+Practical / Scenario-Based Questions
+56. How would you implement user registration using MongoDB CRUD operations?
+57. How would you prevent duplicate email registration?
+58. How would you update only the user's name without modifying other fields?
+59. How would you delete inactive users from a collection?
+60. How would you retrieve the five most recently created users?
+61. How would you implement search functionality using multiple filters?
+62. How would you retrieve products within a specific price range?
+63. How would you update an item inside an array of embedded documents?
+64. How would you add a product to a user's wishlist without duplicates?
+65. How would you increment a product's stock quantity?
+66. How would you implement bulk status updates?
+67. How would you implement pagination for thousands of records?
+68. How would you update a document only if its current status matches a condition?
+69. How would you prevent concurrent updates from overwriting each other?
+70. How would you design an efficient CRUD API for an e-commerce application?
+Output-Based / Coding Questions
+71. Predict the result of insertOne() when a duplicate _id is inserted.
+72. Predict the result of findOne() when no matching document exists.
+73. Predict the output of $inc when the field does not exist.
+74. Predict the result of $addToSet when the value already exists.
+75. Predict the result of $push when the same value is inserted twice.
+76. Write a query to insert one user.
+77. Write a query to insert multiple products.
+78. Write a query to find users older than 25.
+79. Write a query to retrieve users whose age is between 20 and 30.
+80. Write a query to retrieve users with selected fields only.
+81. Write a query to update one user's email.
+82. Write a query to increment product stock by 10.
+83. Write a query to remove a field using $unset.
+84. Write a query to add an item to an array using $push.
+85. Write a query to remove an item from an array using $pull.
+86. Write a query to update an array element using the positional operator.
+87. Write a query using upsert.
+88. Write a query to retrieve the top five expensive products.
+89. Write a query to delete all inactive users.
+90. Write a bulkWrite operation containing insert, update, and delete operations.

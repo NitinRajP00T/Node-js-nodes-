@@ -1,0 +1,155 @@
+7.11 – Mongoose Aggregation Pipeline
+Next section
+ Questions only
+
+
+File name: 7.11 Mongoose Aggregation Pipeline.txt
+7.11.1 – Aggregation Fundamentals
+1. What is aggregation in MongoDB?
+2. Why do we use aggregation pipelines?
+3. What is an aggregation pipeline?
+4. How does an aggregation pipeline work internally?
+5. What is the difference between find() and aggregate()?
+6. What is the difference between aggregation and Mongoose queries?
+7. What is the purpose of Model.aggregate()?
+8. How do you execute an aggregation pipeline using Mongoose?
+9. What is a pipeline stage?
+10. Can an aggregation pipeline contain multiple stages?
+11. Does the order of aggregation stages matter?
+12. What is the difference between aggregation and MapReduce?
+13. What type of data does an aggregation pipeline return?
+14. Are aggregation results automatically converted into Mongoose documents?
+15. How do you handle errors during aggregation execution?
+7.11.2 – Filtering and Projection Stages
+16. What is the $match stage?
+17. Why should $match generally be placed early in a pipeline?
+18. What is the $project stage?
+19. How do you include specific fields using $project?
+20. How do you exclude fields using $project?
+21. How do you create calculated fields using $project?
+22. What is the difference between select() and $project?
+23. What is the difference between find() filtering and $match?
+24. How do you filter documents using multiple conditions in $match?
+25. How do you rename fields using $project?
+26. How do you remove unnecessary fields from aggregation results?
+27. How do you create a computed field using an aggregation expression?
+28. How do you filter documents based on a calculated field?
+29. Can $match use comparison and logical operators?
+30. How do you optimize filtering in aggregation pipelines?
+7.11.3 – Sorting, Grouping and Limiting
+31. What is the $sort stage?
+32. How do you sort aggregation results in ascending order?
+33. How do you sort aggregation results in descending order?
+34. What is the $group stage?
+35. What is the purpose of _id inside $group?
+36. How do you group documents by a specific field?
+37. How do you calculate the total count using $group?
+38. What is the $sum accumulator?
+39. What is the $avg accumulator?
+40. What is the $min accumulator?
+41. What is the $max accumulator?
+42. What is the $first accumulator?
+43. What is the $last accumulator?
+44. What is the $push accumulator?
+45. What is the $addToSet accumulator?
+46. What is the difference between $push and $addToSet?
+47. What is the $limit stage?
+48. What is the $skip stage?
+49. How do you implement pagination using aggregation?
+50. How do you retrieve the top five highest-selling products using aggregation?
+7.11.4 – Array and Document Transformation Stages
+51. What is the $unwind stage?
+52. Why do we use $unwind?
+53. What happens when $unwind processes an empty array?
+54. What is the purpose of preserveNullAndEmptyArrays?
+55. How do you unwind an array containing embedded documents?
+56. What is the $addFields stage?
+57. What is the difference between $addFields and $project?
+58. What is the $set stage?
+59. What is the $unset stage?
+60. What is the $replaceRoot stage?
+61. What is the $replaceWith stage?
+62. What is the difference between $replaceRoot and $replaceWith?
+63. How do you flatten nested document structures?
+64. How do you transform an array into individual documents?
+65. How do you add calculated fields to aggregation results?
+7.11.5 – Lookup and Advanced Joins
+66. What is the $lookup stage?
+67. Why do we use $lookup?
+68. How does $lookup perform joins between collections?
+69. What is the difference between $lookup and Mongoose populate()?
+70. What is a left outer join in MongoDB?
+71. What are localField and foreignField in $lookup?
+72. What is the purpose of as in $lookup?
+73. How do you join users and orders using $lookup?
+74. How do you join multiple collections in one pipeline?
+75. What is pipeline-based $lookup?
+76. What is the purpose of the let option in $lookup?
+77. How do you use $expr inside $lookup?
+78. How do you perform nested lookups?
+79. How do you filter joined documents after $lookup?
+80. How do you avoid unnecessary data retrieval during lookup operations?
+7.11.6 – Conditional and Arithmetic Operators
+81. What is the $cond operator?
+82. What is the $ifNull operator?
+83. What is the $switch operator?
+84. What is the $concat operator?
+85. What is the $toString operator?
+86. What is the $toInt operator?
+87. What is the $toDouble operator?
+88. What is the $multiply operator?
+89. What is the $divide operator?
+90. What is the $subtract operator?
+91. What is the $add operator?
+92. What is the $round operator?
+93. What is the $dateToString operator?
+94. How do you calculate the total price of an order?
+95. How do you calculate discounts and final prices using aggregation expressions?
+7.11.7 – Advanced Aggregation Stages
+96. What is the $count stage?
+97. What is the $facet stage?
+98. Why do we use $facet?
+99. What is the $bucket stage?
+100. What is the $bucketAuto stage?
+101. What is the $sortByCount stage?
+102. What is the $sample stage?
+103. What is the $merge stage?
+104. What is the $out stage?
+105. What is the difference between $merge and $out?
+106. What is the $unionWith stage?
+107. What is the $setWindowFields stage?
+108. What are window functions in MongoDB aggregation?
+109. What is the $graphLookup stage?
+110. What is the purpose of $geoNear?
+7.11.8 – Aggregation Performance and Optimization
+111. How do indexes improve aggregation performance?
+112. Which aggregation stages can use indexes?
+113. Why should $match be placed before $group when possible?
+114. How does $sort affect aggregation performance?
+115. What is aggregation pipeline optimization?
+116. What is stage coalescence in aggregation?
+117. What is the aggregation memory limit?
+118. What happens when an aggregation stage exceeds its memory limit?
+119. What is the purpose of allowDiskUse?
+120. How do you analyze aggregation performance using explain()?
+121. What is the difference between indexed sorting and in-memory sorting?
+122. How do you optimize an aggregation involving multiple $lookup stages?
+123. How do you reduce unnecessary $unwind operations?
+124. How do you handle large aggregation result sets?
+125. How do you optimize aggregation pipelines for production applications?
+7.11.9 – Practical Aggregation Scenarios
+126. How would you calculate total revenue from all orders?
+127. How would you find the top five best-selling products?
+128. How would you calculate monthly sales?
+129. How would you find the average order value?
+130. How would you count orders grouped by status?
+131. How would you find the highest-spending customers?
+132. How would you generate a sales report grouped by category?
+133. How would you calculate total revenue for each product?
+134. How would you retrieve users along with their order history?
+135. How would you calculate daily, weekly and monthly revenue?
+136. How would you implement search, filtering, sorting and pagination using aggregation?
+137. How would you generate a dashboard with multiple statistics using $facet?
+138. How would you find customers who have never placed an order?
+139. How would you calculate the total quantity sold for each product?
+140. How would you design an optimized reporting API using MongoDB aggregation?

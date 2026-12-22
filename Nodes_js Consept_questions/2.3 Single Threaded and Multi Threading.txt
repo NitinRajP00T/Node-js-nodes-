@@ -1,0 +1,24 @@
+2.3 Single-Threaded and Multithreading Concepts
+1. Is Node.js single-threaded?
+2. What does single-threaded mean in Node.js?
+3. Does Node.js execute everything on a single thread?
+4. What is the main thread in Node.js?
+5. What is the JavaScript execution thread?
+6. What is multithreading?
+7. What is concurrency?
+8. What is parallel execution?
+9. What is the difference between concurrency and parallelism?
+10. How does Node.js handle multiple requests using one main thread?
+11. Can Node.js execute multiple operations simultaneously?
+12. How does Node.js perform non-blocking operations?
+13. What happens when one request takes a long time to execute?
+14. Can one request block other requests in Node.js?
+15. What is CPU-bound work?
+16. What is I/O-bound work?
+17. What is the difference between CPU-bound and I/O-bound operations?
+18. Why is Node.js suitable for I/O-intensive applications?
+19. Why can Node.js struggle with CPU-intensive operations?
+20. How can CPU-intensive operations be handled in Node.js?
+21. Can Node.js use multiple CPU cores?
+22. What are the ways to achieve parallelism in Node.js?
+23. What is the difference between single-threaded execution and single-threaded architecture?

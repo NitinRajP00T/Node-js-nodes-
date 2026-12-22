@@ -1,0 +1,27 @@
+
+2.20 Practical and Scenario-Based Node.js Questions
+1. Your Node.js API is responding slowly. How would you investigate the issue?
+2. Your server stops responding when a large file is uploaded. What could be the reason?
+3. Your application has high CPU utilization. How would you debug it?
+4. Your application memory keeps increasing. How would you identify the cause?
+5. One API request takes 10 seconds. Will other requests be blocked?
+6. What happens when you execute a synchronous database or file operation inside an API handler?
+7. How would you process a CSV file containing 10 million records?
+8. How would you handle 10,000 simultaneous client connections?
+9. Your API performs CPU-intensive image processing. How would you handle it?
+10. Your application needs to utilize all available CPU cores. What would you implement?
+11. A worker thread crashes while processing a task. How would you handle it?
+12. The libuv Thread Pool is fully occupied. What problems can occur?
+13. Your Event Loop is blocked by a long-running function. How would you fix it?
+14. A Promise callback executes before a timer callback. Why?
+15. Why does process.nextTick() sometimes execute before Promise callbacks?
+16. Why can recursive process.nextTick() calls cause starvation?
+17. You need to execute a large number of asynchronous tasks with a concurrency limit. How would you implement it?
+18. You need to stream a 5 GB file to a client. How would you design it?
+19. You need to communicate between multiple Node.js processes. What would you use?
+20. Your EventEmitter has thousands of listeners. What could go wrong?
+21. Your application is using more memory than expected after handling many requests. What would you investigate?
+22. Your server must shut down without losing ongoing requests. How would you implement graceful shutdown?
+23. Your application must restart automatically after a crash. What would you use?
+24. How would you design a background processing mechanism using Worker Threads?
+25. How would you choose between Worker Threads, Cluster and Child Processes?

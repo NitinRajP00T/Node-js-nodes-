@@ -1,0 +1,32 @@
+
+6.10 Aggregation Framework
+226. What is the MongoDB Aggregation Framework?
+227. Why do we use aggregation?
+228. What is an aggregation pipeline?
+229. What is an aggregation stage?
+230. How does data flow through an aggregation pipeline?
+231. What is the $match stage?
+232. What is the $project stage?
+233. What is the $group stage?
+234. What is the $sort stage?
+235. What is the $limit stage?
+236. What is the $skip stage?
+237. What is the $count stage?
+238. What is the $unwind stage?
+239. What is the $lookup stage?
+240. What is the $addFields stage?
+241. What is the $set stage?
+242. What is the $unset stage?
+243. What is the $replaceRoot stage?
+244. What is the $replaceWith stage?
+245. What is the $facet stage?
+246. What is the $bucket stage?
+247. What is the $bucketAuto stage?
+248. What is the $sortByCount stage?
+249. What is the $merge stage?
+250. What is the $out stage?
+251. What is the difference between $match and $project?
+252. What is the difference between $addFields and $project?
+253. What is the difference between $set and $addFields?
+254. What is the difference between $merge and $out?
+255. Why should $match usually appear early in an aggregation pipeline?

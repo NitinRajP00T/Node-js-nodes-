@@ -1,0 +1,22 @@
+
+6.4 MongoDB Shell Commands
+71. What is show dbs?
+72. What is use databaseName?
+73. What is db?
+74. What is show collections?
+75. What is db.createCollection()?
+76. What is db.dropDatabase()?
+77. What is db.collection.drop()?
+78. What is db.stats()?
+79. What is db.serverStatus()?
+80. What is db.collection.stats()?
+81. How do you rename a collection?
+82. How do you check the current database?
+83. How do you list all databases?
+84. How do you create a database in MongoDB?
+85. When does MongoDB actually create a database?
+86. How do you create a collection?
+87. How do you delete a collection?
+88. How do you inspect collection metadata?
+89. How do you switch between databases?
+90. How do you execute a JavaScript command in mongosh?

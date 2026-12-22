@@ -1,0 +1,22 @@
+
+4.6 Custom Middleware Development
+116. How do you create custom middleware in Express?
+117. How do you create a request logging middleware?
+118. How do you create an authentication middleware?
+119. How do you create an authorization middleware?
+120. How do you create a role-based access middleware?
+121. How do you create a request validation middleware?
+122. How do you create a rate-limiting middleware?
+123. How do you create an API key verification middleware?
+124. How do you create a maintenance-mode middleware?
+125. How do you create a request timing middleware?
+126. How do you create a custom error-handling middleware?
+127. How do you create a middleware that checks request headers?
+128. How do you create a middleware that checks user permissions?
+129. How do you create a middleware that restricts access by IP?
+130. How do you create middleware with configurable options?
+131. How do you write a middleware factory function?
+132. How do you handle asynchronous operations inside middleware?
+133. How do you avoid calling next() after sending a response?
+134. How do you prevent duplicate middleware execution?
+135. How do you test custom middleware?

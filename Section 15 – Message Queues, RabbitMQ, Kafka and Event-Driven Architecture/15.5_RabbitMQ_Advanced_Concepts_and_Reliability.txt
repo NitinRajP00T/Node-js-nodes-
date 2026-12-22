@@ -1,0 +1,31 @@
+
+15.5 RabbitMQ Advanced Concepts and Reliability
+Subtopics
+- Message acknowledgment
+- Prefetch and consumer capacity
+- Retry mechanisms
+- Dead-letter exchanges and queues
+- Message expiration and TTL
+- Publisher confirms
+- High availability and reliability
+Interview Questions
+81. What is manual acknowledgment in RabbitMQ?
+82. What is automatic acknowledgment?
+83. What is the difference between manual and automatic acknowledgment?
+84. What is prefetch count?
+85. How does channel.prefetch() work?
+86. Why is prefetch important for consumer performance?
+87. What is a dead-letter exchange (DLX)?
+88. What is a dead-letter queue (DLQ)?
+89. Under what conditions can a message be dead-lettered?
+90. What is message TTL?
+91. What happens when a message expires?
+92. What is a retry mechanism in RabbitMQ?
+93. How would you implement delayed retries?
+94. What is exponential backoff?
+95. What are publisher confirms?
+96. Why are publisher confirms important?
+97. What happens when a consumer crashes while processing a message?
+98. How do you prevent duplicate message processing?
+99. What is idempotency in message processing?
+100. How would you design a reliable RabbitMQ-based background processing system?

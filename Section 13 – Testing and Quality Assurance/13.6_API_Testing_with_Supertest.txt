@@ -1,0 +1,41 @@
+
+13.6 API Testing with Supertest
+Subtopics
+1. Introduction to API Testing
+2. Supertest
+3. Supertest Installation
+4. Express Application Testing
+5. GET API Testing
+6. POST API Testing
+7. PUT API Testing
+8. PATCH API Testing
+9. DELETE API Testing
+10. HTTP Status Code Validation
+11. Response Body Validation
+12. Request Header Validation
+13. Authentication Testing
+14. Authorization Testing
+15. Error Response Testing
+16. API Integration Testing
+17. API Test Data Management
+Interview Questions
+111. What is API testing?
+112. What is Supertest?
+113. Why is Supertest used with Express.js?
+114. How do you install Supertest?
+115. How do you test a GET API?
+116. How do you test a POST API?
+117. How do you test PUT and PATCH APIs?
+118. How do you test DELETE APIs?
+119. How do you validate HTTP status codes?
+120. How do you validate API response bodies?
+121. How do you test request headers?
+122. How do you test protected APIs?
+123. How do you test JWT authentication?
+124. How do you test role-based authorization?
+125. How do you test invalid request payloads?
+126. How do you test API error responses?
+127. What is the difference between API unit testing and API integration testing?
+128. How do you test pagination APIs?
+129. How do you test filtering and sorting APIs?
+130. How do you organize API test cases in a Node.js project?

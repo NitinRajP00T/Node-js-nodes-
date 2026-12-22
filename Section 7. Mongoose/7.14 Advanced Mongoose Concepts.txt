@@ -1,0 +1,98 @@
+7.14 – Advanced Mongoose Concepts
+Starting from 7.14
+ Questions only
+
+
+Question List
+1. What are advanced features of Mongoose?
+2. What is the difference between Mongoose and the native MongoDB driver?
+3. What is a Mongoose middleware execution lifecycle?
+4. What is the difference between document middleware and query middleware?
+5. What is model middleware in Mongoose?
+6. What is aggregate middleware?
+7. What is the difference between pre() and post() middleware?
+8. Can we execute asynchronous operations inside Mongoose middleware?
+9. How do you handle errors inside Mongoose middleware?
+10. What is middleware chaining in Mongoose?
+11. What is the difference between save() and insertMany() regarding middleware execution?
+12. What is the difference between updateOne() and findOneAndUpdate()?
+13. How does Mongoose handle atomic updates?
+14. What is optimistic concurrency control in Mongoose?
+15. What is the versionKey in Mongoose?
+16. What is the purpose of optimisticConcurrency?
+17. What is a Mongoose transaction?
+18. How do you implement transactions using startSession()?
+19. What is the difference between a transaction and an atomic operation?
+20. What is the role of withTransaction()?
+21. What happens when a transaction fails?
+22. What are MongoDB sessions in Mongoose?
+23. How do you perform multiple database operations in a single transaction?
+24. What is the difference between lean() and normal Mongoose documents?
+25. What are the limitations of lean()?
+26. What is the purpose of hydrate() in Mongoose?
+27. What is the difference between hydrate() and create()?
+28. What is a Mongoose discriminator?
+29. How do discriminators support inheritance in Mongoose?
+30. What is the difference between embedded documents and discriminators?
+31. What are custom SchemaTypes in Mongoose?
+32. How do you create custom getters and setters?
+33. What is the difference between getters and virtuals?
+34. What are virtual populate relationships?
+35. How does refPath work in Mongoose?
+36. What is the difference between ref and refPath?
+37. How do you implement dynamic references in Mongoose?
+38. What is the purpose of Model.bulkWrite()?
+39. What is the difference between bulkWrite() and insertMany()?
+40. How do you optimize bulk database operations using Mongoose?
+41. What is the difference between estimatedDocumentCount() and countDocuments()?
+42. How do you use MongoDB aggregation pipelines through Mongoose?
+43. What is the difference between Model.aggregate() and Model.find()?
+44. How do you implement pagination efficiently in Mongoose?
+45. What are the performance implications of deeply nested population?
+46. How do you avoid N+1 query problems in Mongoose?
+47. How do you manage database connection pooling?
+48. What is the purpose of mongoose.set()?
+49. How do you configure strict mode in Mongoose?
+50. What is the difference between strict, strictQuery, and sanitizeFilter?
+51. How do you implement soft deletion in Mongoose?
+52. How do you implement audit logging using Mongoose middleware?
+53. How do you implement reusable Mongoose plugins?
+54. How do you create and register a custom Mongoose plugin?
+55. What are the limitations of Mongoose plugins?
+56. How do you implement multi-tenant database architecture using Mongoose?
+57. How do you handle multiple database connections in Mongoose?
+58. What is the difference between mongoose.connect() and mongoose.createConnection()?
+59. How do you manage schema and model reuse across multiple connections?
+60. How would you design a scalable Mongoose data-access layer for a production application?
+Practical / Scenario-Based Questions
+61. How would you transfer money between two user accounts using a Mongoose transaction?
+62. How would you prevent two users from updating the same document simultaneously?
+63. How would you implement a polymorphic relationship using discriminators?
+64. How would you implement a dynamic relationship between multiple document types using refPath?
+65. How would you optimize an API that returns thousands of MongoDB documents?
+66. How would you implement bulk updates for thousands of records?
+67. How would you prevent duplicate operations during concurrent requests?
+68. How would you implement audit history without duplicating middleware logic?
+69. How would you design a reusable pagination plugin?
+70. How would you implement soft deletion without changing every API endpoint?
+71. How would you implement tenant-based data isolation using Mongoose?
+72. How would you manage transactions when multiple collections are involved?
+73. How would you debug slow queries in a production Mongoose application?
+74. What would happen if a transaction succeeds for one operation but fails for another?
+75. How would you design a high-performance Mongoose model for a large-scale application?
+Output-Based / Coding Questions
+76. Predict the output when lean() is used instead of a normal Mongoose query.
+77. Predict the execution order of multiple pre() and post() middleware functions.
+78. What happens when save() is called inside document middleware?
+79. Write a Mongoose transaction involving two collections.
+80. Write a custom Mongoose plugin for automatically adding timestamps.
+81. Write a discriminator-based model for different user types.
+82. Implement dynamic population using refPath.
+83. Implement optimistic concurrency control for a product update.
+84. Write a bulk update operation using bulkWrite().
+85. Implement a reusable soft-delete plugin.
+86. Write a virtual populate relationship between two collections.
+87. Implement pagination using cursor-based pagination.
+88. Write a custom getter and setter for a schema field.
+89. Implement audit logging using middleware.
+90. Write a multi-tenant Mongoose connection and model architecture.

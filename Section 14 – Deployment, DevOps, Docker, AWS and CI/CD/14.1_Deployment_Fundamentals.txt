@@ -1,0 +1,30 @@
+14.1 Deployment Fundamentals
+Subtopics
+- Deployment fundamentals and lifecycle
+- Development, staging and production environments
+- Build and release processes
+- Hosting and deployment strategies
+- Server-side application deployment
+- Zero-downtime deployment
+- Rollback and release management
+Interview Questions
+1. What is application deployment?
+2. What are the different stages of the software deployment lifecycle?
+3. What is the difference between development, staging and production environments?
+4. What is a production build?
+5. What is the difference between development mode and production mode in Node.js?
+6. What is server hosting?
+7. What is the difference between shared hosting, VPS and dedicated hosting?
+8. What is cloud hosting?
+9. What is the difference between frontend and backend deployment?
+10. What happens when a Node.js application is deployed to a production server?
+11. What is a deployment pipeline?
+12. What is continuous deployment?
+13. What is the difference between continuous delivery and continuous deployment?
+14. What is a release in software deployment?
+15. What is a deployment rollback?
+16. What is zero-downtime deployment?
+17. What is blue-green deployment?
+18. What is canary deployment?
+19. What is rolling deployment?
+20. How would you deploy a Node.js and Express application to a production server?

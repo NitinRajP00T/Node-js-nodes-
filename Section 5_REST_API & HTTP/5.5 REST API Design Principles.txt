@@ -1,0 +1,27 @@
+
+5.5 REST API Design Principles
+121. How do you design a RESTful API?
+122. Why should REST endpoints represent resources rather than actions?
+123. Why should nouns be used in REST endpoint names?
+124. Should REST endpoints use singular or plural nouns?
+125. What is the importance of consistent naming conventions?
+126. What is the purpose of hierarchical resource URLs?
+127. How do you design nested resource endpoints?
+128. How do you design an endpoint for user registration?
+129. How do you design an endpoint for user login?
+130. How do you design CRUD endpoints?
+131. How do you design endpoints for orders and order items?
+132. How do you design an endpoint for searching products?
+133. How do you design an endpoint for filtering records?
+134. How do you design an endpoint for sorting records?
+135. How do you design an endpoint for pagination?
+136. How do you design an endpoint for bulk operations?
+137. How do you design an endpoint for partial updates?
+138. How do you design an endpoint for soft deletion?
+139. How do you design an endpoint for restoring deleted resources?
+140. How do you handle actions that do not map naturally to CRUD?
+141. What is the difference between a resource-based and action-based API?
+142. Why should API URLs avoid file extensions?
+143. Why should API URLs avoid verbs?
+144. What is the importance of backward-compatible API design?
+145. What are common REST API design mistakes?

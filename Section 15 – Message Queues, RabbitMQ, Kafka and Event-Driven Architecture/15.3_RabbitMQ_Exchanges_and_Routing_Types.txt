@@ -1,0 +1,31 @@
+
+15.3 RabbitMQ Exchanges and Routing Types
+Subtopics
+- Direct exchange
+- Fanout exchange
+- Topic exchange
+- Headers exchange
+- Routing patterns
+- Exchange-to-queue binding
+- Message routing scenarios
+Interview Questions
+41. What are the different exchange types in RabbitMQ?
+42. What is a direct exchange?
+43. How does a direct exchange route messages?
+44. What is a fanout exchange?
+45. When would you use a fanout exchange?
+46. What is a topic exchange?
+47. How does topic-based routing work?
+48. What are * and # wildcards in topic exchanges?
+49. What is a headers exchange?
+50. What is the difference between direct and topic exchanges?
+51. What is the difference between fanout and direct exchanges?
+52. What is the difference between fanout and topic exchanges?
+53. Can one exchange route messages to multiple queues?
+54. Can a queue receive messages from multiple exchanges?
+55. What happens if no queue matches a routing key?
+56. What is an alternate exchange?
+57. What is the purpose of queue binding?
+58. How would you route order events to different services?
+59. How would you broadcast notifications to multiple consumers?
+60. Which RabbitMQ exchange type would you use for different routing scenarios, and why?

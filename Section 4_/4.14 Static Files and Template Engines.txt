@@ -1,0 +1,22 @@
+
+4.14 Static Files and Template Engines
+301. What is static file serving in Express?
+302. What is the purpose of express.static()?
+303. How do you serve images, CSS, and JavaScript files?
+304. How do you configure a custom static directory?
+305. What is the difference between absolute and relative paths in static file serving?
+306. How do you restrict access to private files?
+307. How do you configure caching for static assets?
+308. What is a template engine?
+309. Why do we use template engines in Express?
+310. What is EJS?
+311. What is Pug?
+312. What is Handlebars?
+313. How do you configure a template engine?
+314. What is the purpose of app.set('view engine', ...)?
+315. What is the difference between res.send() and res.render()?
+316. What are template locals?
+317. How do you pass data from a controller to a template?
+318. How do you create reusable layouts and partials?
+319. What is server-side rendering?
+320. What is the difference between server-side rendering and client-side rendering?

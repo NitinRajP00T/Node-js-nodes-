@@ -1,0 +1,39 @@
+
+11.2 Client-Server Architecture and API Design
+Subtopics
+1. Client-Server Architecture
+2. Request-Response Model
+3. Three-Tier Architecture
+4. N-Tier Architecture
+5. REST Architecture
+6. RESTful API Design
+7. HTTP Methods
+8. HTTP Status Codes
+9. Stateless Communication
+10. API Gateway
+11. Reverse Proxy
+12. Load Balancer
+13. API Versioning
+14. API Documentation
+15. OpenAPI and Swagger
+Interview Questions
+21. What is client-server architecture?
+22. How does the request-response model work?
+23. What is three-tier architecture?
+24. What is the difference between three-tier and N-tier architecture?
+25. What is REST architecture?
+26. What are REST architectural constraints?
+27. What is a RESTful API?
+28. Why are HTTP methods important?
+29. What is stateless communication?
+30. Why should REST APIs be stateless?
+31. What is an API Gateway?
+32. What is the difference between an API Gateway and a reverse proxy?
+33. What is the role of a load balancer?
+34. What is API versioning?
+35. What are common API versioning strategies?
+36. What is Swagger?
+37. What is OpenAPI?
+38. How do you design consistent API endpoints?
+39. How do you handle API errors in a large application?
+40. How do you design an API for multiple clients?

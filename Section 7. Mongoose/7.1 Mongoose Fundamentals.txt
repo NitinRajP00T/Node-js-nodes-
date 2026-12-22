@@ -1,0 +1,60 @@
+1. What is Mongoose?
+2. Why do we use Mongoose in Node.js applications?
+3. What is ODM (Object Data Modeling)?
+4. Is Mongoose an ODM or ORM?
+5. What is the difference between MongoDB and Mongoose?
+6. What is the difference between Mongoose and the native MongoDB driver?
+7. What are the advantages of using Mongoose?
+8. What are the disadvantages or limitations of Mongoose?
+9. Can we use MongoDB without Mongoose?
+10. How does Mongoose interact with MongoDB internally?
+11. What are the main components of Mongoose?
+12. What is a Mongoose connection?
+13. What is a Mongoose schema?
+14. What is a Mongoose model?
+15. What is a Mongoose document?
+16. What is the difference between a schema, model, and document?
+17. How do you install Mongoose in a Node.js project?
+18. How do you import Mongoose using CommonJS?
+19. How do you import Mongoose using ES Modules?
+20. How do you connect MongoDB using mongoose.connect()?
+21. What is the purpose of mongoose.connection?
+22. What is the difference between mongoose.connect() and mongoose.createConnection()?
+23. What is the purpose of mongoose.disconnect()?
+24. What is the purpose of mongoose.connection.close()?
+25. What is the difference between connecting and disconnecting from MongoDB?
+26. How do you handle MongoDB connection errors?
+27. What are the different Mongoose connection events?
+28. What is the difference between connected, disconnected, and reconnected events?
+29. What happens if MongoDB is unavailable when the application starts?
+30. What happens if MongoDB disconnects while the application is running?
+31. Does Mongoose automatically reconnect to MongoDB?
+32. What is connection buffering in Mongoose?
+33. What happens when a query executes before the database connection is established?
+34. What is the purpose of bufferCommands?
+35. What is the purpose of serverSelectionTimeoutMS?
+36. What is the purpose of maxPoolSize?
+37. What is connection pooling in Mongoose?
+38. Why should we avoid creating a new database connection for every API request?
+39. How should database connectivity be structured in a Node.js application?
+40. Why should database connection logic be separated from application startup logic?
+41. How do you configure MongoDB connection strings using environment variables?
+42. Why should MongoDB credentials not be hardcoded in source code?
+43. What is the difference between local MongoDB and MongoDB Atlas connectivity?
+44. How do you enable Mongoose debug mode?
+45. What is the purpose of mongoose.set()?
+46. How do you check the current Mongoose version?
+47. How do you check whether the database is connected?
+48. What is the purpose of mongoose.connection.readyState?
+49. What are the different values of readyState?
+50. How would you implement a reusable database connection module?
+51. How would you handle graceful database disconnection when a Node.js application shuts down?
+52. How would you manage database connectivity in a production application?
+53. Your application starts successfully but database queries are failing. How would you debug it?
+54. Your MongoDB connection works locally but fails on the production server. What would you investigate?
+55. Your application creates multiple database connections unexpectedly. How would you identify and fix the issue?
+56. What would happen if you call mongoose.connect() multiple times?
+57. How would you implement retry logic for database connection failures?
+58. How would you monitor MongoDB connection health in a production environment?
+59. How would you structure Mongoose connectivity in a scalable Express.js application?
+60. Why might you choose the native MongoDB driver instead of Mongoose in a particular application?

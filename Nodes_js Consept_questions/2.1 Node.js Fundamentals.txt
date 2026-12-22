@@ -1,0 +1,25 @@
+1. What is Node.js?
+2. Why was Node.js created?
+3. Who developed Node.js?
+4. What is the main purpose of Node.js?
+5. Is Node.js a programming language?
+6. Is Node.js a framework or runtime environment?
+7. Which JavaScript engine does Node.js use?
+8. What is V8 Engine?
+9. Can Node.js run JavaScript outside a browser?
+10. What makes Node.js different from browser JavaScript?
+11. What are the major features of Node.js?
+12. What are the advantages of Node.js?
+13. What are the disadvantages of Node.js?
+14. Why is Node.js popular for backend development?
+15. What types of applications can be built using Node.js?
+16. What types of applications should not use Node.js?
+17. What is the difference between Node.js and Java?
+18. What is the difference between Node.js and Python?
+19. What is the difference between Node.js and PHP?
+20. What is the difference between Node.js and Deno?
+21. What is the difference between Node.js and Bun?
+22. What is the Node.js runtime environment?
+23. What happens internally when you execute node app.js?
+24. How does Node.js execute JavaScript code?
+25. What are the major components of the Node.js runtime?       

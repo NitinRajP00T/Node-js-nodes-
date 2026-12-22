@@ -1,0 +1,22 @@
+
+5.7 API Request and Response Design
+161. What is request payload design?
+162. What is response payload design?
+163. What is a JSON API response?
+164. What is the difference between JSON and XML?
+165. Why is JSON commonly used in REST APIs?
+166. What is the purpose of Content-Type negotiation?
+167. What is content negotiation?
+168. What is the Accept header used for?
+169. What is the difference between application/json and text/plain?
+170. What is multipart/form-data?
+171. What is application/x-www-form-urlencoded?
+172. How do you handle different content types?
+173. How do you design a consistent success response?
+174. How do you design a consistent error response?
+175. Should API responses contain status, message, data, and error fields?
+176. How do you handle empty responses?
+177. How do you represent null values in JSON?
+178. How do you handle nested JSON responses?
+179. How do you avoid exposing internal database fields?
+180. How do you maintain consistent response structures across endpoints?

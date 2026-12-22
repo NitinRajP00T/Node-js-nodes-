@@ -1,0 +1,21 @@
+4.1 Express.js Fundamentals
+1. What is Express.js?
+2. Why do we use Express.js with Node.js?
+3. What problems does Express.js solve?
+4. Is Express.js a framework or a library?
+5. What are the major features of Express.js?
+6. What is the difference between Node.js and Express.js?
+7. What is the difference between Express.js and a traditional Node.js HTTP server?
+8. What is the internal working of Express.js?
+9. How does Express.js handle incoming HTTP requests?
+10. What is the request-response cycle in Express.js?
+11. What is the role of the Express application object?
+12. What is the purpose of express()?
+13. What is the purpose of app.listen()?
+14. What is the difference between app.listen() and server.listen()?
+15. How do you create a basic Express server?
+16. How do you configure an Express application?
+17. What is the difference between Express 4 and Express 5?
+18. What are the major changes introduced in Express 5?
+19. What is the role of the underlying Node.js HTTP module in Express?
+20. What are the limitations of Express.js?

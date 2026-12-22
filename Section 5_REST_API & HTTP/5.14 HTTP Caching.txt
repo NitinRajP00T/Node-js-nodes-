@@ -1,0 +1,27 @@
+
+5.14 HTTP Caching
+326. What is HTTP caching?
+327. Why is HTTP caching important?
+328. What are the different types of HTTP caches?
+329. What is browser caching?
+330. What is proxy caching?
+331. What is CDN caching?
+332. What is a private cache?
+333. What is a shared cache?
+334. What is the Cache-Control header?
+335. What is the max-age directive?
+336. What is the no-cache directive?
+337. What is the no-store directive?
+338. What is the public directive?
+339. What is the private directive?
+340. What is the must-revalidate directive?
+341. What is an ETag?
+342. How does conditional GET work?
+343. What is the Last-Modified header?
+344. What is the difference between ETag and Last-Modified?
+345. What is a 304 Not Modified response?
+346. What is cache validation?
+347. What is cache expiration?
+348. What is cache invalidation?
+349. What is stale-while-revalidate?
+350. How do you prevent sensitive API responses from being cached?

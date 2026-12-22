@@ -1,0 +1,32 @@
+
+6.19 MongoDB Security
+451. What are the major security features of MongoDB?
+452. What is authentication in MongoDB?
+453. What is authorization in MongoDB?
+454. What is the difference between authentication and authorization?
+455. What is Role-Based Access Control (RBAC)?
+456. What are built-in MongoDB roles?
+457. What is the read role?
+458. What is the readWrite role?
+459. What is the dbAdmin role?
+460. What is the userAdmin role?
+461. What is the root role?
+462. How do you create a database user?
+463. How do you assign roles to a database user?
+464. What is the principle of least privilege?
+465. What is SCRAM authentication?
+466. What is X.509 authentication?
+467. What is LDAP authentication?
+468. What is TLS encryption in MongoDB?
+469. What is encryption at rest?
+470. What is encryption in transit?
+471. What is Client-Side Field Level Encryption?
+472. What is Queryable Encryption?
+473. How do you secure MongoDB connection strings?
+474. Why should MongoDB not be exposed publicly without proper access controls?
+475. How do you protect MongoDB against unauthorized access?
+476. What is NoSQL injection?
+477. How can malicious query operators be injected into MongoDB queries?
+478. How do you prevent NoSQL injection?
+479. Why should user input not be passed directly into MongoDB filters?
+480. How do you audit database access and security events?

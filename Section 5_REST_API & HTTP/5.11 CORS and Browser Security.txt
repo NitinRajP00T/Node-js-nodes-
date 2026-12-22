@@ -1,0 +1,22 @@
+
+5.11 CORS and Browser Security
+261. What is CORS?
+262. Why do browsers enforce the same-origin policy?
+263. What is the same-origin policy?
+264. What are the components of an origin?
+265. What is a cross-origin request?
+266. What is a simple CORS request?
+267. What is a preflight CORS request?
+268. When does a browser send an OPTIONS request?
+269. What is the Access-Control-Allow-Origin header?
+270. What is the Access-Control-Allow-Methods header?
+271. What is the Access-Control-Allow-Headers header?
+272. What is the Access-Control-Allow-Credentials header?
+273. What is the Access-Control-Max-Age header?
+274. What is the difference between CORS and CSRF?
+275. Does CORS provide API authentication?
+276. Why does CORS work in Postman but fail in a browser?
+277. How do cookies work in cross-origin requests?
+278. How do you configure credentialed CORS requests?
+279. Why can wildcard origins not be used with credentialed requests?
+280. How do you debug CORS errors?

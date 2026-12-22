@@ -1,0 +1,40 @@
+
+13.3 JavaScript Testing Fundamentals
+Subtopics
+1. Introduction to JavaScript Testing
+2. Testing Frameworks
+3. Test Runners
+4. Assertions
+5. Test Suites
+6. Test Cases
+7. Test Setup and Teardown
+8. Synchronous Testing
+9. Asynchronous Testing
+10. Promise Testing
+11. Async/Await Testing
+12. Exception Testing
+13. Test Coverage
+14. Code Coverage Metrics
+15. Test Isolation
+16. Deterministic Testing
+Interview Questions
+51. What is JavaScript testing?
+52. Why do we need testing frameworks?
+53. What is a test runner?
+54. What is an assertion?
+55. What is a test suite?
+56. What is a test case?
+57. What is the difference between a test suite and a test case?
+58. What are setup and teardown methods?
+59. How do you test synchronous functions?
+60. How do you test asynchronous functions?
+61. How do you test Promises?
+62. How do you test async/await functions?
+63. How do you test exceptions in JavaScript?
+64. What is code coverage?
+65. What are statement, branch, function and line coverage?
+66. What is test isolation?
+67. What is a deterministic test?
+68. Why should tests not depend on execution order?
+69. What are flaky tests?
+70. How do you reduce flaky tests?

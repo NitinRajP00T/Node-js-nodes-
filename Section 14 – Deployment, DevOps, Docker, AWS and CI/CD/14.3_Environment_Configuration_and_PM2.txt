@@ -1,0 +1,31 @@
+
+14.3 Environment Configuration and Process Management (PM2)
+Subtopics
+- Environment variables
+- .env configuration
+- Production configuration
+- Node.js process management
+- PM2 fundamentals
+- Cluster mode and process monitoring
+- Application restart and logs
+Interview Questions
+41. What are environment variables?
+42. Why should sensitive configuration be stored in environment variables?
+43. What is the purpose of a .env file?
+44. How do you access environment variables in Node.js?
+45. What is the difference between process.env and a hardcoded configuration value?
+46. Why should .env files not be committed to GitHub?
+47. What is the difference between development and production environment variables?
+48. How do you manage environment variables in a production application?
+49. What is process management in Node.js?
+50. Why does a Node.js application need a process manager?
+51. What is PM2?
+52. What are the main advantages of PM2?
+53. How do you install PM2 globally?
+54. How do you start a Node.js application using PM2?
+55. What is the purpose of pm2 list?
+56. How do you restart and stop a PM2 process?
+57. How do you monitor application logs using PM2?
+58. What is PM2 cluster mode?
+59. What is the difference between fork mode and cluster mode in PM2?
+60. How would you automatically restart a Node.js application if it crashes?

@@ -1,0 +1,49 @@
+
+13.2 Types and Levels of Testing
+Subtopics
+1. Unit Testing
+2. Integration Testing
+3. System Testing
+4. Acceptance Testing
+5. User Acceptance Testing (UAT)
+6. Functional Testing
+7. Non-Functional Testing
+8. Performance Testing
+9. Load Testing
+10. Stress Testing
+11. Security Testing
+12. Compatibility Testing
+13. Usability Testing
+14. End-to-End Testing
+15. API Testing
+16. Database Testing
+17. Positive Testing
+18. Negative Testing
+19. Boundary Value Analysis
+20. Equivalence Partitioning
+Interview Questions
+26. What are the different levels of software testing?
+27. What is unit testing?
+28. What is integration testing?
+29. What is system testing?
+30. What is acceptance testing?
+31. What is User Acceptance Testing?
+32. What is functional testing?
+33. What is non-functional testing?
+34. What is the difference between functional and non-functional testing?
+35. What is end-to-end testing?
+36. What is API testing?
+37. What is database testing?
+38. What is performance testing?
+39. What is load testing?
+40. What is stress testing?
+41. What is security testing?
+42. What is compatibility testing?
+43. What is usability testing?
+44. What is positive testing?
+45. What is negative testing?
+46. What is boundary value analysis?
+47. What is equivalence partitioning?
+48. What is the difference between unit and integration testing?
+49. What is the difference between integration and end-to-end testing?
+50. Which testing types are most important for backend applications?

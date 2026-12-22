@@ -1,0 +1,22 @@
+
+5.18 Webhooks and API Integrations
+416. What is a webhook?
+417. How does a webhook work?
+418. What is the difference between webhooks and polling?
+419. What is the difference between webhooks and WebSockets?
+420. What are webhook events?
+421. How do you create a webhook endpoint?
+422. How do you verify webhook signatures?
+423. Why should webhook signatures be verified?
+424. What is HMAC-based webhook verification?
+425. What is a webhook secret?
+426. What is a webhook retry mechanism?
+427. Why do webhook providers retry failed requests?
+428. How do you make webhook handlers idempotent?
+429. How do you prevent duplicate webhook processing?
+430. How do you handle out-of-order webhook events?
+431. How do you securely expose a webhook endpoint?
+432. How do you log webhook requests?
+433. How do you test webhook integrations locally?
+434. What is webhook event replay?
+435. How would you design a payment webhook processing system?

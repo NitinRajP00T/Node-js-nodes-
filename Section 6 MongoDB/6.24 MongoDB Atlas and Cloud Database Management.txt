@@ -1,0 +1,27 @@
+
+6.24 MongoDB Atlas and Cloud Database Management
+576. What is MongoDB Atlas?
+577. What are the benefits of using MongoDB Atlas?
+578. What is an Atlas cluster?
+579. What are the different Atlas cluster tiers?
+580. What is a shared cluster?
+581. What is a dedicated cluster?
+582. What is a serverless database deployment?
+583. How do you create a MongoDB Atlas cluster?
+584. How do you configure an Atlas database user?
+585. What is an Atlas IP access list?
+586. What is the difference between IP access lists and database authentication?
+587. How do you connect a Node.js application to Atlas?
+588. What is the purpose of an Atlas connection string?
+589. What is the difference between mongodb:// and mongodb+srv://?
+590. What is DNS seed-list connection format?
+591. How do you monitor an Atlas cluster?
+592. What are Atlas performance metrics?
+593. What is the Atlas Performance Advisor?
+594. What is the Atlas Query Profiler?
+595. How do you configure automated backups in Atlas?
+596. What is Atlas Search?
+597. What is Atlas Vector Search?
+598. How do you configure database alerts in Atlas?
+599. How do you troubleshoot Atlas connectivity issues?
+600. How do you select an appropriate Atlas cluster tier for production?

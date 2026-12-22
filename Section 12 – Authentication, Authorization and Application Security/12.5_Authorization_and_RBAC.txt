@@ -1,0 +1,33 @@
+
+12.5 Authorization and Role-Based Access Control
+Subtopics
+1. Introduction to Authorization
+2. Role-Based Access Control (RBAC)
+3. Attribute-Based Access Control (ABAC)
+4. Permission-Based Authorization
+5. User Roles
+6. Admin Authorization
+7. Resource-Level Authorization
+8. Route-Level Authorization
+9. Middleware-Based Authorization
+10. Dynamic Permissions
+11. Ownership-Based Authorization
+12. Multi-Tenant Authorization
+13. Access Control Lists (ACL)
+14. Principle of Least Privilege
+Interview Questions
+88. What is Role-Based Access Control?
+89. What is Attribute-Based Access Control?
+90. What is the difference between RBAC and ABAC?
+91. What is permission-based authorization?
+92. How do you implement admin-only routes?
+93. How do you implement role-based middleware in Express?
+94. What is resource-level authorization?
+95. What is ownership-based authorization?
+96. How do you prevent users from accessing another user's resources?
+97. What is an Access Control List?
+98. What is the principle of least privilege?
+99. How do you manage dynamic user permissions?
+100. How do you implement multi-role authorization?
+101. How do you handle authorization in microservices?
+102. What is the difference between authentication middleware and authorization middleware?

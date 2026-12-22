@@ -1,0 +1,31 @@
+
+14.10 Practical Deployment and Production Scenarios
+Subtopics
+- Complete Node.js deployment
+- MongoDB production configuration
+- Docker-based deployment
+- CI/CD implementation
+- AWS deployment scenarios
+- Production debugging
+- Security and deployment best practices
+Interview Questions
+181. Explain the complete process of deploying a Node.js and Express application to a Linux server.
+182. How would you deploy a Node.js application using PM2?
+183. How would you configure environment variables securely in production?
+184. How would you connect a deployed Node.js application to MongoDB Atlas?
+185. How would you deploy a Node.js application using Docker?
+186. How would you configure Docker Compose for Node.js, MongoDB and Redis?
+187. How would you automate application testing and deployment using GitHub Actions?
+188. How would you deploy a Node.js application on AWS EC2 and configure Nginx as a reverse proxy?
+189. Your application works locally but fails after deployment. How would you identify and resolve the issue?
+190. Your Docker container keeps restarting. How would you debug it?
+191. Your application is running but the API is inaccessible from the browser. What would you check?
+192. Your server returns a 502 Bad Gateway error. What could be the reason?
+193. Your application stops responding after running for several hours. How would you investigate?
+194. How would you manage database credentials and API secrets in production?
+195. How would you implement a zero-downtime deployment?
+196. How would you roll back a failed production deployment?
+197. How would you monitor a deployed Node.js application?
+198. How would you design a backup and recovery strategy for a production database?
+199. What security checks would you perform before deploying a backend application?
+200. Explain a complete production deployment architecture for a Node.js, Express, MongoDB and Redis application.

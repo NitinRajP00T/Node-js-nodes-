@@ -1,0 +1,47 @@
+
+5.3 HTTP Status Codes
+51. What are HTTP status codes?
+52. What are the five categories of HTTP status codes?
+53. What are 1xx informational responses?
+54. What are 2xx successful responses?
+55. What are 3xx redirection responses?
+56. What are 4xx client error responses?
+57. What are 5xx server error responses?
+58. What is HTTP 200 OK?
+59. What is HTTP 201 Created?
+60. What is HTTP 202 Accepted?
+61. What is HTTP 204 No Content?
+62. What is HTTP 301 Moved Permanently?
+63. What is HTTP 302 Found?
+64. What is HTTP 304 Not Modified?
+65. What is HTTP 307 Temporary Redirect?
+66. What is HTTP 308 Permanent Redirect?
+67. What is HTTP 400 Bad Request?
+68. What is HTTP 401 Unauthorized?
+69. What is HTTP 403 Forbidden?
+70. What is HTTP 404 Not Found?
+71. What is HTTP 405 Method Not Allowed?
+72. What is HTTP 406 Not Acceptable?
+73. What is HTTP 408 Request Timeout?
+74. What is HTTP 409 Conflict?
+75. What is HTTP 410 Gone?
+76. What is HTTP 413 Content Too Large?
+77. What is HTTP 415 Unsupported Media Type?
+78. What is HTTP 422 Unprocessable Content?
+79. What is HTTP 423 Locked?
+80. What is HTTP 429 Too Many Requests?
+81. What is HTTP 500 Internal Server Error?
+82. What is HTTP 501 Not Implemented?
+83. What is HTTP 502 Bad Gateway?
+84. What is HTTP 503 Service Unavailable?
+85. What is HTTP 504 Gateway Timeout?
+86. What is the difference between 200 and 201?
+87. What is the difference between 202 and 204?
+88. What is the difference between 301 and 302?
+89. What is the difference between 401 and 403?
+90. What is the difference between 400 and 422?
+91. What is the difference between 404 and 410?
+92. What is the difference between 500 and 503?
+93. What is the difference between 502 and 504?
+94. When should an API return 409 Conflict?
+95. When should an API return 429 Too Many Requests?

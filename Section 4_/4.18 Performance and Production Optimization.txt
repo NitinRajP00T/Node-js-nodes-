@@ -1,0 +1,22 @@
+
+4.18 Performance and Production Optimization
+376. How do you optimize an Express.js application?
+377. What are common performance bottlenecks in Express?
+378. How do you measure Express API response time?
+379. How do you implement request logging?
+380. What is Morgan?
+381. What is the purpose of compression middleware?
+382. How does response compression improve performance?
+383. What is response caching?
+384. How do you implement Redis caching in Express?
+385. How do you implement cache invalidation?
+386. What is the difference between in-memory caching and Redis caching?
+387. How do you handle large API responses efficiently?
+388. How do you implement pagination to reduce database load?
+389. How do you prevent unnecessary middleware execution?
+390. How do you handle high request traffic?
+391. How do you prevent slow database queries from affecting API performance?
+392. How do you implement rate limiting?
+393. How do you monitor Express application performance?
+394. How do you identify memory leaks in an Express application?
+395. How do you optimize an Express application for production?

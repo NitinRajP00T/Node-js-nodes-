@@ -1,0 +1,47 @@
+
+10.3 Database Performance Optimization
+Subtopics
+1. Database Query Optimization
+2. MongoDB Query Performance
+3. Indexing
+4. Compound Indexes
+5. Unique Indexes
+6. Sparse Indexes
+7. TTL Indexes
+8. Query Execution Plans
+9. MongoDB Explain()
+10. Projection
+11. Pagination Optimization
+12. Cursor-Based Pagination
+13. Offset-Based Pagination
+14. Aggregation Optimization
+15. Connection Pooling
+16. N+1 Query Problem
+17. Bulk Operations
+18. Database Connection Management
+Interview Questions
+41. What is database optimization?
+42. How do you identify slow MongoDB queries?
+43. What is a database index?
+44. How do indexes improve query performance?
+45. What is a compound index?
+46. What is a unique index?
+47. What is a sparse index?
+48. What is a TTL index?
+49. What is the purpose of MongoDB explain()?
+50. What is a query execution plan?
+51. What is projection in MongoDB?
+52. How does projection improve performance?
+53. What is the N+1 query problem?
+54. How do you solve the N+1 query problem?
+55. What is connection pooling?
+56. How does connection pooling improve performance?
+57. What is the difference between offset and cursor-based pagination?
+58. Why can large skip() values affect MongoDB performance?
+59. How do you optimize aggregation pipelines?
+60. What are bulk write operations?
+61. When should you use bulkWrite()?
+62. How do you optimize database queries in Mongoose?
+63. Why should unnecessary database queries be avoided?
+64. How do you handle database connection limits?
+65. How do you optimize a database query that takes several seconds?

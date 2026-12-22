@@ -1,0 +1,27 @@
+
+6.26 Practical and Scenario-Based Questions
+626. Your application has millions of user documents. How would you design indexes for frequent user searches?
+627. A query that was fast earlier has become slow. How would you investigate it?
+628. Your MongoDB collection is performing full collection scans. How would you fix it?
+629. Your application needs to retrieve users along with their orders. Would you embed, reference, or use $lookup?
+630. Your order document is growing continuously because it stores every tracking event. How would you redesign it?
+631. Your application needs to store a user's profile, addresses, and preferences. How would you model the data?
+632. Your application needs to support millions of product searches. How would you design the schema and indexes?
+633. Your API needs to return the latest 20 transactions efficiently. How would you query MongoDB?
+634. Your application needs to prevent duplicate email registrations. How would you enforce uniqueness?
+635. Two users update the same account balance simultaneously. How would you prevent inconsistent results?
+636. Your order creation process updates multiple collections. How would you maintain consistency?
+637. Your primary replica-set node crashes. What happens next?
+638. Your secondary replica is lagging behind the primary. How would you investigate?
+639. Your database is running out of storage. What actions would you take?
+640. Your collection has too many indexes. How would you identify which ones can be removed?
+641. Your application has high read traffic and low write traffic. How would you optimize database access?
+642. Your application has high write traffic and frequent index updates. How would you improve performance?
+643. Your aggregation pipeline is consuming too much memory. How would you optimize it?
+644. Your $lookup query is slow across large collections. How would you investigate?
+645. Your application needs to delete records automatically after 30 days. How would you implement it?
+646. Your system stores GPS coordinates and needs nearby-vehicle searches. How would you model and index the data?
+647. Your application needs real-time notifications when an order changes. How would you use Change Streams?
+648. Your MongoDB Atlas connection works locally but fails in production. How would you debug it?
+649. Your production database was accidentally deleted. How would you recover it?
+650. Your application needs to migrate a large collection without downtime. How would you approach the migration?

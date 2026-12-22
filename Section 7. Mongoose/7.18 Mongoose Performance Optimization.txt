@@ -1,0 +1,101 @@
+7.18 – Mongoose Security and Data Protection
+Next Section
+ Questions Only
+
+
+Question List
+Basic Interview Questions
+1. What is security in Mongoose?
+2. Why is database security important in a Node.js application?
+3. What are the common security risks in Mongoose?
+4. What is NoSQL injection?
+5. How can NoSQL injection happen in Mongoose?
+6. What is the difference between SQL injection and NoSQL injection?
+7. What is the purpose of schema validation in database security?
+8. How do you prevent unauthorized access to MongoDB documents?
+9. What is the purpose of the select: false option?
+10. How do you prevent password fields from appearing in query results?
+11. Why should passwords never be stored as plain text?
+12. What is password hashing?
+13. What is the difference between encryption and hashing?
+14. What is the purpose of the strict option in Mongoose security?
+15. What is the purpose of the strictQuery option?
+Intermediate Interview Questions
+16. What is query selector injection?
+17. How do you prevent query selector injection in Mongoose?
+18. What is the purpose of sanitizeFilter?
+19. How does mongoose.sanitizeFilter() work?
+20. What is the purpose of mongoose.trusted()?
+21. Why should you avoid passing req.body directly into Model.create()?
+22. What is mass assignment vulnerability?
+23. How can mass assignment affect Mongoose applications?
+24. How do you prevent unauthorized field updates?
+25. Why should you use an allowlist for update fields?
+26. How do you protect sensitive fields during find() and populate()?
+27. How do you prevent users from modifying their roles through API requests?
+28. How do you validate user input before database operations?
+29. What is the difference between authentication and authorization?
+30. How do you implement role-based access control with Mongoose?
+31. How do you implement ownership-based document access?
+32. Why should MongoDB connection strings be stored in environment variables?
+33. What are the security risks of exposing database credentials?
+34. How do you prevent sensitive information from appearing in error responses?
+35. Why should database debug logs be handled carefully?
+Advanced Interview Questions
+36. How do you prevent NoSQL injection in authentication APIs?
+37. How do you securely implement login using Mongoose?
+38. How do you securely store refresh tokens in MongoDB?
+39. How do you implement password hashing using bcrypt?
+40. What is the purpose of password salting?
+41. How do you implement account lockout after repeated failed login attempts?
+42. How do you prevent unauthorized document updates?
+43. How do you implement field-level access control?
+44. How do you prevent privilege escalation in Mongoose applications?
+45. How do you securely implement multi-tenant data isolation?
+46. What is the difference between application-level security and database-level security?
+47. How do you protect MongoDB documents from accidental deletion?
+48. How do you securely handle soft deletion?
+49. What is the purpose of MongoDB authentication and authorization?
+50. What are MongoDB database roles?
+51. What is the principle of least privilege?
+52. How do you securely manage database users and permissions?
+53. What is encryption at rest?
+54. What is encryption in transit?
+55. How do you protect sensitive information stored in MongoDB?
+56. What is the purpose of TLS/SSL in MongoDB connections?
+57. How do you prevent sensitive fields from leaking through API responses?
+58. What security risks can occur when using lean()?
+59. Why should client-controlled aggregation pipelines be restricted?
+60. How do you audit sensitive database operations?
+Practical / Scenario-Based Questions
+61. A user sends { "role": "admin" } during registration. How would you prevent privilege escalation?
+62. A login API accepts MongoDB operators in the email field. How would you prevent NoSQL injection?
+63. How would you secure a user registration API using Mongoose?
+64. How would you prevent users from accessing another user's documents?
+65. How would you prevent password hashes from appearing in API responses?
+66. How would you securely implement a password-reset system?
+67. How would you protect an e-commerce application's payment records?
+68. How would you prevent users from changing protected fields through findByIdAndUpdate()?
+69. How would you secure a multi-tenant SaaS application?
+70. How would you handle sensitive information in application logs?
+71. How would you prevent unauthorized access to admin-only collections?
+72. How would you secure MongoDB connections in production?
+73. How would you investigate a suspected NoSQL injection attack?
+74. How would you protect database operations against malicious request payloads?
+75. How would you design a secure Mongoose-based authentication and authorization system?
+Output-Based / Coding Questions
+76. Predict the result when select: false is applied to a password field.
+77. Predict the behavior when an unknown field is passed to a strict schema.
+78. Identify the security vulnerability in User.find(req.body).
+79. Identify the security vulnerability in User.create(req.body).
+80. Write a secure user registration schema with password hashing.
+81. Implement password hashing using bcrypt middleware.
+82. Write a secure login query using Mongoose.
+83. Implement sanitizeFilter to protect query filters.
+84. Write an update API that allows only permitted fields.
+85. Implement role-based access control for admin users.
+86. Write a query that prevents users from accessing another user's documents.
+87. Implement a password-reset token system using Mongoose.
+88. Write a secure API response mapper that excludes sensitive fields.
+89. Implement field-level authorization for user updates.
+90. Create a secure multi-tenant Mongoose query structure.

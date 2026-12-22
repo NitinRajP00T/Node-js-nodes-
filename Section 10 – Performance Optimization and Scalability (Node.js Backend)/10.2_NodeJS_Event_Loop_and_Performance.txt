@@ -1,0 +1,40 @@
+
+10.2 Node.js Event Loop and Performance
+Subtopics
+1. Node.js Event Loop Internals
+2. Event Loop Phases
+3. Timers Phase
+4. Pending Callbacks Phase
+5. Poll Phase
+6. Check Phase
+7. Close Callbacks Phase
+8. Microtask Queue
+9. Promise Queue
+10. process.nextTick()
+11. setImmediate()
+12. setTimeout()
+13. Event Loop Blocking
+14. Long-Running Tasks
+15. Worker Threads
+16. Cluster Module
+Interview Questions
+21. What is the Node.js event loop?
+22. How does the event loop work internally?
+23. Explain the different phases of the event loop.
+24. What is the timers phase?
+25. What happens in the poll phase?
+26. What is the check phase?
+27. What is the close callbacks phase?
+28. What is the microtask queue?
+29. What is the difference between Promise callbacks and process.nextTick()?
+30. What is the difference between setImmediate() and setTimeout()?
+31. How can you identify event loop blocking?
+32. What happens when a CPU-intensive task runs on the main thread?
+33. What is the difference between Worker Threads and Cluster?
+34. When should you use Worker Threads?
+35. When should you use the Cluster module?
+36. How do you handle long-running tasks in Node.js?
+37. How can you improve event loop responsiveness?
+38. What is event loop lag?
+39. How do you measure event loop lag?
+40. How does libuv help Node.js handle asynchronous operations?

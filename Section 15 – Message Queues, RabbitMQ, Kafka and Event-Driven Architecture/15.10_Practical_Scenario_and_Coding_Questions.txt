@@ -1,0 +1,31 @@
+
+15.10 Practical, Scenario-Based and Coding Questions
+Subtopics
+- RabbitMQ vs Kafka selection
+- Background job processing
+- Notification systems
+- Order-processing architecture
+- Retry and failure handling
+- Distributed messaging scenarios
+- Production troubleshooting
+Interview Questions
+181. What is the difference between RabbitMQ and Apache Kafka?
+182. When would you choose RabbitMQ over Kafka?
+183. When would you choose Kafka over RabbitMQ?
+184. How would you implement background email processing using RabbitMQ and Node.js?
+185. How would you design an order-processing system using a message queue?
+186. How would you prevent an order from being processed twice?
+187. How would you handle a payment service failure during asynchronous order processing?
+188. How would you implement retry logic for failed messages?
+189. How would you handle messages that repeatedly fail processing?
+190. How would you design a dead-letter queue for failed jobs?
+191. How would you process millions of events using Kafka?
+192. How would you scale Kafka consumers?
+193. How would you handle duplicate events in a microservices architecture?
+194. How would you maintain reliable communication between two microservices?
+195. How would you design a real-time notification system using RabbitMQ or Kafka?
+196. How would you implement an event-driven architecture for an e-commerce application?
+197. Your RabbitMQ queue is continuously growing. How would you investigate the issue?
+198. Your Kafka consumer is processing the same message multiple times. How would you debug it?
+199. A message is published successfully but never reaches the consumer. What would you check?
+200. Design a complete event-driven backend architecture using Node.js, Express, MongoDB, Redis and RabbitMQ/Kafka.

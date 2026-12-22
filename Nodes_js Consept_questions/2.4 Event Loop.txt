@@ -1,0 +1,32 @@
+
+2.4 Event Loop
+1. What is the Event Loop?
+2. Why does Node.js need an Event Loop?
+3. How does the Event Loop work internally?
+4. What is the relationship between the Call Stack and Event Loop?
+5. What is the relationship between Event Loop and Callbacks?
+6. What are the phases of the Node.js Event Loop?
+7. Explain the Timers phase.
+8. Explain the Pending Callbacks phase.
+9. Explain the Idle and Prepare phase.
+10. Explain the Poll phase.
+11. Explain the Check phase.
+12. Explain the Close Callbacks phase.
+13. What happens inside the Poll phase?
+14. What happens inside the Check phase?
+15. What happens inside the Timers phase?
+16. What happens when the Call Stack becomes empty?
+17. When does the Event Loop execute callbacks?
+18. What is Event Loop iteration?
+19. What is Event Loop starvation?
+20. What is Event Loop blocking?
+21. How can you detect Event Loop blocking?
+22. How can you prevent Event Loop blocking?
+23. What is Event Loop lag?
+24. How does Node.js handle timers internally?
+25. Does setTimeout(fn, 0) execute immediately?
+26. Does the Event Loop run in a separate thread?
+27. What is the difference between the browser Event Loop and Node.js Event Loop?
+28. How did the Event Loop behavior change in Node.js 20?
+29. How do asynchronous I/O callbacks interact with the Event Loop?
+30. What happens when there are no pending tasks in the Event Loop?

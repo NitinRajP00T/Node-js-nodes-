@@ -1,0 +1,31 @@
+
+15.9 Event-Driven Architecture and Microservices Messaging
+Subtopics
+- Event-driven architecture
+- Event producers and consumers
+- Event notification and event-carried state
+- Message-based microservices
+- Eventual consistency
+- Saga pattern
+- Outbox and CQRS patterns
+Interview Questions
+161. What is event-driven architecture (EDA)?
+162. What is an event in backend architecture?
+163. What are event producers and event consumers?
+164. What is the difference between event-driven and request-response architecture?
+165. What is event notification?
+166. What is event-carried state transfer?
+167. What is the difference between a command and an event?
+168. What is loose coupling in microservices?
+169. How does message-based communication help microservices?
+170. What is eventual consistency?
+171. Why is eventual consistency common in distributed systems?
+172. What is the Saga pattern?
+173. What is a choreography-based Saga?
+174. What is an orchestration-based Saga?
+175. What is the Outbox pattern?
+176. How does the Transactional Outbox pattern prevent lost events?
+177. What is the CQRS pattern?
+178. How does event-driven architecture improve scalability?
+179. What challenges can occur in event-driven microservices?
+180. How would you design event-driven communication between order, payment and notification services?

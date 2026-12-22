@@ -1,0 +1,116 @@
+7.10 – Mongoose Transactions and Sessions
+Next section
+ Questions only
+
+7.10.1 – Transaction Fundamentals
+1. What is a database transaction?
+2. Why do we need transactions in MongoDB?
+3. What is a transaction in Mongoose?
+4. What is the difference between a single-document operation and a multi-document transaction?
+5. What are ACID properties in database transactions?
+6. What is atomicity?
+7. What is consistency?
+8. What is isolation?
+9. What is durability?
+10. How does MongoDB support ACID transactions?
+11. When should you use transactions in a Node.js application?
+12. Can MongoDB perform atomic operations without transactions?
+13. What is the difference between atomicity and transactions?
+14. What happens when one operation inside a transaction fails?
+15. What are the limitations of MongoDB transactions?
+7.10.2 – Mongoose Sessions
+16. What is a session in MongoDB?
+17. What is a ClientSession?
+18. Why are sessions required for transactions?
+19. How do you create a session using Mongoose?
+20. What is the purpose of mongoose.startSession()?
+21. What is the difference between a session and a transaction?
+22. How do you associate a database operation with a session?
+23. What is the purpose of the session option?
+24. What happens when a query is executed without passing the active session?
+25. How do you end a session?
+26. What happens if you forget to call endSession()?
+27. Can multiple operations use the same session?
+28. Can one session execute multiple transactions sequentially?
+29. What happens when a session is used after it has ended?
+30. How do sessions maintain consistency across multiple collections?
+7.10.3 – Transaction Implementation
+31. How do you start a transaction in Mongoose?
+32. What is the purpose of startTransaction()?
+33. What is the purpose of commitTransaction()?
+34. What is the purpose of abortTransaction()?
+35. What is the difference between committing and aborting a transaction?
+36. How do you perform multiple database operations inside one transaction?
+37. How do you use try/catch/finally with transactions?
+38. Why should every database operation inside a transaction use the same session?
+39. How do you handle an error during transaction execution?
+40. What happens to database changes when a transaction is aborted?
+41. How do you implement transactions using withTransaction()?
+42. What is the difference between manual transaction management and withTransaction()?
+43. Does withTransaction() automatically commit or abort a transaction?
+44. How do you ensure sessions are properly cleaned up?
+45. How do you return an API response after a successful transaction?
+7.10.4 – Transaction Options and Isolation
+46. What are transaction options in MongoDB?
+47. What is the purpose of readConcern?
+48. What is the purpose of writeConcern?
+49. What is the purpose of readPreference?
+50. What is snapshot isolation?
+51. What is the default read concern for transactions?
+52. What is the difference between local and majority read concern?
+53. What is the difference between acknowledged and majority write concern?
+54. How do transaction timeouts work?
+55. What is the purpose of maxCommitTimeMS?
+56. What happens when a transaction exceeds its allowed execution time?
+57. Can you modify transaction options after starting a transaction?
+58. How do read and write concerns affect transaction consistency?
+59. What is a transient transaction error?
+60. How do you handle transaction retry scenarios?
+7.10.5 – Transactions with CRUD and Aggregation
+61. How do you perform an insert operation inside a transaction?
+62. How do you perform an update operation inside a transaction?
+63. How do you perform a delete operation inside a transaction?
+64. How do you execute find() inside a transaction?
+65. How do you use findOneAndUpdate() inside a transaction?
+66. How do you execute insertMany() inside a transaction?
+67. How do you execute bulkWrite() inside a transaction?
+68. How do you execute aggregation pipelines inside a transaction?
+69. How do you use populate() with transaction sessions?
+70. Can you use Promise.all() for parallel operations inside one transaction?
+71. What are the risks of executing parallel operations in the same transaction?
+72. How do you ensure that all CRUD operations participate in the same transaction?
+73. What happens if one operation does not receive the session?
+74. Can you perform operations across multiple collections in one transaction?
+75. Can you perform transactions across multiple databases?
+7.10.6 – Advanced Transaction Concepts
+76. What is a replica set?
+77. Why are replica sets important for MongoDB transactions?
+78. Can multi-document transactions run on a standalone MongoDB server?
+79. What is a sharded cluster?
+80. What are distributed transactions?
+81. What is the difference between replica set transactions and sharded cluster transactions?
+82. What is a write conflict?
+83. How does MongoDB handle concurrent transactions?
+84. What is transaction retry behavior?
+85. What is the difference between transient transaction errors and unknown commit results?
+86. What happens when a network failure occurs during commit?
+87. How do you handle an unknown transaction commit result?
+88. What is transaction lifetime?
+89. Why should transactions be kept short?
+90. How do long-running transactions affect database performance?
+7.10.7 – Practical Transaction Scenarios
+91. How would you transfer money between two bank accounts using a transaction?
+92. How would you ensure that a wallet debit and credit happen atomically?
+93. How would you create an order and its order items in one transaction?
+94. How would you update product inventory when an order is placed?
+95. How would you prevent an order from being created if payment processing fails?
+96. How would you implement a wallet recharge system using transactions?
+97. How would you handle a failed payment after inventory has been reserved?
+98. How would you implement a booking system that prevents double booking?
+99. How would you update a user's balance and transaction history consistently?
+100. How would you handle multiple concurrent requests updating the same document?
+101. How would you rollback changes when a business operation fails?
+102. How would you implement a transaction-safe API in Express?
+103. How would you handle a database connection failure during a transaction?
+104. How would you prevent duplicate order creation during transaction retries?
+105. How would you design transaction handling for a high-traffic e-commerce application?

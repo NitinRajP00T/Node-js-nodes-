@@ -1,0 +1,388 @@
+Section 3: Node.js Modules & Package Management
+Interview Question Bank | Basic → Advanced → Practical Scenarios
+3.1 Module Fundamentals
+1. What is a module in Node.js?
+2. Why do we use modules in Node.js?
+3. What are the advantages of modular programming?
+4. What is the difference between a module and a package?
+5. What are the different types of modules in Node.js?
+6. What are built-in modules?
+7. What are local modules?
+8. What are third-party modules?
+9. What is module encapsulation?
+10. What is module scope in Node.js?
+11. How does Node.js identify a module?
+12. How does Node.js load a module?
+13. What happens internally when a module is imported?
+14. What is the difference between importing and exporting a module?
+15. Can one module import another module multiple times?
+3.2 CommonJS Modules
+16. What is CommonJS?
+17. Why was CommonJS introduced?
+18. What is the require() function?
+19. How does require() work internally?
+20. What is module.exports?
+21. What is the exports object?
+22. What is the difference between module.exports and exports?
+23. Why does exports = {} not work as expected?
+24. How do you export a single function using CommonJS?
+25. How do you export multiple functions from a module?
+26. How do you export a class using CommonJS?
+27. How do you export an object from a module?
+28. Can we export variables using CommonJS?
+29. Can we import JSON files using require()?
+30. Can we import Node.js built-in modules using require()?
+31. What happens when a required module does not exist?
+32. What is the return value of require()?
+33. Can require() be used conditionally?
+34. Can we use require() inside a function?
+35. What is the difference between require() and module.require()?
+3.3 ES Modules (ESM)
+36. What are ES Modules?
+37. Why were ES Modules introduced?
+38. What is the difference between CommonJS and ES Modules?
+39. What is the import statement?
+40. What is the export statement?
+41. What is a named export?
+42. What is a default export?
+43. What is the difference between named and default exports?
+44. Can a module have multiple named exports?
+45. Can a module have multiple default exports?
+46. How do you rename an imported variable?
+47. What is an import alias?
+48. What is namespace import?
+49. What is the import * as syntax?
+50. What is dynamic import?
+51. What is the difference between static and dynamic imports?
+52. What is top-level await?
+53. Can we use await outside an async function in ES Modules?
+54. How do you import JSON files in ES Modules?
+55. How do you import Node.js built-in modules using ESM?
+56. What happens when an imported module does not exist?
+57. Are ES Module imports hoisted?
+58. What is live binding in ES Modules?
+59. What is the difference between live bindings and copied values?
+60. Can we conditionally import modules using ESM?
+3.4 CommonJS vs ES Modules
+61. What are the major differences between CommonJS and ES Modules?
+62. Which module system is synchronous?
+63. Which module system supports asynchronous loading?
+64. How does module caching differ between CommonJS and ESM?
+65. How does module resolution differ between CommonJS and ESM?
+66. Can CommonJS import an ES Module?
+67. Can ES Modules import CommonJS modules?
+68. What happens when you mix require() and import?
+69. What are the limitations of CommonJS?
+70. What are the advantages of ES Modules?
+71. Which module system would you choose for a new Node.js project and why?
+72. What are interoperability issues between CommonJS and ESM?
+3.5 Module Resolution
+73. What is module resolution in Node.js?
+74. How does Node.js resolve a module path?
+75. What is the difference between relative and absolute module paths?
+76. How does Node.js resolve ./module?
+77. How does Node.js resolve ../module?
+78. How does Node.js resolve a package imported by name?
+79. What is the node_modules directory?
+80. How does Node.js search for a package inside node_modules?
+81. What is the purpose of NODE_PATH?
+82. What is the difference between file-based and package-based module resolution?
+83. What is the role of package.json in module resolution?
+84. What is the role of the main field?
+85. What is the role of the exports field?
+86. What is the role of the imports field?
+87. What happens when Node.js cannot resolve a module?
+88. What is the MODULE_NOT_FOUND error?
+89. How does Node.js resolve directory imports?
+90. How does module resolution work for nested dependencies?
+3.6 Package.json
+91. What is package.json?
+92. Why is package.json important in a Node.js project?
+93. How do you create a package.json file?
+94. What is the purpose of npm init?
+95. What is the difference between npm init and npm init -y?
+96. What is the name field?
+97. What is the version field?
+98. What is the description field?
+99. What is the main field?
+100. What is the type field?
+101. What is the scripts field?
+102. What is the dependencies field?
+103. What is the devDependencies field?
+104. What is the peerDependencies field?
+105. What is the optionalDependencies field?
+106. What is the bundledDependencies field?
+107. What is the engines field?
+108. What is the private field?
+109. What is the repository field?
+110. What is the license field?
+111. What is the bin field?
+112. What is the files field?
+113. What is the workspaces field?
+114. What is the difference between main, module, and exports?
+115. What happens if the type field is set to module?
+116. What happens if the type field is set to commonjs?
+117. What is the difference between .mjs, .cjs, and .js files?
+118. How do you configure a package to support both CommonJS and ESM?
+3.7 NPM Fundamentals
+119. What is NPM?
+120. What is the difference between Node.js and NPM?
+121. What is NPM Registry?
+122. What is the purpose of the NPM CLI?
+123. What happens when you run npm install?
+124. What is the difference between npm install and npm i?
+125. What is the difference between local and global installation?
+126. What is the -g flag in NPM?
+127. What is the purpose of npm uninstall?
+128. What is the purpose of npm update?
+129. What is the purpose of npm list?
+130. What is the purpose of npm list --depth=0?
+131. What is the purpose of npm outdated?
+132. What is the purpose of npm view?
+133. What is the purpose of npm info?
+134. What is the purpose of npm search?
+135. What is the purpose of npm cache?
+136. What is the purpose of npm root?
+137. What is the purpose of npm prefix?
+138. What is the difference between npm install and npm ci?
+139. What is the purpose of npm prune?
+140. What is the purpose of npm dedupe?
+3.8 Dependency Management
+141. What is a dependency?
+142. What is the difference between dependencies and devDependencies?
+143. What are peer dependencies?
+144. What are optional dependencies?
+145. What are bundled dependencies?
+146. What is a transitive dependency?
+147. What is a direct dependency?
+148. What is a dependency tree?
+149. What is dependency version conflict?
+150. What happens when two packages require different versions of the same dependency?
+151. How does NPM manage nested dependencies?
+152. What is dependency hoisting?
+153. What is dependency deduplication?
+154. What is the difference between installing a dependency with -D and -S?
+155. How do you install a specific version of a package?
+156. How do you install the latest version of a package?
+157. How do you install a package without saving it to package.json?
+158. How do you install a package only for development?
+159. How do you remove unused dependencies?
+160. How do you identify unused dependencies?
+161. How do you handle dependency conflicts?
+162. How do you manage dependencies in a production environment?
+3.9 Semantic Versioning (SemVer)
+163. What is Semantic Versioning?
+164. What does MAJOR.MINOR.PATCH mean?
+165. What is a major version update?
+166. What is a minor version update?
+167. What is a patch version update?
+168. What does ^ mean in a package version?
+169. What does ~ mean in a package version?
+170. What is the difference between ^ and ~?
+171. What does * mean in a package version?
+172. What does latest mean in package installation?
+173. What is a prerelease version?
+174. What is a version range?
+175. What is an exact version pin?
+176. What is the difference between 1.2.3, ^1.2.3, and ~1.2.3?
+177. How can version ranges introduce breaking changes?
+178. How do you safely upgrade package versions?
+3.10 Package Lock Files
+179. What is package-lock.json?
+180. Why is package-lock.json important?
+181. What information does package-lock.json contain?
+182. What is the difference between package.json and package-lock.json?
+183. Why should we commit package-lock.json to Git?
+184. What happens if package-lock.json is deleted?
+185. What happens when package.json and package-lock.json are inconsistent?
+186. What is the purpose of npm ci?
+187. Why is npm ci preferred in CI/CD pipelines?
+188. Does npm ci modify package.json?
+189. What happens if a dependency version changes in package.json but not in the lock file?
+190. How do you regenerate a lock file?
+191. What is the difference between npm install and npm ci regarding reproducible builds?
+3.11 NPM Scripts and NPX
+192. What are NPM scripts?
+193. Why do we use the scripts field in package.json?
+194. How do you create a custom NPM script?
+195. How do you execute an NPM script?
+196. What is the difference between npm run and npm start?
+197. What is the purpose of pre and post lifecycle scripts?
+198. What are NPM lifecycle events?
+199. What is NPX?
+200. Why was NPX introduced?
+201. What is the difference between npx and npm?
+202. What is the difference between npx and npm exec?
+203. How does NPX execute a package?
+204. Can NPX execute a package without globally installing it?
+205. How do you pass arguments to an NPM script?
+206. How do you run multiple scripts sequentially?
+207. How do you run multiple scripts in parallel?
+208. How do you pass environment variables to NPM scripts?
+3.12 Module Caching
+209. What is module caching in Node.js?
+210. Why does Node.js cache modules?
+211. How does CommonJS module caching work?
+212. What happens when the same module is required multiple times?
+213. Does Node.js execute a cached module again?
+214. What is require.cache?
+215. How do you remove a module from the require cache?
+216. What is the difference between module caching and application-level caching?
+217. How can module caching cause unexpected behavior?
+218. How does module caching affect singleton objects?
+219. How does module caching behave when circular dependencies exist?
+220. How does ESM module caching work?
+3.13 Circular Dependencies
+221. What is a circular dependency?
+222. How do circular dependencies occur?
+223. What problems can circular dependencies cause?
+224. How does CommonJS handle circular dependencies?
+225. How does ESM handle circular dependencies?
+226. What happens when module A imports module B and module B imports module A?
+227. How can you identify circular dependencies?
+228. How do you avoid circular dependencies?
+229. How can dependency injection help prevent circular dependencies?
+230. How would you refactor two modules that depend on each other?
+3.14 Package Manager Alternatives
+231. What is Yarn?
+232. What is PNPM?
+233. What is the difference between NPM, Yarn, and PNPM?
+234. What is Yarn Classic?
+235. What is Yarn Berry?
+236. What is the purpose of yarn.lock?
+237. What is the purpose of pnpm-lock.yaml?
+238. How does PNPM manage disk space?
+239. What is the PNPM content-addressable store?
+240. What is the difference between NPM's node_modules structure and PNPM's structure?
+241. What is Plug'n'Play in Yarn?
+242. What are the advantages and disadvantages of using PNPM?
+243. How do you migrate an NPM project to PNPM?
+244. Can multiple package managers be used in one project?
+245. Why should a project standardize on one package manager?
+246. What is the packageManager field in package.json?
+3.15 Workspaces and Monorepos
+247. What is a monorepo?
+248. What is a multi-repository architecture?
+249. What are NPM Workspaces?
+250. Why do we use workspaces?
+251. How do you configure NPM Workspaces?
+252. How do you create multiple packages inside one repository?
+253. How do workspaces share dependencies?
+254. What is workspace dependency linking?
+255. What is the difference between a monorepo and a monolithic application?
+256. What are the advantages and disadvantages of monorepos?
+257. What is Turborepo?
+258. What is Nx?
+259. What is Lerna?
+260. How do you manage shared libraries in a monorepo?
+3.16 Private Packages and Registry Management
+261. What is an NPM Registry?
+262. What is a private NPM package?
+263. How do you publish a private package?
+264. What is the purpose of .npmrc?
+265. What is the difference between project-level and user-level .npmrc?
+266. How do you configure a custom NPM registry?
+267. How do you authenticate with a private registry?
+268. What are NPM access tokens?
+269. How do you manage registry credentials securely?
+270. How do you install packages from GitHub repositories?
+271. How do you install a package directly from a Git URL?
+272. What is a scoped package?
+273. What is the purpose of the @scope/package-name format?
+3.17 Creating and Publishing Custom NPM Packages
+274. How do you create a custom NPM package?
+275. What is the purpose of npm pack?
+276. What is the purpose of npm publish?
+277. What is the purpose of npm version?
+278. How do you publish a package with a specific version?
+279. What is the purpose of npm unpublish?
+280. What is the difference between npm publish and npm pack?
+281. How do you create a scoped NPM package?
+282. How do you publish a package as public?
+283. How do you publish a package as private?
+284. How do you prevent sensitive files from being published?
+285. What is the purpose of .npmignore?
+286. What is the difference between .npmignore and .gitignore?
+287. How do you create package documentation?
+288. How do you manage backward compatibility in a published package?
+3.18 Security and Supply Chain
+289. What are dependency vulnerabilities?
+290. What is the purpose of npm audit?
+291. What is the difference between npm audit and npm audit fix?
+292. What is a dependency supply-chain attack?
+293. What is a malicious NPM package?
+294. What is typosquatting in package management?
+295. What is dependency confusion?
+296. What are package integrity checks?
+297. What is the integrity field in package-lock.json?
+298. How do you check whether a dependency is safe?
+299. How do you handle a vulnerable transitive dependency?
+300. Why should dependencies be regularly updated?
+301. What are the risks of installing unknown NPM packages?
+302. How do you prevent accidental exposure of NPM tokens?
+303. What is the purpose of npm audit signatures?
+304. How do you manage dependency security in CI/CD pipelines?
+3.19 Advanced Module Concepts
+305. What is conditional exports in Node.js?
+306. What is the purpose of the exports field in a package?
+307. What is the difference between exports and imports?
+308. What is package encapsulation?
+309. What are subpath exports?
+310. What are subpath imports?
+311. What is the purpose of the node: prefix?
+312. What is the difference between node:fs and fs?
+313. What is the createRequire() function?
+314. When would you use createRequire() inside an ES Module?
+315. What is import.meta?
+316. What is import.meta.url?
+317. What is import.meta.dirname?
+318. What is import.meta.resolve()?
+319. What is module customization in Node.js?
+320. What are custom module loaders?
+321. What is the difference between module loading and module linking?
+322. What are import attributes?
+323. How do module formats affect application startup time?
+3.20 Practical and Scenario-Based Questions
+324. Your application works locally but fails after deployment with MODULE_NOT_FOUND. How would you investigate?
+325. Your project uses CommonJS, but a dependency supports only ESM. How would you handle it?
+326. Two modules import each other and produce undefined values. How would you debug the issue?
+327. Your application has different dependency versions on two developers' machines. How would you solve this?
+328. A production deployment installs different dependency versions from local development. How would you prevent this?
+329. Your package-lock.json has conflicts after merging two Git branches. How would you resolve them?
+330. An NPM package works locally but fails in a production environment. What would you investigate?
+331. Your project contains unused dependencies. How would you identify and remove them?
+332. A dependency update breaks your application. How would you investigate and roll back?
+333. Your application has a vulnerable transitive dependency. How would you fix it?
+334. Your team wants to share common utility functions across multiple Node.js projects. How would you approach this?
+335. Your organization needs to use private NPM packages. How would you configure package access?
+336. Your application startup is slow because of many dependencies. How would you investigate?
+337. You need to support both CommonJS and ES Modules in a custom library. How would you design its package structure?
+338. Your team wants to standardize dependency versions across multiple services. How would you implement this?
+339. A package is installed globally but cannot be accessed from your project. What could be the reason?
+340. Your CI/CD pipeline fails because npm ci reports a lock-file mismatch. How would you resolve it?
+341. Your package works in development but some files are missing after publishing. How would you debug it?
+342. You need to execute a package without installing it globally. Which approach would you use?
+343. A package installation hangs or fails repeatedly. How would you troubleshoot it?
+344. Your project needs different scripts for development, testing, staging, and production. How would you organize them?
+3.21 Output-Based and Coding Questions
+345. What will happen when module.exports is reassigned after exports has been modified?
+346. What will happen if the same CommonJS module is required twice?
+347. What will happen if a module exports a function and another module imports it as an object?
+348. What will happen if two modules have circular dependencies?
+349. What will happen if you use require() inside an ES Module?
+350. What will happen if you use import in a CommonJS file without proper configuration?
+351. What will happen if "type": "module" is added to package.json?
+352. What will happen if a .cjs file is created inside a project configured as ESM?
+353. What will happen if a .mjs file is created inside a CommonJS project?
+354. Write a custom CommonJS module that exports multiple utility functions.
+355. Write an ES Module that exports and imports multiple functions.
+356. Create a Node.js project using ES Modules.
+357. Create a custom logger module and reuse it across multiple files.
+358. Create a custom calculator package and import it into another project.
+359. Create a reusable validation utility package.
+360. Create a package that supports both CommonJS and ES Modules.
+361. Write a script to display all installed dependencies.
+362. Write a script to identify outdated dependencies.
+363. Write a script to check whether a particular package is installed.
+364. Create NPM scripts for development, production, testing, and debugging.
+365. Create a monorepo with two Node.js packages using NPM Workspaces.

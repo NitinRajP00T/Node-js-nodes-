@@ -1,0 +1,28 @@
+
+12.9 Practical, Scenario-Based and Coding Questions
+165. How would you implement secure user registration and login?
+166. How would you implement password hashing using bcrypt?
+167. How would you implement JWT authentication in Express?
+168. How would you implement access and refresh token authentication?
+169. How would you implement refresh token rotation?
+170. How would you implement logout with JWT?
+171. How would you invalidate a compromised refresh token?
+172. How would you implement Google OAuth login?
+173. How would you implement role-based authorization?
+174. How would you protect admin-only APIs?
+175. How would you prevent users from accessing another user's data?
+176. How would you implement OTP-based login?
+177. How would you implement account lockout after repeated failed logins?
+178. How would you prevent brute force attacks?
+179. How would you secure an Express API against NoSQL injection?
+180. How would you implement secure cookie-based authentication?
+181. How would you prevent CSRF in a cookie-based authentication system?
+182. How would you handle CORS in production?
+183. How would you implement API rate limiting using Redis?
+184. How would you secure file upload APIs?
+185. How would you securely store passwords and authentication tokens?
+186. How would you design authentication for multiple microservices?
+187. How would you implement webhook signature verification?
+188. How would you secure payment APIs against duplicate requests?
+189. How would you investigate a suspected account compromise?
+190. Design a complete production-ready authentication and authorization system using Node.js, Express, MongoDB and Redis.

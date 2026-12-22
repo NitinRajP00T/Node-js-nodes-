@@ -1,0 +1,38 @@
+
+10.5 Memory Management and Optimization
+Subtopics
+1. Node.js Memory Architecture
+2. Heap Memory
+3. Stack Memory
+4. V8 Engine Memory Management
+5. Garbage Collection
+6. Memory Leaks
+7. Memory Leak Detection
+8. Heap Snapshots
+9. Process Memory Usage
+10. Buffer Memory
+11. External Memory
+12. Memory Limits
+13. Large Object Handling
+14. Memory Optimization Techniques
+Interview Questions
+86. How does memory management work in Node.js?
+87. What is heap memory?
+88. What is stack memory?
+89. What is garbage collection?
+90. How does the V8 engine manage memory?
+91. What is a memory leak?
+92. What are common causes of memory leaks in Node.js?
+93. How do you identify memory leaks?
+94. What is a heap snapshot?
+95. How do you analyze a heap snapshot?
+96. What is process.memoryUsage()?
+97. What is the difference between heapUsed and heapTotal?
+98. What is external memory?
+99. What is Buffer memory?
+100. How do global variables contribute to memory leaks?
+101. How can event listeners cause memory leaks?
+102. How do you prevent memory leaks?
+103. How do you handle large files without consuming excessive memory?
+104. What is the Node.js heap size limit?
+105. How do you optimize memory usage in production?

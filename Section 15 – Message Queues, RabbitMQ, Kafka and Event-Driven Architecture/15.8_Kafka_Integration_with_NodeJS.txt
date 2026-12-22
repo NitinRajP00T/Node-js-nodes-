@@ -1,0 +1,31 @@
+
+15.8 Kafka Integration with Node.js
+Subtopics
+- Kafka Node.js integration
+- KafkaJS package
+- Producer implementation
+- Consumer implementation
+- Topic creation and subscription
+- Offset handling
+- Error handling and reconnection
+Interview Questions
+141. How do you integrate Kafka with Node.js?
+142. What is KafkaJS?
+143. How do you install KafkaJS in a Node.js project?
+144. How do you connect a Node.js application to a Kafka broker?
+145. How do you create a Kafka producer using KafkaJS?
+146. How do you send a message to a Kafka topic?
+147. How do you create a Kafka consumer?
+148. How do you subscribe to a Kafka topic?
+149. What is the purpose of consumer.run()?
+150. How do you process Kafka messages in Node.js?
+151. How do you access the message value from a Kafka consumer?
+152. How do you handle errors in KafkaJS?
+153. How do you disconnect a Kafka producer and consumer?
+154. How do you configure a consumer group ID?
+155. How do you manage offsets using KafkaJS?
+156. How do you handle failed message processing?
+157. How would you create an order-event producer using Node.js?
+158. How would you create a notification consumer using KafkaJS?
+159. How would you implement multiple Kafka consumers in a Node.js application?
+160. How would you troubleshoot a Node.js Kafka consumer that is not receiving messages?

@@ -1,0 +1,118 @@
+7.12 – Mongoose Schema Design and Advanced Concepts
+Next section
+ Questions only
+
+
+File name: 7.12 Mongoose Schema Design and Advanced Concepts.txt
+7.12.1 – Advanced Schema Design
+1. What is schema design in Mongoose?
+2. Why is proper schema design important in MongoDB?
+3. What factors should you consider before designing a Mongoose schema?
+4. What is the difference between a schema and a model?
+5. What is a nested schema?
+6. What is a subdocument in Mongoose?
+7. What is the difference between a nested object and a subdocument?
+8. What is a single nested schema?
+9. What is an array of subdocuments?
+10. How do you define reusable schemas?
+11. What is schema composition?
+12. How do you define optional and required fields?
+13. What is the purpose of the _id field in subdocuments?
+14. How do you disable _id for subdocuments?
+15. How do you design schemas for frequently changing application requirements?
+7.12.2 – Schema Types and Advanced Options
+16. What are Mongoose schema types?
+17. What is the difference between String, Number, Boolean and Date schema types?
+18. What is Schema.Types.ObjectId?
+19. What is Schema.Types.Mixed?
+20. What is Schema.Types.Decimal128?
+21. What is Schema.Types.Map?
+22. What is Schema.Types.Buffer?
+23. What is the purpose of the default option?
+24. What is the purpose of the immutable option?
+25. What is the purpose of the select option?
+26. What is the purpose of the alias option?
+27. What is the purpose of the lowercase option?
+28. What is the purpose of the uppercase option?
+29. What is the purpose of the trim option?
+30. What is the purpose of the set and get options?
+7.12.3 – Schema Methods and Statics
+31. What are instance methods in Mongoose?
+32. What are static methods in Mongoose?
+33. What is the difference between instance methods and static methods?
+34. How do you define a custom instance method?
+35. How do you define a custom static method?
+36. How do you call an instance method on a document?
+37. How do you call a static method on a model?
+38. What is the difference between a schema method and a model method?
+39. How do you implement reusable business logic using schema methods?
+40. Why should methods be defined before compiling a model?
+41. Can instance methods access the current document using this?
+42. Can static methods access the model using this?
+43. How do you pass arguments to custom schema methods?
+44. How do you handle asynchronous operations inside custom methods?
+45. When should business logic be implemented in a service layer instead of schema methods?
+7.12.4 – Virtuals, Getters and Setters
+46. What are virtual properties in Mongoose?
+47. Why do we use virtuals?
+48. What is the difference between a virtual property and a stored database field?
+49. How do you define a virtual property?
+50. What is a virtual getter?
+51. What is a virtual setter?
+52. How do you create a full name virtual from first name and last name?
+53. How do you enable virtuals in JSON output?
+54. What is the difference between getters and virtuals?
+55. What is the difference between setters and middleware?
+56. How do getters transform values when retrieving documents?
+57. How do setters transform values before storing documents?
+58. Can virtual properties be used in normal MongoDB queries?
+59. How do virtual populate and normal virtual properties differ?
+60. What are the limitations of virtual properties?
+7.12.5 – Discriminators and Schema Reuse
+61. What are discriminators in Mongoose?
+62. Why do we use discriminators?
+63. What is a discriminator key?
+64. How do you create a discriminator in Mongoose?
+65. What is the difference between discriminators and separate models?
+66. How do discriminators support inheritance-like behavior?
+67. Can multiple discriminators share the same collection?
+68. How do you define different fields for different discriminator models?
+69. How do you query documents belonging to a specific discriminator?
+70. What are the limitations of discriminators?
+71. What is a schema plugin in Mongoose?
+72. Why do we use schema plugins?
+73. How do you create a custom Mongoose plugin?
+74. How do you apply a plugin to a schema?
+75. What is the difference between a global plugin and a schema-level plugin?
+7.12.6 – Schema Versioning and Advanced Behavior
+76. What is schema versioning?
+77. Why is schema versioning important in production applications?
+78. What is the purpose of versionKey?
+79. What is the default version key in Mongoose?
+80. What is optimistic concurrency control?
+81. How does Mongoose detect concurrent document modifications?
+82. What is the purpose of the optimisticConcurrency option?
+83. What is the difference between schema versioning and application versioning?
+84. How do you handle changes to an existing schema?
+85. What is a database migration?
+86. How do you migrate existing documents when a schema changes?
+87. What is backward compatibility in schema design?
+88. How do you handle deprecated fields?
+89. How do you prevent breaking changes during schema migrations?
+90. How do you design schemas that support future application changes?
+7.12.7 – Practical Schema Design Scenarios
+91. How would you design a user schema for an authentication system?
+92. How would you design an e-commerce product schema?
+93. How would you design an order schema with multiple products?
+94. How would you design a shopping cart schema?
+95. How would you design a payment transaction schema?
+96. How would you design a notification schema?
+97. How would you design a chat application schema?
+98. How would you design a social media post schema?
+99. How would you design a comment and reply schema?
+100. How would you design a role-based access control schema?
+101. How would you design a schema for an employee management system?
+102. How would you decide between embedding and referencing in a large application?
+103. How would you handle frequently updated fields in schema design?
+104. How would you design a schema for storing user activity logs?
+105. How would you optimize schema design for a high-traffic application?

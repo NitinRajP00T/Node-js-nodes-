@@ -1,0 +1,37 @@
+
+12.7 API Security and Protection
+Subtopics
+1. API Security Fundamentals
+2. API Authentication
+3. API Authorization
+4. API Rate Limiting
+5. IP-Based Restrictions
+6. Request Validation
+7. Payload Size Limits
+8. Request Sanitization
+9. API Keys
+10. HMAC Authentication
+11. HTTPS Enforcement
+12. TLS Certificates
+13. Secure Error Handling
+14. API Gateway Security
+15. Webhook Signature Verification
+16. Idempotency Keys
+Interview Questions
+129. What is API security?
+130. How do you secure REST APIs?
+131. What is API key authentication?
+132. What is HMAC authentication?
+133. What is the difference between API keys and JWT?
+134. How do you implement rate limiting?
+135. Why should request payload sizes be limited?
+136. How do you validate incoming API requests?
+137. What is request sanitization?
+138. Why should APIs use HTTPS?
+139. What is TLS?
+140. How do you secure API error responses?
+141. How do you verify webhook signatures?
+142. What is an idempotency key?
+143. Why are idempotency keys important in payment APIs?
+144. How do you secure internal APIs between microservices?
+145. How do you prevent unauthorized API access?

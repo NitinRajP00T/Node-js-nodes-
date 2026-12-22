@@ -1,0 +1,31 @@
+6.1 MongoDB Fundamentals
+1. What is MongoDB?
+2. Why is MongoDB called a NoSQL database?
+3. What are the main features of MongoDB?
+4. What are the advantages of MongoDB?
+5. What are the disadvantages of MongoDB?
+6. What is the difference between SQL and NoSQL databases?
+7. What is the difference between MongoDB and MySQL?
+8. What is the difference between MongoDB and PostgreSQL?
+9. What are the different types of NoSQL databases?
+10. What type of NoSQL database is MongoDB?
+11. What is a document-oriented database?
+12. What is a document in MongoDB?
+13. What is a collection in MongoDB?
+14. What is a database in MongoDB?
+15. What is a field in MongoDB?
+16. What is a BSON document?
+17. What is BSON?
+18. What is the difference between JSON and BSON?
+19. Why does MongoDB use BSON instead of JSON internally?
+20. What is the maximum BSON document size?
+21. What is the _id field?
+22. What is ObjectId?
+23. How is ObjectId generated?
+24. What information is stored inside an ObjectId?
+25. Can MongoDB work without an _id field?
+26. What is the default data type of _id?
+27. What is the difference between a document and a row?
+28. What is the difference between a collection and a table?
+29. What is schema flexibility?
+30. Does MongoDB support schema validation?

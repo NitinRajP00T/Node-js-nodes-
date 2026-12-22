@@ -1,0 +1,32 @@
+
+4.5 Middleware Fundamentals
+86. What is middleware in Express.js?
+87. Why do we use middleware?
+88. How does middleware work internally?
+89. What is the middleware execution flow?
+90. What are the different types of middleware in Express.js?
+91. What is application-level middleware?
+92. What is router-level middleware?
+93. What is built-in middleware?
+94. What is third-party middleware?
+95. What is error-handling middleware?
+96. What are the req, res, and next parameters?
+97. What is the purpose of the next() function?
+98. What happens if next() is not called?
+99. What happens if next() is called multiple times?
+100. What is next('route')?
+101. What is next('router')?
+102. What is middleware chaining?
+103. How does Express execute multiple middleware functions?
+104. Does middleware execute sequentially or in parallel?
+105. What determines middleware execution order?
+106. Can middleware modify the request object?
+107. Can middleware modify the response object?
+108. Can middleware terminate the request-response cycle?
+109. What happens when middleware sends a response without calling next()?
+110. Can middleware be asynchronous?
+111. How do you pass data between middleware functions?
+112. How do you create reusable middleware?
+113. How do you apply middleware to a specific route?
+114. How do you apply middleware globally?
+115. What are common mistakes when writing custom middleware?

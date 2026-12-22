@@ -1,0 +1,22 @@
+
+2.9 Blocking and Non-Blocking I/O
+1. What is I/O?
+2. What is blocking I/O?
+3. What is non-blocking I/O?
+4. What is synchronous I/O?
+5. What is asynchronous I/O?
+6. What is the difference between blocking and non-blocking operations?
+7. What is the difference between synchronous and asynchronous execution?
+8. Is non-blocking I/O always asynchronous?
+9. How does Node.js handle non-blocking I/O?
+10. What is callback-based I/O?
+11. What is Promise-based I/O?
+12. What is the difference between synchronous and asynchronous file operations?
+13. What happens when you use fs.readFileSync()?
+14. Why should synchronous file operations generally be avoided in production request handlers?
+15. How does non-blocking I/O improve server scalability?
+16. What happens when an asynchronous operation completes?
+17. Can asynchronous code still block the Event Loop?
+18. Give examples of blocking operations in Node.js.
+19. Give examples of non-blocking operations in Node.js.
+20. How do you identify blocking code in a backend application?

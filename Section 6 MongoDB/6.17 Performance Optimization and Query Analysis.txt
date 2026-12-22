@@ -1,0 +1,31 @@
+6.17 Performance Optimization and Query Analysis
+401. What is query optimization in MongoDB?
+402. What factors affect MongoDB query performance?
+403. What is the explain() method?
+404. What are the different verbosity modes of explain()?
+405. What is the difference between queryPlanner and executionStats?
+406. What is the COLLSCAN stage?
+407. What is the IXSCAN stage?
+408. What is the FETCH stage?
+409. What is the SORT stage?
+410. What is the LIMIT stage?
+411. What is the totalDocsExamined metric?
+412. What is the totalKeysExamined metric?
+413. What is the executionTimeMillis metric?
+414. How do you identify a slow query?
+415. What is the MongoDB slow query log?
+416. What is the database profiler?
+417. What are profiler levels?
+418. How do you enable the database profiler?
+419. How do you analyze a query execution plan?
+420. What is a blocking sort?
+421. What is an in-memory sort?
+422. How do indexes eliminate in-memory sorting?
+423. How do you optimize queries with multiple filters?
+424. How do you optimize queries involving large arrays?
+425. How do you optimize $lookup operations?
+426. How do you optimize aggregation pipelines?
+427. Why should unnecessary fields be excluded from query results?
+428. How does projection reduce query cost?
+429. What is covered query optimization?
+430. How do you identify and fix slow MongoDB queries?

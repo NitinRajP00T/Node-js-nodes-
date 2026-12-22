@@ -1,0 +1,29 @@
+
+2.12 EventEmitter
+1. What is EventEmitter in Node.js?
+2. Why is EventEmitter used?
+3. What is the events module?
+4. How does EventEmitter work internally?
+5. What is an event?
+6. What is an event listener?
+7. What is the on() method?
+8. What is the emit() method?
+9. What is the once() method?
+10. What is the off() method?
+11. What is the removeListener() method?
+12. What is the removeAllListeners() method?
+13. What is the listenerCount() method?
+14. What is the eventNames() method?
+15. What is the setMaxListeners() method?
+16. What happens when an event is emitted without listeners?
+17. What is the special error event?
+18. What happens when an error event has no listener?
+19. Are EventEmitter listeners executed synchronously or asynchronously?
+20. How do you pass arguments through an event?
+21. Can multiple listeners subscribe to the same event?
+22. What is a memory leak in EventEmitter?
+23. What is a listener leak?
+24. How do you prevent EventEmitter memory leaks?
+25. What is the difference between EventEmitter and Observer Pattern?
+26. How can EventEmitter be used for decoupled application architecture?
+27. How would you implement a custom EventEmitter?

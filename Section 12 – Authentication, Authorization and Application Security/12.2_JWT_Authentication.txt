@@ -1,0 +1,46 @@
+
+12.2 JWT Authentication
+Subtopics
+1. Introduction to JWT
+2. JWT Structure
+3. Header
+4. Payload
+5. Signature
+6. JWT Signing
+7. JWT Verification
+8. Access Tokens
+9. Refresh Tokens
+10. Token Expiration
+11. Token Revocation
+12. Token Blacklisting
+13. JWT Secret
+14. JWT Algorithms
+15. JWT Authentication Middleware
+16. Stateless Authentication
+17. JWT Security Best Practices
+Interview Questions
+21. What is JWT?
+22. Why is JWT used in backend applications?
+23. Explain the three parts of a JWT.
+24. What is the JWT header?
+25. What is the JWT payload?
+26. What is the JWT signature?
+27. How does JWT authentication work?
+28. What is the difference between JWT signing and verification?
+29. What is an access token?
+30. What is a refresh token?
+31. What is the difference between access and refresh tokens?
+32. Why should access tokens have a short expiration time?
+33. What happens when a JWT expires?
+34. How do you verify a JWT in Node.js?
+35. What is the purpose of a JWT secret?
+36. What are JWT signing algorithms?
+37. What is token revocation?
+38. What is token blacklisting?
+39. How do you implement JWT authentication middleware?
+40. Why is JWT considered stateless authentication?
+41. Can JWT payload data be encrypted?
+42. Is JWT secure if its payload contains sensitive information?
+43. How do you prevent JWT theft?
+44. Where should access tokens be stored?
+45. What are common JWT security mistakes?

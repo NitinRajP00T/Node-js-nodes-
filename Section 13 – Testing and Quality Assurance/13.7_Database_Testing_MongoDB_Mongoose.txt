@@ -1,0 +1,40 @@
+
+13.7 Database Testing – MongoDB and Mongoose
+Subtopics
+1. Database Testing Fundamentals
+2. MongoDB Testing
+3. Mongoose Model Testing
+4. Schema Validation Testing
+5. Required Field Testing
+6. Unique Constraint Testing
+7. CRUD Operation Testing
+8. Query Testing
+9. Aggregation Testing
+10. Relationship Testing
+11. Population Testing
+12. Database Mocking
+13. Test Database
+14. Database Seeding
+15. Database Cleanup
+16. Test Isolation
+Interview Questions
+131. What is database testing?
+132. How do you test MongoDB operations?
+133. How do you test Mongoose models?
+134. How do you test schema validation?
+135. How do you test required fields?
+136. How do you test unique constraints?
+137. How do you test MongoDB CRUD operations?
+138. How do you test database queries?
+139. How do you test aggregation pipelines?
+140. How do you test Mongoose populate?
+141. How do you test relationships between collections?
+142. What is a test database?
+143. Why should testing use a separate database?
+144. What is database seeding?
+145. How do you clean the database after tests?
+146. How do you avoid test data conflicts?
+147. What is the difference between mocking MongoDB and using a real test database?
+148. What is MongoDB Memory Server?
+149. How do you test database connection failures?
+150. How do you test transaction-related database operations?

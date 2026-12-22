@@ -1,0 +1,27 @@
+
+6.5 CRUD Operations
+91. What is CRUD?
+92. What are the four basic CRUD operations?
+93. What is the purpose of insertOne()?
+94. What is the purpose of insertMany()?
+95. What is the difference between insertOne() and insertMany()?
+96. What is the purpose of find()?
+97. What is the purpose of findOne()?
+98. What is the difference between find() and findOne()?
+99. What is the purpose of updateOne()?
+100. What is the purpose of updateMany()?
+101. What is the purpose of replaceOne()?
+102. What is the difference between updateOne() and replaceOne()?
+103. What is the purpose of deleteOne()?
+104. What is the purpose of deleteMany()?
+105. What is the difference between deleteOne() and deleteMany()?
+106. What is an upsert operation?
+107. How does the upsert option work?
+108. What is the difference between insert and upsert?
+109. What is the purpose of bulkWrite()?
+110. What is the difference between ordered and unordered bulk writes?
+111. How do you insert multiple documents?
+112. How do you update a nested field?
+113. How do you delete documents matching a condition?
+114. How do you replace an entire document?
+115. How do you retrieve all documents from a collection?

@@ -1,0 +1,239 @@
+Subtopics
+1. Introduction to Caching
+2. What is Cache?
+3. Cache vs Database
+4. Cache-Aside Pattern
+5. Lazy Loading
+6. Read-Through Caching
+7. Write-Through Caching
+8. Write-Behind / Write-Back Caching
+9. Write-Around Caching
+10. Cache Invalidation
+11. Cache Expiration
+12. Cache Consistency
+13. Cache Hit and Cache Miss
+14. Cache Stampede
+15. Cache Penetration
+16. Cache Avalanche
+17. Cache Warming
+18. Cache-First Architecture
+Interview Questions
+63. What is caching?
+64. Why is caching important in backend applications?
+65. What is the difference between cache and database?
+66. What is cache hit?
+67. What is cache miss?
+68. What is cache hit ratio?
+69. What is cache-aside caching?
+70. How does lazy loading work?
+71. What is read-through caching?
+72. What is write-through caching?
+73. What is write-behind caching?
+74. What is write-around caching?
+75. What is the difference between cache-aside and read-through?
+76. What is the difference between write-through and write-behind?
+77. What is cache invalidation?
+78. Why is cache invalidation difficult?
+79. How do you keep cached data synchronized with database data?
+80. What is cache consistency?
+81. What is cache stampede?
+82. How do you prevent cache stampede?
+83. What is cache penetration?
+84. How do you prevent cache penetration?
+85. What is cache avalanche?
+86. How do you prevent cache avalanche?
+87. What is cache warming?
+88. When should you avoid caching?
+9.5 Redis Integration with Node.js
+Subtopics
+1. Redis with Node.js
+2. Redis Client Installation
+3. Redis Connection
+4. Redis Configuration
+5. Redis Client Lifecycle
+6. Redis GET and SET in Node.js
+7. Redis Hash Operations
+8. Redis List Operations
+9. Redis Set Operations
+10. Redis TTL Management
+11. Redis Error Handling
+12. Redis Connection Events
+13. Graceful Shutdown
+14. Redis with Express.js
+15. Redis with MongoDB
+Interview Questions
+89. How do you integrate Redis with Node.js?
+90. Which Redis client libraries are commonly used in Node.js?
+91. How do you install the Redis package?
+92. How do you create a Redis client?
+93. How do you connect Node.js to a Redis server?
+94. How do you handle Redis connection errors?
+95. What is the purpose of the Redis connect event?
+96. How do you use Redis GET and SET in Node.js?
+97. How do you store an object in Redis?
+98. How do you retrieve and parse JSON data from Redis?
+99. How do you set an expiration time using Node.js?
+100. How do you implement Redis caching in Express.js?
+101. How do you combine Redis with MongoDB?
+102. How do you close a Redis connection gracefully?
+103. How do you handle Redis unavailability in a Node.js application?
+104. What happens if Redis disconnects while an API request is running?
+9.6 Redis Caching in Express.js APIs
+Subtopics
+1. API Response Caching
+2. GET API Caching
+3. Cache Middleware
+4. Cache Key Generation
+5. Query Parameter-Based Cache Keys
+6. Cache Expiration
+7. Cache Invalidation After POST
+8. Cache Invalidation After PUT
+9. Cache Invalidation After PATCH
+10. Cache Invalidation After DELETE
+11. Pagination Caching
+12. User-Specific Caching
+13. Dynamic API Caching
+14. Cache Middleware Error Handling
+Interview Questions
+105. How do you cache API responses using Redis?
+106. Why is GET API caching commonly used?
+107. How do you create reusable Redis cache middleware?
+108. How do you generate unique cache keys for different API requests?
+109. How do query parameters affect cache keys?
+110. How do you cache paginated API responses?
+111. How do you invalidate cached data after a POST request?
+112. How do you invalidate cached data after PUT or PATCH?
+113. How do you invalidate cached data after DELETE?
+114. How do you handle user-specific cached responses?
+115. How do you prevent one user's cached data from being served to another user?
+116. How do you handle cache expiration in Express middleware?
+117. What happens when cached API data becomes outdated?
+118. How do you handle Redis failures inside cache middleware?
+9.7 Redis Rate Limiting and API Protection
+Subtopics
+1. Rate Limiting Fundamentals
+2. Fixed Window Algorithm
+3. Sliding Window Algorithm
+4. Token Bucket Algorithm
+5. Leaky Bucket Algorithm
+6. Redis-Based Rate Limiting
+7. Request Counting
+8. IP-Based Rate Limiting
+9. User-Based Rate Limiting
+10. API Rate Limiting Middleware
+11. Distributed Rate Limiting
+12. Rate Limiting Across Multiple Servers
+Interview Questions
+119. What is rate limiting?
+120. Why is rate limiting important in backend applications?
+121. How can Redis be used for rate limiting?
+122. What is the fixed window algorithm?
+123. What is the sliding window algorithm?
+124. What is the token bucket algorithm?
+125. What is the leaky bucket algorithm?
+126. What is the difference between fixed window and sliding window?
+127. How do you implement IP-based rate limiting?
+128. How do you implement user-based rate limiting?
+129. How do you count requests using Redis INCR?
+130. Why is TTL important in rate limiting?
+131. What is distributed rate limiting?
+132. How does Redis support rate limiting across multiple Node.js servers?
+133. How do you return HTTP 429 when a rate limit is exceeded?
+9.8 Redis Pub/Sub and Messaging
+Subtopics
+1. Introduction to Pub/Sub
+2. Publisher
+3. Subscriber
+4. Channels
+5. PUBLISH Command
+6. SUBSCRIBE Command
+7. PSUBSCRIBE
+8. UNSUBSCRIBE
+9. Pattern-Based Subscriptions
+10. Redis Pub/Sub vs Message Queue
+11. Redis Pub/Sub vs RabbitMQ
+12. Real-Time Notifications
+13. Redis Pub/Sub with Node.js
+14. Redis Pub/Sub Limitations
+Interview Questions
+134. What is Redis Pub/Sub?
+135. What is a publisher?
+136. What is a subscriber?
+137. What is a Redis channel?
+138. How does the PUBLISH command work?
+139. How does the SUBSCRIBE command work?
+140. What is PSUBSCRIBE?
+141. What is the difference between SUBSCRIBE and PSUBSCRIBE?
+142. What happens when a subscriber is offline?
+143. Does Redis Pub/Sub persist messages?
+144. What is the difference between Redis Pub/Sub and a message queue?
+145. Redis Pub/Sub vs RabbitMQ: What are the differences?
+146. How do you implement real-time notifications using Redis Pub/Sub?
+147. How do you implement Redis Pub/Sub in Node.js?
+148. What are the limitations of Redis Pub/Sub?
+9.9 Redis Advanced Concepts and Production Use
+Subtopics
+1. Redis Persistence
+2. RDB Snapshots
+3. AOF Persistence
+4. RDB vs AOF
+5. Redis Replication
+6. Master-Replica Architecture
+7. Redis Sentinel
+8. Redis Cluster
+9. High Availability
+10. Failover
+11. Redis Transactions
+12. MULTI and EXEC
+13. WATCH and UNWATCH
+14. Pipelining
+15. Lua Scripting
+16. Redis Security
+17. Authentication
+18. TLS
+19. Production Monitoring
+20. Redis Backup and Recovery
+Interview Questions
+149. What is Redis persistence?
+150. What is RDB persistence?
+151. What is AOF persistence?
+152. What is the difference between RDB and AOF?
+153. What is Redis replication?
+154. What is master-replica architecture?
+155. What is Redis Sentinel?
+156. What is Redis Cluster?
+157. What is high availability in Redis?
+158. What is automatic failover?
+159. What are Redis transactions?
+160. What are MULTI and EXEC?
+161. What is WATCH in Redis?
+162. What is the difference between Redis transactions and database transactions?
+163. What is Redis pipelining?
+164. What is the difference between pipelining and transactions?
+165. What is Lua scripting in Redis?
+166. How do you secure a Redis server?
+167. How do you configure Redis authentication?
+168. How do you monitor Redis in production?
+9.10 Practical, Scenario-Based and Coding Questions
+169. How would you cache frequently accessed user profiles?
+170. How would you cache product details using MongoDB and Redis?
+171. How would you implement an API response cache?
+172. How would you invalidate product cache after updating product details?
+173. How would you implement a shopping cart using Redis?
+174. How would you store OTPs in Redis with automatic expiration?
+175. How would you implement session storage using Redis?
+176. How would you implement login attempt restrictions using Redis?
+177. How would you implement API rate limiting using Redis?
+178. How would you prevent duplicate API requests using Redis?
+179. How would you implement distributed locking?
+180. How would you handle Redis server downtime?
+181. How would you prevent cache stampede in a high-traffic application?
+182. How would you cache paginated product listings?
+183. How would you implement real-time notifications using Redis Pub/Sub?
+184. How would you maintain cache consistency across multiple servers?
+185. Write Node.js code to connect to Redis.
+186. Write an Express middleware for Redis caching.
+187. Write code to store and retrieve JSON objects from Redis.
+188. Write code to implement TTL-based caching.
+189. Write code to implement Redis-based rate limiting.
+190. Write code to invalidate cache after database updates.

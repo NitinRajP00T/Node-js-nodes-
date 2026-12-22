@@ -1,0 +1,26 @@
+
+2.13 Buffers
+1. What is a Buffer in Node.js?
+2. Why does Node.js need Buffers?
+3. What is binary data?
+4. What is the difference between Buffer and String?
+5. What is the difference between Buffer and Array?
+6. How do you create a Buffer?
+7. What is Buffer.from()?
+8. What is Buffer.alloc()?
+9. What is Buffer.allocUnsafe()?
+10. What is Buffer.byteLength()?
+11. What is Buffer.concat()?
+12. What is Buffer.isBuffer()?
+13. What is buffer.toString()?
+14. What is Buffer encoding?
+15. What is UTF-8 encoding?
+16. What is Base64 encoding?
+17. What is hexadecimal encoding?
+18. What is the difference between encoding and decoding?
+19. What is Buffer memory allocation?
+20. How are Buffers used in file handling?
+21. How are Buffers used in network communication?
+22. How are Buffers used in streams?
+23. What is Buffer memory outside the V8 heap?
+24. What are the security considerations when using Buffer.allocUnsafe()?

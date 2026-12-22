@@ -1,0 +1,42 @@
+
+12.4 OAuth 2.0 and OpenID Connect
+Subtopics
+1. Introduction to OAuth 2.0
+2. OAuth Roles
+3. Resource Owner
+4. Client
+5. Authorization Server
+6. Resource Server
+7. Authorization Code Flow
+8. Authorization Code with PKCE
+9. Client Credentials Flow
+10. Device Authorization Flow
+11. Access Tokens
+12. Refresh Tokens
+13. Scopes
+14. Consent
+15. OpenID Connect
+16. ID Tokens
+17. Social Login
+18. Google Authentication
+Interview Questions
+68. What is OAuth 2.0?
+69. Why is OAuth 2.0 used?
+70. What are the four main OAuth roles?
+71. What is an authorization server?
+72. What is a resource server?
+73. What is the authorization code flow?
+74. What is PKCE?
+75. Why is PKCE important?
+76. What is the client credentials flow?
+77. What is a scope in OAuth?
+78. What is user consent?
+79. What is OpenID Connect?
+80. What is the difference between OAuth 2.0 and OpenID Connect?
+81. What is an ID token?
+82. What is the difference between an ID token and an access token?
+83. How does Google login work?
+84. How do you implement social authentication in Node.js?
+85. What is Passport.js?
+86. What is a Passport strategy?
+87. How do you handle OAuth callback failures?

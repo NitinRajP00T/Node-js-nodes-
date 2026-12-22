@@ -1,0 +1,27 @@
+
+6.14 Transactions and Atomicity
+326. What is atomicity in MongoDB?
+327. What is a single-document atomic operation?
+328. What is a multi-document transaction?
+329. Why were transactions introduced in MongoDB?
+330. What are ACID properties?
+331. Does MongoDB support ACID transactions?
+332. What is the difference between single-document atomicity and multi-document transactions?
+333. How do you start a transaction?
+334. What is a session in MongoDB?
+335. What is the purpose of startSession()?
+336. What is the purpose of startTransaction()?
+337. What is the purpose of commitTransaction()?
+338. What is the purpose of abortTransaction()?
+339. What is the purpose of withTransaction()?
+340. What is a replica set requirement for transactions?
+341. Can standalone MongoDB deployments support multi-document transactions?
+342. What happens if a transaction fails?
+343. What is transaction isolation?
+344. What are transaction write conflicts?
+345. What is a transient transaction error?
+346. How do you retry a failed transaction?
+347. What is a long-running transaction?
+348. What are the performance costs of transactions?
+349. When should you avoid transactions?
+350. How would you implement an atomic order and payment workflow?

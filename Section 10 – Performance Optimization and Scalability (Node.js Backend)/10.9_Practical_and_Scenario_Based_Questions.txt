@@ -1,0 +1,22 @@
+
+10.9 Practical and Scenario-Based Questions
+171. An API takes five seconds to respond. How would you investigate it?
+172. Your Node.js server CPU usage suddenly reaches 100%. How would you debug it?
+173. MongoDB queries are slow. How would you optimize them?
+174. Your application receives thousands of requests per second. How would you scale it?
+175. How would you handle millions of records in an API?
+176. How would you prevent an event loop from blocking?
+177. How would you optimize a large file upload API?
+178. How would you optimize a large file download API?
+179. How would you prevent memory leaks in a long-running application?
+180. How would you implement load balancing for multiple Node.js instances?
+181. How would you handle Redis downtime?
+182. How would you prevent duplicate payment requests?
+183. How would you prevent cascading failures between microservices?
+184. How would you implement a circuit breaker?
+185. How would you design an API that supports high traffic?
+186. How would you optimize a product listing API?
+187. How would you optimize an API with multiple database queries?
+188. How would you handle database connection exhaustion?
+189. How would you investigate an application that becomes slower over time?
+190. How would you monitor and improve production API performance?

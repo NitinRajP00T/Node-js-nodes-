@@ -1,0 +1,42 @@
+
+12.3 Refresh Token and Session Management
+Subtopics
+1. Session-Based Authentication
+2. Cookie-Based Authentication
+3. Session Storage
+4. Express Sessions
+5. Session ID
+6. Session Expiration
+7. Session Regeneration
+8. Session Destruction
+9. Refresh Token Rotation
+10. Refresh Token Reuse Detection
+11. Token Storage in Database
+12. Redis Session Storage
+13. HttpOnly Cookies
+14. Secure Cookies
+15. SameSite Cookies
+16. Logout and Session Invalidation
+Interview Questions
+46. What is session-based authentication?
+47. What is the difference between session-based authentication and JWT authentication?
+48. What is a session ID?
+49. Where are user sessions stored?
+50. What is express-session?
+51. How does session authentication work internally?
+52. What is session expiration?
+53. What is session regeneration?
+54. Why should sessions be regenerated after login?
+55. What is session destruction?
+56. How do you implement logout using sessions?
+57. What is refresh token rotation?
+58. Why is refresh token rotation important?
+59. What is refresh token reuse detection?
+60. How do you store refresh tokens securely?
+61. How can Redis be used for session management?
+62. What is an HttpOnly cookie?
+63. What is a Secure cookie?
+64. What is the SameSite cookie attribute?
+65. What is the difference between localStorage and cookies for token storage?
+66. How do you invalidate all sessions of a user?
+67. How do you manage sessions across multiple servers?

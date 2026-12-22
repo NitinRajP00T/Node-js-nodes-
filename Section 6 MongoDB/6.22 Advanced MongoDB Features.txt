@@ -1,0 +1,27 @@
+
+6.22 Advanced MongoDB Features
+526. What is a capped collection?
+527. What are the characteristics of capped collections?
+528. What are the limitations of capped collections?
+529. What is a TTL index?
+530. How does automatic document expiration work?
+531. What are common use cases for TTL indexes?
+532. What is a time-series collection?
+533. Why are time-series collections useful?
+534. What is bucketing in time-series storage?
+535. What is a clustered index?
+536. What is a view in MongoDB?
+537. What is a standard view?
+538. What is an on-demand materialized view?
+539. What is the difference between a view and a collection?
+540. What is the difference between a standard view and a materialized view?
+541. What is GridFS?
+542. Why is GridFS used?
+543. How does GridFS store large files?
+544. What are the fs.files and fs.chunks collections?
+545. When should you use GridFS instead of cloud object storage?
+546. What is a geospatial query?
+547. What is a 2dsphere index?
+548. What is a 2d index?
+549. How do you perform location-based searches?
+550. What is the $near operator?

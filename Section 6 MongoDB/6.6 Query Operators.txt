@@ -1,0 +1,27 @@
+
+6.6 Query Operators
+116. What are query operators in MongoDB?
+117. What is the $eq operator?
+118. What is the $ne operator?
+119. What is the $gt operator?
+120. What is the $gte operator?
+121. What is the $lt operator?
+122. What is the $lte operator?
+123. What is the $in operator?
+124. What is the $nin operator?
+125. What is the $and operator?
+126. What is the $or operator?
+127. What is the $not operator?
+128. What is the $nor operator?
+129. What is the $exists operator?
+130. What is the $type operator?
+131. What is the $regex operator?
+132. What is the $expr operator?
+133. What is the $elemMatch operator?
+134. What is the $all operator?
+135. What is the $size operator?
+136. What is the difference between $in and $all?
+137. What is the difference between $exists and $type?
+138. How do you query nested documents?
+139. How do you query array elements?
+140. How do you query documents using multiple conditions?

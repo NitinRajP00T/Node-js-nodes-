@@ -1,0 +1,116 @@
+7.17 – Mongoose Schema Design and Best Practices
+Next Section
+ Questions Only
+
+
+Question List
+Basic Interview Questions
+1. What is schema design in Mongoose?
+2. Why is schema design important in MongoDB?
+3. What are the different SchemaTypes supported by Mongoose?
+4. What is the difference between Schema and Model?
+5. What is the difference between String, Number, Boolean, and Date SchemaTypes?
+6. What is the purpose of the ObjectId SchemaType?
+7. What is the difference between mongoose.Schema.Types.ObjectId and mongoose.Types.ObjectId?
+8. What is the purpose of the default option in a schema?
+9. What is the purpose of the required option?
+10. What is the purpose of the enum validator?
+11. What is the difference between min and max validators?
+12. What are minLength and maxLength?
+13. What is the purpose of the match validator?
+14. What is the purpose of the trim option?
+15. What are the lowercase and uppercase options?
+16. What is the purpose of the immutable option?
+17. What is the difference between optional and required fields?
+18. What is the purpose of the timestamps option?
+19. What are createdAt and updatedAt?
+20. What is the purpose of the versionKey option?
+Intermediate Interview Questions
+21. What is the difference between embedded documents and referenced documents?
+22. When should you use embedded documents?
+23. When should you use references between collections?
+24. What are the advantages and disadvantages of embedding?
+25. What are the advantages and disadvantages of referencing?
+26. What is the difference between one-to-one, one-to-many, and many-to-many relationships?
+27. How do you design a one-to-one relationship using Mongoose?
+28. How do you design a one-to-many relationship?
+29. How do you design a many-to-many relationship?
+30. What is the difference between an array of ObjectIds and an array of subdocuments?
+31. What is a nested schema?
+32. What is the difference between nested objects and subdocuments?
+33. What is the purpose of _id in subdocuments?
+34. How do you disable _id generation for subdocuments?
+35. What is the purpose of the strict schema option?
+36. What happens when an undefined field is passed to a strict schema?
+37. What is the difference between strict: true, strict: false, and strict: 'throw'?
+38. What is the purpose of the strictQuery option?
+39. What are schema-level options?
+40. How do you define custom collection names in Mongoose?
+41. What is the purpose of the collection option?
+42. What are schema aliases?
+43. What are virtual properties?
+44. What is the difference between virtuals and actual database fields?
+45. How do you include virtual properties in JSON output?
+46. What are custom getters and setters in schema design?
+47. What is the purpose of select: false?
+48. What is the purpose of the typeKey option?
+49. What is the difference between Mixed and Map SchemaTypes?
+50. When should you use the Mixed SchemaType?
+Advanced Interview Questions
+51. What is schema normalization in MongoDB?
+52. What is schema denormalization?
+53. What is the difference between normalization and denormalization?
+54. How do you choose between embedding and referencing in a large application?
+55. What is polymorphic schema design?
+56. How do Mongoose discriminators support polymorphic schemas?
+57. What is a reusable subdocument schema?
+58. How do you share a schema across multiple models?
+59. What is schema inheritance in Mongoose?
+60. What are schema methods?
+61. What are static methods in Mongoose?
+62. What are query helpers?
+63. What is the difference between instance methods and static methods?
+64. How do you organize large Mongoose schemas across multiple files?
+65. What is the purpose of Schema.add()?
+66. How do you extend an existing schema?
+67. What is the difference between Schema.clone() and Schema.add()?
+68. What are schema-level indexes?
+69. Why should compound indexes be designed according to query patterns?
+70. What is the purpose of the autoIndex option?
+71. Why is disabling autoIndex sometimes recommended in production?
+72. What is the purpose of the autoCreate option?
+73. What is the difference between toObject() and toJSON() schema options?
+74. What is the purpose of the transform option?
+75. How do you prevent sensitive fields from appearing in API responses?
+Practical / Scenario-Based Questions
+76. How would you design a User schema for an authentication system?
+77. How would you design a Product schema for an e-commerce application?
+78. How would you design an Order schema with multiple order items?
+79. How would you design a Blog schema with comments and authors?
+80. How would you design a Chat schema supporting one-to-one conversations?
+81. How would you design a Notification schema for millions of users?
+82. How would you design a Fleet Management schema for vehicles and drivers?
+83. How would you design a scalable schema for an application with millions of records?
+84. How would you handle frequently changing fields in a schema?
+85. How would you prevent unnecessary document duplication?
+86. How would you decide whether to embed or reference order items?
+87. How would you design a schema for products with different categories and attributes?
+88. How would you maintain backward compatibility when modifying an existing schema?
+89. How would you handle schema migrations in a production application?
+90. How would you design reusable schemas for a large Node.js application?
+Output-Based / Coding Questions
+91. Predict the output when an unknown field is passed to a strict schema.
+92. Predict the output when a default value is defined but no value is provided.
+93. Predict the output when a required field is missing.
+94. Predict the output when an invalid enum value is provided.
+95. Write a User schema with custom validation and timestamps.
+96. Write a Product schema with compound indexes.
+97. Create a nested schema for an order with multiple items.
+98. Implement a one-to-many relationship using ObjectId references.
+99. Implement a many-to-many relationship using Mongoose.
+100. Create a reusable Address subdocument schema.
+101. Implement a virtual property for the full name of a user.
+102. Create a schema with custom getters and setters.
+103. Implement a schema with select: false for a password field.
+104. Create a discriminator-based schema for different payment methods.
+105. Implement a reusable schema plugin for timestamps and audit fields.

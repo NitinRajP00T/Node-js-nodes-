@@ -1,0 +1,22 @@
+
+6.21 MongoDB Change Streams and Event-Driven Processing
+506. What are MongoDB Change Streams?
+507. Why are Change Streams used?
+508. How do Change Streams work?
+509. What is a change event?
+510. What is the purpose of watch()?
+511. Which MongoDB deployment types support Change Streams?
+512. What is a resume token?
+513. Why are resume tokens important?
+514. How do you resume a Change Stream after a disconnection?
+515. What is the fullDocument option?
+516. What is the difference between insert, update, replace, and delete change events?
+517. How do you listen for changes in a collection?
+518. How do you listen for changes across an entire database?
+519. How do you filter Change Stream events?
+520. How do Change Streams support event-driven architecture?
+521. How can Change Streams be integrated with Kafka or RabbitMQ?
+522. How do you prevent duplicate event processing?
+523. How do you handle Change Stream interruptions?
+524. What are the performance considerations of Change Streams?
+525. How would you build a real-time notification system using Change Streams?

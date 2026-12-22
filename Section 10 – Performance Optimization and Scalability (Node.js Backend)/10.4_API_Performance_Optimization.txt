@@ -1,0 +1,40 @@
+10.4 API Performance Optimization
+Subtopics
+1. API Response Optimization
+2. Response Payload Size
+3. Data Projection
+4. Pagination
+5. Filtering and Sorting
+6. Compression
+7. Gzip and Brotli
+8. HTTP Caching
+9. ETag
+10. Cache-Control
+11. Conditional Requests
+12. API Rate Limiting
+13. Request Batching
+14. API Versioning
+15. Middleware Optimization
+16. Response Serialization
+17. Streaming Responses
+Interview Questions
+66. How do you improve API response time?
+67. Why should API response payloads be optimized?
+68. What is response compression?
+69. What is Gzip compression?
+70. What is Brotli compression?
+71. What is the difference between Gzip and Brotli?
+72. What is HTTP caching?
+73. What is the Cache-Control header?
+74. What is an ETag?
+75. What are conditional HTTP requests?
+76. What is the difference between private and public caching?
+77. How does pagination improve API performance?
+78. Why should unnecessary fields be excluded from API responses?
+79. What is request batching?
+80. How does response serialization affect performance?
+81. How do you optimize Express.js middleware?
+82. What is streaming in HTTP responses?
+83. When should you use streaming instead of sending the complete response?
+84. How do you optimize APIs handling large datasets?
+85. How do you troubleshoot a slow REST API?

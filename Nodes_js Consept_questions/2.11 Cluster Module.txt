@@ -1,0 +1,22 @@
+
+2.11 Cluster Module
+1. What is the Node.js Cluster module?
+2. Why is the Cluster module used?
+3. How does clustering work in Node.js?
+4. What is a primary process?
+5. What is a worker process?
+6. How does the primary process communicate with workers?
+7. What is IPC?
+8. How does Cluster distribute incoming requests?
+9. What is the purpose of cluster.fork()?
+10. What is the cluster.isPrimary property?
+11. What is the cluster.isWorker property?
+12. What happens when a worker crashes?
+13. How can you restart a crashed worker?
+14. Can Cluster utilize multiple CPU cores?
+15. What is the difference between Cluster and Worker Threads?
+16. What is the difference between a process and a thread?
+17. Does each Cluster worker have separate memory?
+18. Can Cluster workers share application state?
+19. How do you handle shared sessions across Cluster workers?
+20. When should you use Cluster in production?

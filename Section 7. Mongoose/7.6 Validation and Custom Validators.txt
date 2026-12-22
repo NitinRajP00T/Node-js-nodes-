@@ -1,0 +1,118 @@
+7.6 – Mongoose Relationships and Population
+Next section
+ Questions only
+
+
+File name: 7.6 Relationships and Population.txt
+7.6.1 – Relationship Fundamentals
+1. What are relationships in MongoDB?
+2. Why do we need relationships between collections?
+3. What is the difference between relational and non-relational databases?
+4. How are relationships implemented in MongoDB?
+5. What is the difference between embedding and referencing?
+6. What are the advantages of embedding documents?
+7. What are the disadvantages of embedding documents?
+8. What are the advantages of referencing documents?
+9. When should you use embedding instead of referencing?
+10. When should you use referencing instead of embedding?
+11. What is a one-to-one relationship?
+12. What is a one-to-many relationship?
+13. What is a many-to-many relationship?
+14. How do you design relationships between users and orders?
+15. How do you design relationships between users and posts?
+7.6.2 – ObjectId and References
+16. What is an ObjectId in MongoDB?
+17. What is the purpose of ObjectId references in Mongoose?
+18. What is the ref property in a Mongoose schema?
+19. How do you define a reference to another model?
+20. What is the difference between ObjectId and String references?
+21. Why should you use Schema.Types.ObjectId for document references?
+22. Can one document reference multiple documents?
+23. How do you store multiple ObjectIds in an array?
+24. What happens when a referenced document is deleted?
+25. Does MongoDB automatically maintain referential integrity?
+26. How do you validate that a referenced document exists?
+27. What happens when you reference a model that does not exist?
+28. What is the difference between a reference and an embedded document?
+29. Can two different collections reference the same document?
+30. How do you prevent invalid references in your application?
+7.6.3 – Populate Fundamentals
+31. What is populate() in Mongoose?
+32. Why do we use populate()?
+33. How does Mongoose populate() work internally?
+34. What is the difference between find() and find().populate()?
+35. How do you populate a single reference field?
+36. How do you populate multiple reference fields?
+37. How do you populate an array of ObjectId references?
+38. Can you use populate() with findOne()?
+39. Can you use populate() with findById()?
+40. What happens when a referenced document does not exist?
+41. What is the difference between MongoDB $lookup and Mongoose populate()?
+42. Does populate() execute a SQL-style JOIN?
+43. Can you populate a field after retrieving a document?
+44. What is the purpose of the model option in populate()?
+45. How do you populate nested references?
+7.6.4 – Advanced Populate Options
+46. What is field selection in populate()?
+47. How do you select specific fields from a populated document?
+48. How do you exclude sensitive fields while populating?
+49. What is the purpose of the match option in populate()?
+50. How do you filter populated documents using match?
+51. What is the purpose of the select option in populate()?
+52. What is the purpose of the options property in populate()?
+53. How do you apply sorting to populated documents?
+54. How do you limit the number of populated documents?
+55. What is the difference between limit and perDocumentLimit in population?
+56. What is the purpose of justOne in populate options?
+57. What is the purpose of strictPopulate?
+58. What happens when you populate a field that is not defined in the schema?
+59. What is the purpose of transform in populate options?
+60. How do you populate documents conditionally?
+7.6.5 – Nested and Virtual Populate
+61. What is nested population in Mongoose?
+62. How do you populate multiple levels of relationships?
+63. What is the difference between nested populate and multiple populate calls?
+64. What is virtual population in Mongoose?
+65. Why do we use virtual populate?
+66. What is the purpose of localField in virtual populate?
+67. What is the purpose of foreignField in virtual populate?
+68. What is the difference between normal and virtual populate?
+69. How do you define a virtual relationship in a schema?
+70. What is the purpose of ref in virtual population?
+71. How do you retrieve related documents without storing their ObjectIds in the parent document?
+72. What is the purpose of count in virtual populate?
+73. Why might virtual fields not appear in JSON responses by default?
+74. How do you enable virtuals in toJSON() and toObject()?
+75. How do you populate virtual relationships in an API response?
+7.6.6 – Relationship Management and Performance
+76. What happens when you delete a parent document that has referenced child documents?
+77. How do you implement cascading deletion in Mongoose?
+78. What is the difference between cascading deletion and manual deletion?
+79. How do you maintain consistency between related collections?
+80. What is the N+1 query problem?
+81. How can excessive population affect database performance?
+82. When should you avoid using populate()?
+83. How do you optimize deeply nested population?
+84. What is the performance difference between embedding and population?
+85. How do indexes improve relationship queries?
+86. How do you avoid over-fetching data through population?
+87. How do you paginate populated documents?
+88. What are the limitations of populating large arrays?
+89. How do you handle circular references between documents?
+90. How do you design scalable relationships for large applications?
+7.6.7 – Practical Relationship Scenarios
+91. How would you implement a one-to-one relationship between a user and a profile?
+92. How would you implement a one-to-many relationship between a user and orders?
+93. How would you implement a many-to-many relationship between students and courses?
+94. How would you retrieve a user along with their profile?
+95. How would you retrieve all orders belonging to a particular user?
+96. How would you retrieve posts along with their authors?
+97. How would you retrieve comments along with users and posts?
+98. How would you populate product details inside an order?
+99. How would you implement a category and subcategory relationship?
+100. How would you implement a blog system with users, posts and comments?
+101. How would you implement a social media following system?
+102. How would you retrieve all followers of a user?
+103. How would you retrieve all courses enrolled by a student?
+104. How would you prevent deleted users from appearing in populated results?
+105. How would you implement an API that returns nested user, order and product information?

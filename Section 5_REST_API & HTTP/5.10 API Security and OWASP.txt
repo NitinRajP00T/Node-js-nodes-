@@ -1,0 +1,32 @@
+
+5.10 API Security and OWASP
+231. What are common API security vulnerabilities?
+232. What is OWASP?
+233. What is the OWASP API Security Top 10?
+234. What is Broken Object Level Authorization (BOLA)?
+235. What is Broken Authentication?
+236. What is Broken Object Property Level Authorization?
+237. What is Unrestricted Resource Consumption?
+238. What is Broken Function Level Authorization?
+239. What is Unrestricted Access to Sensitive Business Flows?
+240. What is Server-Side Request Forgery (SSRF)?
+241. What is Security Misconfiguration?
+242. What is Improper Inventory Management?
+243. What is Unsafe Consumption of APIs?
+244. What is SQL injection?
+245. What is NoSQL injection?
+246. What is Cross-Site Scripting?
+247. What is Cross-Site Request Forgery?
+248. What is replay attack?
+249. What is brute-force attack?
+250. What is credential stuffing?
+251. What is API abuse?
+252. How do you prevent unauthorized API access?
+253. How do you validate API input?
+254. How do you prevent sensitive information exposure?
+255. How do you implement rate limiting and throttling?
+256. How do you secure API communication using HTTPS?
+257. How do you prevent replay attacks?
+258. How do you secure API keys?
+259. How do you protect against excessive data exposure?
+260. How do you conduct API security testing?

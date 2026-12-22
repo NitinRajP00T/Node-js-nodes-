@@ -1,0 +1,46 @@
+
+
+
+10.8 Performance Monitoring and Production Optimization
+Subtopics
+1. Application Monitoring
+2. Logging
+3. Metrics
+4. Distributed Tracing
+5. APM Tools
+6. Prometheus
+7. Grafana
+8. New Relic
+9. Datadog
+10. ELK Stack
+11. Winston
+12. Pino
+13. Error Monitoring
+14. Health Endpoints
+15. Performance Alerts
+16. Production Debugging
+17. Stress Testing
+18. Load Testing
+19. Spike Testing
+20. Capacity Planning
+Interview Questions
+151. What is application performance monitoring?
+152. What is the difference between logs, metrics, and traces?
+153. What is distributed tracing?
+154. What is APM?
+155. What is Prometheus?
+156. What is Grafana?
+157. What is New Relic?
+158. What is Datadog?
+159. What is the ELK Stack?
+160. What is the difference between Winston and Pino?
+161. How do you monitor a Node.js application in production?
+162. What is a health check endpoint?
+163. How do you monitor API response time?
+164. What is load testing?
+165. What is stress testing?
+166. What is spike testing?
+167. What is the difference between load testing and stress testing?
+168. What is capacity planning?
+169. How do you investigate sudden CPU spikes?
+170. How do you debug production performance issues?

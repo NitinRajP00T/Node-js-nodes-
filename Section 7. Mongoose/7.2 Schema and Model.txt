@@ -1,0 +1,215 @@
+1. What is a Schema in Mongoose?
+2. Why do we use schemas in Mongoose?
+3. How do you create a schema in Mongoose?
+4. What is the purpose of mongoose.Schema()?
+5. What is the difference between a schema and a JavaScript object?
+6. What is the difference between a schema and a model?
+7. What is the difference between a schema and a document?
+8. Can MongoDB collections exist without a Mongoose schema?
+9. Is a Mongoose schema mandatory when working with MongoDB?
+10. Does MongoDB itself enforce Mongoose schema rules?
+11. What is schema definition?
+12. What is the purpose of schema paths?
+13. What is a schema path in Mongoose?
+14. How do you define multiple fields in a schema?
+15. Can a schema contain nested objects?
+16. Can a schema contain arrays?
+17. Can a schema contain arrays of objects?
+18. What is a nested schema?
+19. What is the difference between a nested object and a subdocument?
+20. Can you reuse one schema inside another schema?
+21. Can you create a schema dynamically?
+22. Can you modify a schema after creating it?
+23. What is the purpose of schema.add()?
+24. What is the purpose of schema.remove()?
+25. What is the purpose of schema.path()?
+26. What is the purpose of schema.eachPath()?
+27. How do you check whether a schema contains a particular field?
+28. What is the purpose of schema.obj?
+29. What is the difference between schema definition and schema configuration?
+30. What happens if you define a field that is not included in the schema?
+
+Schema Options and Configuration
+31. What are schema options in Mongoose?
+32. How do you configure schema options?
+33. What is the purpose of the timestamps option?
+34. What are createdAt and updatedAt fields?
+35. How do you customize timestamp field names?
+36. What is the purpose of the strict option?
+37. What happens when strict is set to false?
+38. What is the difference between strict: true, strict: false, and strict: 'throw'?
+39. What is the purpose of strictQuery?
+40. What is the difference between strict and strictQuery?
+41. What is the purpose of the versionKey option?
+42. What is the __v field in MongoDB documents?
+43. How do you disable the version key?
+44. What is the purpose of the collection option?
+45. How does Mongoose generate collection names from model names?
+46. How do you specify a custom collection name?
+47. What is the purpose of the minimize option?
+48. What happens when minimize is set to false?
+49. What is the purpose of the id virtual option?
+50. What is the difference between _id and id?
+51. What is the purpose of the _id option?
+52. Can you disable automatic _id generation?
+53. What is the purpose of the capped option?
+54. What is the purpose of the autoIndex option?
+55. What is the purpose of the autoCreate option?
+56. What is the difference between autoIndex and autoCreate?
+57. What is the purpose of the collation option?
+58. What is the purpose of the selectPopulatedPaths option?
+59. What is the purpose of the optimisticConcurrency option?
+60. How do you configure multiple schema options together?
+Model Fundamentals
+61. What is a Model in Mongoose?
+62. Why do we use models in Mongoose?
+63. How do you create a model from a schema?
+64. What is the purpose of mongoose.model()?
+65. What is the syntax of model compilation?
+66. What happens internally when a model is compiled?
+67. What is the relationship between a model and a MongoDB collection?
+68. How does Mongoose determine the collection name from a model name?
+69. What happens when you create a model named User?
+70. How do you specify a custom collection name while creating a model?
+71. Can multiple models use the same collection?
+72. Can one schema be used to create multiple models?
+73. Can multiple schemas be used with the same model?
+74. What happens if you compile the same model name multiple times?
+75. What is the OverwriteModelError in Mongoose?
+76. How do you prevent model recompilation errors?
+77. What is the difference between mongoose.model() and connection.model()?
+78. What is the purpose of mongoose.models?
+79. What is the purpose of mongoose.modelNames()?
+80. How do you retrieve an already registered model?
+81. How do you check whether a model has already been registered?
+82. What is the difference between a global Mongoose model and a connection-specific model?
+83. How do you create models for multiple MongoDB databases?
+84. How do you export a Mongoose model using CommonJS?
+85. How do you export a Mongoose model using ES Modules?
+Schema vs Model vs Document
+86. What is the difference between Schema, Model, and Document?
+87. Is a model a class in Mongoose?
+88. Is a Mongoose document an instance of a model?
+89. What happens when you create an instance of a model?
+90. What is the difference between new User() and User.create()?
+91. What is the difference between a Mongoose document and a plain JavaScript object?
+92. What is the purpose of Model.hydrate()?
+93. What is the purpose of Model.create()?
+94. What is the purpose of Model.insertMany()?
+95. How does Mongoose convert a model instance into a MongoDB document?
+96. What is the difference between a model constructor and a document constructor?
+97. Can you create a document without saving it to MongoDB?
+98. What is the purpose of the save() method?
+99. What is the difference between creating a document and persisting a document?
+100. How do you determine whether a document is new or already saved?
+Model Compilation and Internals
+101. What is model compilation in Mongoose?
+102. Why should schema configuration be completed before compiling a model?
+103. What happens if you add middleware after compiling a model?
+104. What happens if you add plugins after compiling a model?
+105. What is the difference between model registration and model instantiation?
+106. How does Mongoose associate a model with a database connection?
+107. What happens when a model is registered on a different connection?
+108. How does Mongoose internally execute model operations?
+109. What is the role of the model constructor?
+110. How does Mongoose handle model inheritance?
+Subdocuments and Nested Schemas
+111. What is a subdocument in Mongoose?
+112. What is the difference between a subdocument and a referenced document?
+113. How do you define a subdocument schema?
+114. What is a single nested subdocument?
+115. What is a document array?
+116. What is the difference between a nested schema and a document array?
+117. How do you create an array of subdocuments?
+118. How do you access a nested subdocument?
+119. How do you update a nested subdocument?
+120. How do you remove a subdocument from an array?
+121. What is the purpose of DocumentArray?
+122. What is the purpose of Subdocument?
+123. What is the difference between a plain nested object and a single nested subdocument?
+124. Do subdocuments have their own _id fields?
+125. How do you disable _id generation for subdocuments?
+126. Can subdocuments have their own validation rules?
+127. Can subdocuments have middleware?
+128. How does saving a parent document affect its subdocuments?
+129. What happens when a parent document is deleted?
+130. When should you use nested schemas instead of separate models?
+Schema Reuse and Organization
+131. How do you reuse a schema across multiple models?
+132. How do you create reusable schema components?
+133. What is schema composition?
+134. What is the difference between schema reuse and model reuse?
+135. How do you organize schemas and models in a large Node.js project?
+136. Should every MongoDB collection have a separate Mongoose model?
+137. How do you manage common fields across multiple schemas?
+138. How can you implement a reusable base schema?
+139. What are the advantages of maintaining separate schema and model files?
+140. How do you avoid circular dependencies between schema and model files?
+Advanced Schema and Model Concepts
+141. What is the purpose of schema.clone()?
+142. What is the purpose of schema.discriminator()?
+143. What are model discriminators?
+144. What is the difference between schema inheritance and discriminators?
+145. What is the purpose of Model.discriminator()?
+146. What is the difference between a base model and a discriminator model?
+147. What is the purpose of schema.loadClass()?
+148. How can you attach JavaScript class methods to a Mongoose schema?
+149. What is the difference between schema methods and static methods?
+150. How do schema methods differ from model methods?
+151. What is the purpose of schema.methods?
+152. What is the purpose of schema.statics?
+153. What is the purpose of schema.query?
+154. What is a custom query helper in Mongoose?
+155. What is the difference between instance methods, static methods, and query helpers?
+156. How do you define reusable custom methods in a schema?
+157. Can you add custom properties to a Mongoose model?
+158. What is the purpose of Model.collection?
+159. What is the purpose of Model.db?
+160. What is the purpose of Model.schema?
+Practical and Scenario-Based Questions
+161. You have multiple models in an Express.js application. How would you organize their schema and model files?
+162. You need to create a User schema with name, email, password, and age. How would you design it?
+163. Your application is generating an OverwriteModelError. How would you troubleshoot it?
+164. Your schema contains a field, but that field is not appearing in MongoDB. What could be the reason?
+165. Your MongoDB document contains fields that are not defined in your schema. Why might this happen?
+166. You need to store multiple addresses inside a user document. Would you use nested objects or subdocuments?
+167. You need to store thousands of comments for a single post. Would you embed them or create a separate model?
+168. You need to create multiple models using a common schema structure. How would you implement it?
+169. Your application needs different types of users, such as Admin, Customer, and Seller. How would you design the schemas?
+170. You need to connect different models to separate MongoDB databases. How would you implement this?
+171. Your model is not available after importing it into a controller. How would you debug the issue?
+172. Your schema middleware is not executing. What would you investigate?
+173. You need to disable automatic _id generation for an embedded object. How would you configure the schema?
+174. Your application is creating an incorrect MongoDB collection name. How would you fix it?
+175. You need to add common timestamps and audit fields to multiple schemas. How would you implement this?
+176. Your project has duplicate schema definitions across different modules. How would you refactor the code?
+177. You need to implement a reusable base schema for multiple collections. How would you approach it?
+178. Your application needs different document structures within the same collection. Which Mongoose feature would you use?
+179. You need to maintain separate database connections for multiple tenants. How would you design the models?
+180. How would you design a scalable schema and model architecture for a large Node.js backend application?
+Output-Based and Coding Questions
+181. What will happen when you create a schema but never compile it into a model?
+182. What will happen if you create a model without explicitly specifying a collection name?
+183. What will happen if you compile the same model name twice?
+184. What will happen if you modify a schema after compiling its model?
+185. What will happen if you create a document using new User() but do not call save()?
+186. What will happen if you use User.create() instead of new User()?
+187. What will happen if you define strict: false in a schema?
+188. What will happen if you disable the versionKey option?
+189. What will happen if you set timestamps: true?
+190. What will happen if you define a nested object without using a separate schema?
+191. What will happen if you create an array of subdocuments?
+192. What will happen if you disable _id for a subdocument schema?
+193. What will happen if two models use the same collection name?
+194. What will happen if a model is registered on one connection but queried through another?
+195. Write a Mongoose schema for a User collection.
+196. Create a Mongoose model using a custom collection name.
+197. Create a reusable Address schema and embed it inside a User schema.
+198. Create a Post schema containing an array of Comment subdocuments.
+199. Create separate Admin and Customer models using schema discriminators.
+200. Create a reusable base schema containing timestamps and common fields.
+201. Write a program to check whether a Mongoose model is already registered.
+202. Write a program to create a model using an existing MongoDB connection.
+203. Write a program to create multiple models using separate database connections.
+204. Create a Mongoose schema using nested objects and subdocuments.
+205. Implement a model architecture with separate schema, model, and database connection files.

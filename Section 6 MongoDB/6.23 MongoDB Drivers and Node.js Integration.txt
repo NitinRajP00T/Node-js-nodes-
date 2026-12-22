@@ -1,0 +1,27 @@
+
+6.23 MongoDB Drivers and Node.js Integration
+551. What is the MongoDB Node.js Driver?
+552. What is the difference between the MongoDB Driver and Mongoose?
+553. How do you connect Node.js to MongoDB using the native driver?
+554. What is MongoClient?
+555. What is the purpose of MongoClient.connect()?
+556. What is the purpose of client.db()?
+557. What is the purpose of db.collection()?
+558. How do you perform CRUD operations using the native driver?
+559. How do you close a MongoDB connection?
+560. Why should you reuse a MongoDB client in a Node.js application?
+561. What is a MongoDB connection pool?
+562. Why is connection pooling important?
+563. What is the maxPoolSize option?
+564. What is the minPoolSize option?
+565. What is the maxConnecting option?
+566. What is the waitQueueTimeoutMS option?
+567. What happens when the connection pool is exhausted?
+568. How do you handle MongoDB connection failures?
+569. How do you reconnect after a database outage?
+570. How do you handle database operations during graceful shutdown?
+571. How do you use MongoDB transactions with the native Node.js driver?
+572. How do you execute aggregation pipelines using the native driver?
+573. How do you stream large query results using cursors?
+574. What is cursor iteration?
+575. What is the difference between toArray() and cursor streaming?

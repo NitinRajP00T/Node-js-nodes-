@@ -1,0 +1,24 @@
+
+
+
+6.18 Schema Design and Validation
+431. What is schema design in MongoDB?
+432. Why is schema design important in a schema-flexible database?
+433. What is schema validation?
+434. What is the purpose of $jsonSchema?
+435. How do you define required fields in MongoDB validation?
+436. How do you define field data types?
+437. How do you enforce minimum and maximum values?
+438. How do you validate nested documents?
+439. How do you validate array elements?
+440. What is the validationLevel option?
+441. What is the validationAction option?
+442. What is the difference between strict and moderate validation levels?
+443. What is the difference between error and warn validation actions?
+444. Can MongoDB validation rules be bypassed?
+445. What happens when an update violates a validation rule?
+446. How do you modify validation rules on an existing collection?
+447. What is schema evolution?
+448. How do you handle schema changes in a live application?
+449. How do you migrate old documents to a new schema?
+450. How do you maintain backward compatibility during schema migration?

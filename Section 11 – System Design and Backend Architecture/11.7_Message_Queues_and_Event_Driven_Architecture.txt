@@ -1,0 +1,42 @@
+
+11.7 Message Queues and Event-Driven Architecture
+Subtopics
+1. Event-Driven Architecture
+2. Message Queue Fundamentals
+3. Producers and Consumers
+4. RabbitMQ
+5. Apache Kafka
+6. Redis Pub/Sub
+7. Event Publishing
+8. Event Consumption
+9. Message Acknowledgment
+10. Retry Mechanism
+11. Dead Letter Queue
+12. Event Ordering
+13. Message Durability
+14. At-Least-Once Delivery
+15. At-Most-Once Delivery
+16. Exactly-Once Processing Concepts
+17. Asynchronous Processing
+18. Background Jobs
+Interview Questions
+121. What is event-driven architecture?
+122. What is a message queue?
+123. What are producers and consumers?
+124. What is RabbitMQ?
+125. What is Apache Kafka?
+126. What is the difference between RabbitMQ and Kafka?
+127. What is Redis Pub/Sub?
+128. What is message acknowledgment?
+129. What is a dead letter queue?
+130. What is message durability?
+131. What is event ordering?
+132. What is at-most-once delivery?
+133. What is at-least-once delivery?
+134. What is exactly-once processing?
+135. How do you prevent duplicate message processing?
+136. What is asynchronous processing?
+137. Why are background jobs used?
+138. How do you implement retries for failed messages?
+139. How do you handle failed consumers?
+140. How would you design a notification system using message queues?

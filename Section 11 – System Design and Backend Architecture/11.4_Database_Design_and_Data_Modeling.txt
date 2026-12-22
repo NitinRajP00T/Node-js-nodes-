@@ -1,0 +1,42 @@
+
+11.4 Database Design and Data Modeling
+Subtopics
+1. Database Design Fundamentals
+2. SQL vs NoSQL
+3. Relational Database Design
+4. Document Database Design
+5. Schema Design
+6. Normalization
+7. Denormalization
+8. One-to-One Relationships
+9. One-to-Many Relationships
+10. Many-to-Many Relationships
+11. Embedding vs Referencing
+12. Data Consistency
+13. Database Indexing
+14. Sharding
+15. Replication
+16. Read and Write Patterns
+17. Database Partitioning
+18. Data Migration
+Interview Questions
+61. What is database design?
+62. What is the difference between SQL and NoSQL?
+63. What is database normalization?
+64. What is denormalization?
+65. What are the advantages of normalization?
+66. When should you use denormalization?
+67. What is a one-to-one relationship?
+68. What is a one-to-many relationship?
+69. What is a many-to-many relationship?
+70. What is embedding in MongoDB?
+71. What is referencing in MongoDB?
+72. When should you use embedding instead of referencing?
+73. How do you design a scalable MongoDB schema?
+74. What is database replication?
+75. What is database sharding?
+76. What is database partitioning?
+77. What is the difference between sharding and replication?
+78. What is read-heavy vs write-heavy workload?
+79. How do you optimize database read operations?
+80. How do you design a database for high-traffic applications?

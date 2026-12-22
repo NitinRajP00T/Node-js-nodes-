@@ -1,0 +1,31 @@
+
+15.6 Apache Kafka Fundamentals and Architecture
+Subtopics
+- Kafka introduction
+- Distributed event streaming
+- Topics and partitions
+- Producers and consumers
+- Brokers and clusters
+- Offsets
+- Replication and fault tolerance
+Interview Questions
+101. What is Apache Kafka?
+102. Why is Kafka used in backend systems?
+103. What is event streaming?
+104. Explain Kafka architecture.
+105. What is a Kafka broker?
+106. What is a Kafka cluster?
+107. What is a Kafka topic?
+108. What is a partition in Kafka?
+109. Why does Kafka divide topics into partitions?
+110. What is a Kafka producer?
+111. What is a Kafka consumer?
+112. What is a consumer group?
+113. What is a Kafka offset?
+114. How are messages stored in Kafka?
+115. What is a partition leader?
+116. What is a partition replica?
+117. What is replication factor?
+118. What is an ISR (In-Sync Replica)?
+119. How does Kafka provide fault tolerance?
+120. What happens when a Kafka broker goes down?

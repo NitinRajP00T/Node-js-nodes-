@@ -1,0 +1,31 @@
+
+15.4 RabbitMQ Integration with Node.js
+Subtopics
+- RabbitMQ Node.js integration
+- AMQP protocol
+- amqplib package
+- Producer implementation
+- Consumer implementation
+- Queue declaration
+- Acknowledgment and error handling
+Interview Questions
+61. How do you integrate RabbitMQ with Node.js?
+62. What is AMQP?
+63. What is the purpose of the amqplib package?
+64. How do you install RabbitMQ dependencies in a Node.js project?
+65. How do you establish a RabbitMQ connection using Node.js?
+66. How do you create a channel using amqplib?
+67. How do you declare a queue in Node.js?
+68. How do you publish a message to a RabbitMQ exchange?
+69. How do you consume messages from a RabbitMQ queue?
+70. How do you convert an object into a message buffer?
+71. Why is Buffer.from() commonly used while publishing messages?
+72. What is the purpose of channel.ack()?
+73. What happens if a consumer does not acknowledge a message?
+74. What is the purpose of channel.nack()?
+75. What is the difference between ack, nack and reject?
+76. How do you handle RabbitMQ connection errors in Node.js?
+77. How do you handle consumer failures?
+78. How do you safely close RabbitMQ connections and channels?
+79. How would you implement a notification queue using Node.js and RabbitMQ?
+80. How would you implement an order-processing system using Express and RabbitMQ?

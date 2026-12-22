@@ -1,0 +1,22 @@
+
+5.15 Idempotency, Concurrency and Transactions
+351. What is idempotency in REST APIs?
+352. Why is idempotency important in payment APIs?
+353. What is an idempotency key?
+354. How do you implement idempotency in Express?
+355. Where should idempotency keys be stored?
+356. How do you handle repeated requests with the same idempotency key?
+357. What is a race condition in API processing?
+358. How can concurrent API requests create duplicate records?
+359. What is optimistic concurrency control?
+360. What is pessimistic concurrency control?
+361. What is the purpose of the If-Match header?
+362. What is the purpose of the If-Unmodified-Since header?
+363. What is an ETag-based concurrency check?
+364. What is a database transaction?
+365. How do transactions help maintain data consistency?
+366. What are ACID properties?
+367. What is a distributed transaction?
+368. What is a distributed lock?
+369. How do you prevent duplicate order creation?
+370. How do you handle simultaneous updates to the same resource?

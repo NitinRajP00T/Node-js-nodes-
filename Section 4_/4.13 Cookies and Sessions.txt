@@ -1,0 +1,22 @@
+
+4.13 Cookies and Sessions
+281. What are cookies?
+282. How do cookies work in an Express application?
+283. What is the purpose of cookie-parser?
+284. How do you read cookies in Express?
+285. How do you set cookies in Express?
+286. How do you delete cookies?
+287. What are signed cookies?
+288. What is the difference between signed and unsigned cookies?
+289. What is session management?
+290. What is the purpose of express-session?
+291. How does session-based authentication work?
+292. What is a session ID?
+293. Where should session data be stored?
+294. Why should the default MemoryStore not be used in production?
+295. How do you store Express sessions in Redis?
+296. What is session expiration?
+297. What is session regeneration?
+298. What is session fixation?
+299. How do you prevent session fixation?
+300. What is the difference between cookies, sessions, and JWT authentication?

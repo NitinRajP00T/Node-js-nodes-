@@ -1,0 +1,27 @@
+
+5.8 HTTP Headers and Content Negotiation
+181. What are request headers?
+182. What are response headers?
+183. What are general HTTP headers?
+184. What are representation headers?
+185. What are authentication-related headers?
+186. What is the Authorization header?
+187. What is the Bearer authentication scheme?
+188. What is the WWW-Authenticate header?
+189. What is the Content-Encoding header?
+190. What is the Accept-Encoding header?
+191. What is the Content-Disposition header?
+192. What is the Location header?
+193. What is the ETag header?
+194. What is the Last-Modified header?
+195. What is the If-Modified-Since header?
+196. What is the If-None-Match header?
+197. What is the Vary header?
+198. What is the Origin header?
+199. What is the Referer header?
+200. What is the X-Forwarded-For header?
+201. What is the X-Forwarded-Proto header?
+202. What is the X-Request-ID header?
+203. How do custom HTTP headers work?
+204. How do you send custom headers from an Express API?
+205. How do you read custom headers in Express?

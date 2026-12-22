@@ -1,0 +1,31 @@
+
+14.2 Linux and Server Fundamentals
+Subtopics
+- Linux operating system fundamentals
+- File and directory management
+- Linux permissions and ownership
+- Process and service management
+- Networking commands
+- SSH and remote server access
+- Server resource monitoring
+Interview Questions
+21. What is Linux, and why is it commonly used for backend deployment?
+22. What is the difference between Linux and Windows servers?
+23. What is a Linux terminal?
+24. What is the difference between an absolute path and a relative path?
+25. What is the purpose of the pwd command?
+26. What is the difference between ls, ls -l and ls -la?
+27. What is the purpose of the cd command?
+28. What is the difference between mkdir, touch and rm?
+29. What is the difference between cp and mv?
+30. How do you read a file using cat, less and head?
+31. What is the purpose of grep?
+32. How do you find a file in Linux?
+33. What are Linux file permissions?
+34. What do chmod and chown do?
+35. What is the difference between r, w and x permissions?
+36. What is the purpose of the ps command?
+37. How do you check running processes in Linux?
+38. What is the purpose of kill and kill -9?
+39. How do you check which process is using a particular port?
+40. What is SSH, and how do you connect to a remote server?

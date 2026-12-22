@@ -1,0 +1,12 @@
+
+11.10 Practical Architecture and Coding Scenarios
+181. Design a Node.js backend with Express, MongoDB, and Redis.
+182. Design a scalable REST API with authentication and authorization.
+183. Design a multi-tenant SaaS backend.
+184. Design a backend supporting multiple Node.js instances.
+185. Design a system with Redis caching and MongoDB persistence.
+186. Design an asynchronous order-processing workflow using RabbitMQ.
+187. Design a real-time tracking backend using Socket.IO and Redis.
+188. Design a secure refresh-token authentication architecture.
+189. Design a system with API Gateway and multiple microservices.
+190. Design a fault-tolerant backend with retries, timeouts, and circuit breakers.

@@ -1,0 +1,35 @@
+
+2.14 Streams
+1. What are Streams in Node.js?
+2. Why do we use Streams?
+3. What problem do Streams solve?
+4. What is the difference between Streams and Buffers?
+5. What is the difference between Streams and readFile()?
+6. What are the four types of Streams?
+7. What is a Readable Stream?
+8. What is a Writable Stream?
+9. What is a Duplex Stream?
+10. What is a Transform Stream?
+11. What is the difference between Readable and Writable Streams?
+12. What is the difference between Duplex and Transform Streams?
+13. What is the stream module?
+14. What is the pipe() method?
+15. What is pipeline()?
+16. What is the difference between pipe() and pipeline()?
+17. What is the data event?
+18. What is the end event?
+19. What is the finish event?
+20. What is the error event in Streams?
+21. What is the close event?
+22. What is the highWaterMark property?
+23. What is stream buffering?
+24. What is backpressure?
+25. How do Streams handle large files?
+26. How do you read a large CSV file efficiently?
+27. How do you stream a file to an HTTP response?
+28. How do you handle errors in Streams?
+29. How do you create a custom Readable Stream?
+30. How do you create a custom Writable Stream?
+31. How do you create a custom Transform Stream?
+32. How do you implement file compression using Streams?
+33. How do you process large datasets without loading everything into memory?

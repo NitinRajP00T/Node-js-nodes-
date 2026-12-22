@@ -1,0 +1,129 @@
+7.9 – Mongoose Indexing and Performance Optimization
+Next section
+ Questions only
+
+
+File name: 7.9 Mongoose Indexing and Performance Optimization.txt
+7.9.1 – Indexing Fundamentals
+1. What is an index in MongoDB?
+2. Why do we use indexes in MongoDB?
+3. How do indexes improve query performance?
+4. How does MongoDB search documents without an index?
+5. What is a collection scan?
+6. What is the difference between a collection scan and an index scan?
+7. What is the default index created by MongoDB?
+8. What is the purpose of the _id index?
+9. How do you create an index using Mongoose?
+10. What is the difference between defining an index in a schema and creating it directly in MongoDB?
+11. How do you check whether an index exists?
+12. How do you delete an index?
+13. What happens when a collection has too many indexes?
+14. What are the disadvantages of indexing?
+15. When should you avoid creating an index?
+7.9.2 – Types of Indexes
+16. What is a single-field index?
+17. What is a compound index?
+18. What is a multikey index?
+19. What is a unique index?
+20. What is a sparse index?
+21. What is a partial index?
+22. What is a text index?
+23. What is a geospatial index?
+24. What is a TTL index?
+25. What is a hashed index?
+26. What is a wildcard index?
+27. What is the difference between a unique index and the unique schema option?
+28. Can a collection have multiple compound indexes?
+29. What is the difference between ascending and descending indexes?
+30. How do you define different types of indexes in Mongoose?
+7.9.3 – Compound and Unique Indexes
+31. What is a compound index?
+32. How do you create a compound index in Mongoose?
+33. Why does the order of fields matter in a compound index?
+34. What is the Equality-Sort-Range (ESR) guideline?
+35. What is index prefix matching?
+36. Can a compound index support queries on only one of its fields?
+37. What is the difference between a compound index and multiple single-field indexes?
+38. How do you create a unique compound index?
+39. How do you enforce uniqueness across two fields?
+40. What happens when duplicate values exist while creating a unique index?
+41. How do you handle duplicate key errors caused by unique indexes?
+42. What is the difference between sparse and partial indexes?
+43. How do you create a partial index using Mongoose?
+44. What is a partial filter expression?
+45. How do you choose the correct fields for a compound index?
+7.9.4 – Query Performance and Explain
+46. What is query optimization in MongoDB?
+47. What is the explain() method?
+48. How do you analyze query execution using explain()?
+49. What is the difference between queryPlanner, executionStats and allPlansExecution?
+50. What is IXSCAN?
+51. What is COLLSCAN?
+52. What is FETCH in an execution plan?
+53. What is the purpose of totalDocsExamined?
+54. What is the purpose of totalKeysExamined?
+55. What is the purpose of executionTimeMillis?
+56. What is a covered query?
+57. How do indexes help create covered queries?
+58. What is index selectivity?
+59. What is index cardinality?
+60. How do you identify an inefficient database query?
+7.9.5 – Mongoose Query Optimization
+61. What is the purpose of lean()?
+62. How does lean() improve query performance?
+63. What is the difference between hydrated documents and plain JavaScript objects?
+64. How does field projection reduce database workload?
+65. Why should you avoid retrieving unnecessary fields?
+66. How does pagination affect query performance?
+67. What are the limitations of skip() for large datasets?
+68. What is cursor-based pagination?
+69. How is cursor-based pagination different from offset-based pagination?
+70. How do you optimize queries that use populate()?
+71. Why can deeply nested population become expensive?
+72. When should you use aggregation instead of populate()?
+73. How do you prevent N+1 query problems?
+74. How do you optimize queries involving large arrays?
+75. How do you use maxTimeMS() to control query execution time?
+7.9.6 – Connection and Database Performance
+76. What is connection pooling in MongoDB?
+77. What is the purpose of maxPoolSize?
+78. What is the purpose of minPoolSize?
+79. What happens when the connection pool becomes exhausted?
+80. Why should you reuse a single Mongoose connection in an Express application?
+81. What happens when you create a new database connection for every request?
+82. What is the difference between mongoose.connect() and mongoose.createConnection()?
+83. How do connection limits affect application scalability?
+84. What is the purpose of connection timeouts?
+85. How do you monitor MongoDB connection performance?
+7.9.7 – Advanced Performance Concepts
+86. What is the MongoDB query planner?
+87. How does MongoDB select an index for a query?
+88. What is index intersection?
+89. What is index fragmentation?
+90. What is index memory usage?
+91. What happens when indexes do not fit into RAM?
+92. What is the difference between read optimization and write optimization?
+93. How do indexes affect insert and update operations?
+94. What is the purpose of hint()?
+95. When should you use hint()?
+96. What is the difference between aggregation optimization and query optimization?
+97. How do aggregation pipeline stages affect performance?
+98. Why should $match generally be placed early in an aggregation pipeline?
+99. How does $sort affect query performance?
+100. What is the importance of indexing fields used in sorting?
+7.9.8 – Practical Performance Scenarios
+101. How would you optimize an API that takes several seconds to retrieve user records?
+102. How would you identify why a MongoDB query is performing a collection scan?
+103. How would you optimize a product search API with multiple filters?
+104. How would you design indexes for an e-commerce order collection?
+105. How would you optimize pagination for millions of records?
+106. How would you improve performance when retrieving users with thousands of orders?
+107. How would you optimize a dashboard API that executes multiple database queries?
+108. How would you identify unnecessary indexes in production?
+109. How would you optimize a frequently executed query?
+110. How would you handle slow queries in a production Node.js application?
+111. How would you optimize a query that filters, sorts and paginates records?
+112. How would you reduce database load in a high-traffic application?
+113. How would you decide between adding an index and changing the query?
+114. How would you monitor query performance after deploying an index?
+115. How would you design an indexing strategy for a large-scale application?

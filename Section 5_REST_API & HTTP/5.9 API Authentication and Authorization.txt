@@ -1,0 +1,27 @@
+
+5.9 API Authentication and Authorization
+206. What is API authentication?
+207. What is API authorization?
+208. What is the difference between authentication and authorization?
+209. What are the different API authentication methods?
+210. What is Basic Authentication?
+211. What is Bearer Token Authentication?
+212. What is API Key Authentication?
+213. What is JWT Authentication?
+214. What is OAuth 2.0?
+215. What is OpenID Connect?
+216. What is session-based authentication?
+217. What is token-based authentication?
+218. What is the difference between API keys and access tokens?
+219. What is the difference between JWT and opaque tokens?
+220. What is the purpose of refresh tokens?
+221. What is access-token expiration?
+222. How do you revoke an access token?
+223. What is token rotation?
+224. What is role-based access control?
+225. What is attribute-based access control?
+226. How do you protect sensitive API endpoints?
+227. How do you implement resource-level authorization?
+228. How do you prevent insecure direct object references?
+229. How do you secure service-to-service API communication?
+230. What is mutual TLS authentication?

@@ -1,0 +1,22 @@
+
+4.20 Advanced Express.js Concepts
+416. What is the Express application lifecycle?
+417. What is the difference between application-level and router-level configuration?
+418. What is the purpose of app.locals?
+419. What is the difference between app.locals and res.locals?
+420. What is the purpose of app.param()?
+421. What is parameter preloading in Express?
+422. What is the purpose of app.route()?
+423. What is the difference between app.mountpath and req.baseUrl?
+424. What is sub-application mounting?
+425. How do you mount one Express application inside another?
+426. What is the mount event?
+427. What is the purpose of app.enabled() and app.disabled()?
+428. What is the purpose of app.enable() and app.disable()?
+429. What is the difference between Express middleware and Node.js HTTP handlers?
+430. How does Express 5 handle rejected promises?
+431. What are the differences between Express 4 and Express 5 routing behavior?
+432. How do you implement graceful shutdown in an Express server?
+433. How do you handle uncaught exceptions in a production Express application?
+434. How do you handle server startup failures?
+435. How do you manage multiple Express applications in one Node.js process?

@@ -1,0 +1,42 @@
+
+10.6 Load Balancing and Scalability
+Subtopics
+1. Introduction to Scalability
+2. Vertical Scaling
+3. Horizontal Scaling
+4. Load Balancing
+5. Reverse Proxy
+6. Nginx
+7. Round Robin
+8. Least Connections
+9. IP Hash
+10. Node.js Cluster
+11. Multiple Application Instances
+12. Stateless Architecture
+13. Stateful vs Stateless Applications
+14. Sticky Sessions
+15. Health Checks
+16. Auto Scaling
+17. High Availability
+18. Fault Tolerance
+Interview Questions
+106. What is scalability?
+107. What is vertical scaling?
+108. What is horizontal scaling?
+109. What is the difference between vertical and horizontal scaling?
+110. What is load balancing?
+111. Why is load balancing important?
+112. What is a reverse proxy?
+113. What is Nginx?
+114. What are common load balancing algorithms?
+115. What is round-robin load balancing?
+116. What is least-connections load balancing?
+117. What is IP-hash load balancing?
+118. How does Node.js Cluster help scalability?
+119. Why should a scalable application be stateless?
+120. What is the difference between stateful and stateless architecture?
+121. What are sticky sessions?
+122. What are health checks?
+123. What is auto scaling?
+124. What is high availability?
+125. What is fault tolerance?

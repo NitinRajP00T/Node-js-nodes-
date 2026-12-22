@@ -1,0 +1,22 @@
+
+13.11 Practical, Scenario-Based and Coding Questions
+201. Write a unit test for a function that adds two numbers.
+202. Write a Jest test for an asynchronous function.
+203. Write a test for a function that returns a Promise.
+204. Write a test for a function that throws an error.
+205. Write unit tests for a user registration service.
+206. Write unit tests for a login service using mocked dependencies.
+207. Write tests for password hashing and verification.
+208. Write tests for JWT generation and verification.
+209. Write API tests for GET, POST, PUT, PATCH and DELETE routes.
+210. Write an API test for an unauthorized request.
+211. Write an API test for an admin-only endpoint.
+212. Write a test for MongoDB schema validation.
+213. Write tests for a Mongoose CRUD service.
+214. Write tests for a paginated API.
+215. Write tests for an API with filtering and sorting.
+216. Mock a MongoDB service using Jest.
+217. Mock a Redis caching service.
+218. Test an API that depends on an external third-party service.
+219. Test an API when the database connection fails.
+220. Design a complete automated testing strategy for a Node.js application using Jest, Supertest, MongoDB Memory Server and GitHub Actions.

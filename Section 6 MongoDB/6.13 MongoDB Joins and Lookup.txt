@@ -1,0 +1,22 @@
+
+6.13 MongoDB Joins and $lookup
+306. Does MongoDB support joins?
+307. What is $lookup?
+308. How does $lookup work internally?
+309. What is the difference between SQL JOIN and MongoDB $lookup?
+310. What is a left outer join?
+311. What is a correlated subquery in $lookup?
+312. What are the localField and foreignField options?
+313. What is the purpose of the pipeline option in $lookup?
+314. What is the purpose of let inside $lookup?
+315. How do you join users and orders?
+316. How do you join products and categories?
+317. How do you join multiple collections?
+318. How do you filter joined documents?
+319. How do you combine $lookup with $unwind?
+320. What are the performance considerations of $lookup?
+321. When should you avoid $lookup?
+322. How do you replace a join-heavy design with embedding?
+323. How do you paginate joined results?
+324. What is the difference between $lookup and application-level population?
+325. How do you optimize aggregation pipelines containing multiple $lookup stages?

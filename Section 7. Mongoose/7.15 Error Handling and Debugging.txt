@@ -1,0 +1,91 @@
+7.15 – Error Handling and Debugging in Mongoose
+Next Section
+ Questions Only
+
+
+Question List
+Basic Interview Questions
+1. What is error handling in Mongoose?
+2. What are the common types of errors in Mongoose?
+3. What is a ValidationError?
+4. What is a CastError?
+5. What is a MongoServerError?
+6. What is a duplicate key error in MongoDB?
+7. What is the difference between validation errors and database errors?
+8. How do you handle errors using try...catch with async/await?
+9. How do you handle errors using .catch()?
+10. What happens when a Mongoose query fails?
+11. How do you handle errors in save()?
+12. How do you handle errors in findOne()?
+13. How do you handle errors in findById()?
+14. How do you handle errors in updateOne()?
+15. How do you handle errors in findOneAndUpdate()?
+Intermediate Questions
+16. What is Mongoose error middleware?
+17. What is the difference between normal middleware and error-handling middleware?
+18. How do you handle validation errors globally?
+19. How do you customize Mongoose validation error messages?
+20. How do you identify a duplicate key error using error codes?
+21. What is MongoDB error code 11000?
+22. How do you handle invalid ObjectId errors?
+23. How do you handle connection errors in Mongoose?
+24. What is the difference between connection errors and query errors?
+25. How do you handle database connection failures?
+26. How do you implement automatic database reconnection?
+27. What is the purpose of mongoose.connection.on()?
+28. What is the difference between connected, disconnected, and error events?
+29. How do you debug Mongoose queries?
+30. What is the purpose of mongoose.set('debug', true)?
+31. How do you log database errors?
+32. How do you prevent sensitive database information from appearing in error responses?
+33. What is the difference between operational errors and programming errors?
+34. How do you handle errors inside Mongoose pre-hooks?
+35. How do you handle errors inside Mongoose post-hooks?
+Advanced Questions
+36. What is the difference between ValidationError and ValidatorError?
+37. Can a single document contain multiple validation errors?
+38. How do you extract individual errors from error.errors?
+39. What is error transformation middleware in Mongoose?
+40. Can Mongoose error middleware completely suppress an error?
+41. How do you create centralized error handling for Mongoose operations?
+42. How do you handle errors in MongoDB transactions?
+43. How do you handle VersionError?
+44. What is DocumentNotFoundError?
+45. What is StrictModeError?
+46. What is OverwriteModelError?
+47. What is ParallelSaveError?
+48. What is MongooseServerSelectionError?
+49. How do you debug queries that remain pending?
+50. What is Mongoose buffering, and how can it cause debugging problems?
+Practical / Scenario-Based Questions
+51. How would you handle duplicate email registration in a production application?
+52. How would you return different HTTP status codes for different Mongoose errors?
+53. How would you handle invalid MongoDB ObjectIds in Express routes?
+54. How would you build a reusable error-handling utility for Mongoose?
+55. How would you handle a database connection failure during an API request?
+56. How would you debug an API that sometimes fails to save documents?
+57. How would you prevent database errors from exposing sensitive information?
+58. How would you handle validation failures in a bulk insert operation?
+59. How would you identify whether an error originates from Mongoose or MongoDB?
+60. How would you implement centralized logging for database failures?
+61. How would you debug a query that works locally but fails in production?
+62. How would you handle unexpected database disconnections?
+63. How would you handle errors occurring inside asynchronous middleware?
+64. How would you design a production-ready Mongoose error-handling strategy?
+65. How would you troubleshoot an application where Mongoose queries hang indefinitely?
+Output-Based / Coding Questions
+66. Predict the output when a required field is missing during save().
+67. Predict the error when an invalid string is assigned to a Number field.
+68. Predict the output when duplicate values are inserted into a unique field.
+69. Write code to identify and handle MongoDB error code 11000.
+70. Write code to handle Mongoose ValidationError.
+71. Write code to handle invalid ObjectIds.
+72. Implement centralized Mongoose error handling in Express.
+73. Implement custom error messages using Mongoose validators.
+74. Write error-handling middleware for duplicate key errors.
+75. Implement database connection error handling using events.
+76. Write a reusable function to format Mongoose validation errors.
+77. Implement logging for failed Mongoose queries.
+78. Write code to handle transaction failures using withTransaction().
+79. Implement an Express error handler for Mongoose errors.
+80. Write a debugging configuration using mongoose.set('debug', true).

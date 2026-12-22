@@ -1,0 +1,22 @@
+
+4.19 Testing and Debugging
+396. How do you test an Express application?
+397. What is unit testing?
+398. What is integration testing?
+399. What is end-to-end testing?
+400. What is Jest?
+401. What is Mocha?
+402. What is Supertest?
+403. Why do we use Supertest with Express?
+404. How do you test Express routes?
+405. How do you test middleware independently?
+406. How do you mock database operations?
+407. How do you test authentication middleware?
+408. How do you test protected routes?
+409. How do you test error-handling middleware?
+410. How do you test file upload endpoints?
+411. How do you test HTTP status codes?
+412. How do you test request validation?
+413. How do you debug an Express application?
+414. How do you inspect incoming requests?
+415. How do you handle logs during production debugging?

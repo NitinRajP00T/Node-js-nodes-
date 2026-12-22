@@ -1,0 +1,40 @@
+
+13.8 Mocking, Stubbing and Dependency Testing
+Subtopics
+1. Mocking Fundamentals
+2. Jest Mock Functions
+3. jest.fn()
+4. jest.mock()
+5. jest.spyOn()
+6. mockReturnValue()
+7. mockResolvedValue()
+8. mockRejectedValue()
+9. Mocking Modules
+10. Mocking HTTP Requests
+11. Mocking Database Calls
+12. Mocking Redis
+13. Mocking File System Operations
+14. Mocking Timers
+15. Dependency Injection
+16. Test Doubles
+Interview Questions
+151. What are test doubles?
+152. What is the difference between mocks and stubs?
+153. What is jest.fn()?
+154. What is jest.mock()?
+155. What is jest.spyOn()?
+156. What does mockReturnValue() do?
+157. What does mockResolvedValue() do?
+158. What does mockRejectedValue() do?
+159. How do you mock a Node.js module?
+160. How do you mock an HTTP request?
+161. How do you mock MongoDB operations?
+162. How do you mock Redis operations?
+163. How do you mock file system operations?
+164. How do you mock timers in Jest?
+165. What is dependency injection?
+166. How does dependency injection improve testability?
+167. What is the difference between a real dependency and a test double?
+168. When should you avoid excessive mocking?
+169. How do you verify that a mocked function was called?
+170. How do you test retry logic using mocks?

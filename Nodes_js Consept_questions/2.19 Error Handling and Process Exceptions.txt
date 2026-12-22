@@ -1,0 +1,22 @@
+
+2.19 Error Handling and Process Exceptions
+1. How does Node.js handle errors?
+2. What is an Error object?
+3. What are the different types of errors in Node.js?
+4. What is a synchronous error?
+5. What is an asynchronous error?
+6. What is a callback error-first pattern?
+7. What is an uncaught exception?
+8. What is an unhandled Promise rejection?
+9. What is process.on('uncaughtException')?
+10. What is process.on('unhandledRejection')?
+11. What is the difference between uncaught exceptions and unhandled Promise rejections?
+12. What happens when an uncaught exception occurs?
+13. What happens when an unhandled rejection occurs?
+14. How do you handle errors in callbacks?
+15. How do you handle errors in Promises?
+16. How do you handle errors using async/await?
+17. Why should you avoid continuing normal execution after an uncaught exception?
+18. What is a graceful shutdown after an unexpected failure?
+19. How do you handle process-level failures in production?
+20. How do you prevent application crashes caused by unhandled errors?

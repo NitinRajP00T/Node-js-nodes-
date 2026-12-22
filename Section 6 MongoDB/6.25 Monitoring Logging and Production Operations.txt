@@ -1,0 +1,27 @@
+
+6.25 Monitoring, Logging and Production Operations
+601. What is MongoDB monitoring?
+602. Which database metrics should be monitored in production?
+603. What is the role of serverStatus()?
+604. What is the role of currentOp()?
+605. What is the MongoDB database profiler?
+606. How do you identify long-running operations?
+607. What is operation latency?
+608. What is replication lag monitoring?
+609. How do you monitor connection utilization?
+610. How do you monitor WiredTiger cache usage?
+611. What is the meaning of cache eviction?
+612. What is database lock contention?
+613. What is a slow operation?
+614. How do you configure slow query thresholds?
+615. How do you monitor index usage?
+616. How do you identify unused indexes?
+617. How do you monitor disk space?
+618. How do you monitor database CPU and memory usage?
+619. How do you configure MongoDB alerts?
+620. How do you investigate sudden database latency?
+621. What is database observability?
+622. How do you correlate application logs with database operations?
+623. What is a database health check?
+624. How do you troubleshoot a MongoDB server outage?
+625. How do you perform production database maintenance safely?

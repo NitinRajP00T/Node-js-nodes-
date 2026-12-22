@@ -1,0 +1,37 @@
+
+6.9 MongoDB Indexing
+191. What is an index in MongoDB?
+192. Why are indexes important?
+193. How do indexes improve query performance?
+194. What happens when a query runs without an appropriate index?
+195. What is a collection scan?
+196. What is an index scan?
+197. What is the _id index?
+198. Is the _id field indexed by default?
+199. What is a single-field index?
+200. What is a compound index?
+201. What is a multikey index?
+202. What is a text index?
+203. What is a geospatial index?
+204. What is a hashed index?
+205. What is a wildcard index?
+206. What is a unique index?
+207. What is a sparse index?
+208. What is a partial index?
+209. What is a TTL index?
+210. What is a clustered collection?
+211. What is index selectivity?
+212. What is index cardinality?
+213. What is index intersection?
+214. What is index prefix?
+215. What is the ESR rule?
+216. What is the importance of index field order?
+217. How do you create an index?
+218. How do you delete an index?
+219. How do you list all indexes?
+220. What are the disadvantages of too many indexes?
+221. How do indexes affect write performance?
+222. How do you identify unused indexes?
+223. How do you choose the right index for a query?
+224. What is a covered query?
+225. What is the difference between a covered query and an index scan?

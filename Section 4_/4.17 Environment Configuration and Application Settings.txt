@@ -1,0 +1,17 @@
+
+4.17 Environment Configuration and Application Settings
+361. What is environment-based configuration?
+362. Why should configuration be separated from application logic?
+363. What is the purpose of process.env?
+364. What is dotenv?
+365. How do you load environment variables in Express?
+366. Why should .env files not be committed to Git?
+367. What is the difference between development and production configuration?
+368. How do you validate environment variables at startup?
+369. What happens if a required environment variable is missing?
+370. How do you manage secrets in production?
+371. What is the purpose of app.set()?
+372. What is the purpose of app.get() for application settings?
+373. How do you configure Express behind a reverse proxy?
+374. What is the trust proxy setting?
+375. Why is trust proxy important when deploying behind Nginx or a load balancer?

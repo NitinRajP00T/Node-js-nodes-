@@ -1,0 +1,42 @@
+
+6.27 Output-Based and Coding Questions
+651. Write a MongoDB query to insert one user document.
+652. Write a query to insert multiple product documents.
+653. Write a query to find users by email.
+654. Write a query to find users whose age is greater than 25.
+655. Write a query to find users whose age is between 18 and 30.
+656. Write a query using $in and $nin.
+657. Write a query using $and and $or.
+658. Write a query to find documents where a field exists.
+659. Write a query to search documents using a regular expression.
+660. Write a query to update a user's profile information.
+661. Write a query to increment a product's stock quantity.
+662. Write a query to push a new address into an array.
+663. Write a query to add a unique skill to a user's skills array.
+664. Write a query to remove an element from an array.
+665. Write a query to update a nested document field.
+666. Write a query to delete inactive users.
+667. Write a query to perform an upsert operation.
+668. Write a query to update multiple documents using updateMany().
+669. Write a query to sort products by price.
+670. Write a query to implement pagination using skip() and limit().
+671. Write a query to count total active users.
+672. Write an aggregation pipeline to calculate total sales.
+673. Write an aggregation pipeline to group orders by user.
+674. Write an aggregation pipeline to calculate average order value.
+675. Write an aggregation pipeline to find the top five selling products.
+676. Write an aggregation pipeline using $lookup to join users and orders.
+677. Write an aggregation pipeline using $unwind.
+678. Write an aggregation pipeline using $facet for pagination and total count.
+679. Create a compound index for filtering and sorting products.
+680. Create a unique index on the email field.
+681. Create a TTL index to expire temporary records.
+682. Use explain() to analyze a query execution plan.
+683. Write a transaction that creates an order and updates inventory.
+684. Write Node.js code to connect to MongoDB using the native driver.
+685. Write Node.js code to implement CRUD operations using MongoClient.
+686. Write Node.js code to reuse a MongoDB connection pool.
+687. Write Node.js code to implement cursor-based pagination.
+688. Write Node.js code to consume MongoDB Change Streams.
+689. Write Node.js code to handle database connection errors.
+690. Write a complete MongoDB data model for an e-commerce order management system.

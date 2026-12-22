@@ -1,0 +1,35 @@
+10.1 Performance Optimization Fundamentals
+Subtopics
+1. Introduction to Performance Optimization
+2. Application Performance
+3. Response Time
+4. Latency vs Throughput
+5. CPU vs Memory Usage
+6. Bottlenecks
+7. Profiling and Benchmarking
+8. Performance Monitoring
+9. Synchronous vs Asynchronous Operations
+10. Blocking vs Non-Blocking Code
+11. Event Loop Performance
+12. Node.js Performance Characteristics
+Interview Questions
+1. What is performance optimization?
+2. Why is performance optimization important in backend development?
+3. What is application latency?
+4. What is throughput?
+5. What is the difference between latency and throughput?
+6. What is a performance bottleneck?
+7. How do you identify performance bottlenecks in Node.js?
+8. What is profiling?
+9. What is benchmarking?
+10. What is the difference between profiling and benchmarking?
+11. How do you monitor CPU and memory usage?
+12. How does synchronous code affect Node.js performance?
+13. What is blocking code?
+14. What is non-blocking code?
+15. How does the event loop affect application performance?
+16. What are common causes of slow API responses?
+17. How do you measure API response time?
+18. How do you improve backend application performance?
+19. What is the difference between CPU-bound and I/O-bound operations?
+20. How do you optimize CPU-intensive operations in Node.js?

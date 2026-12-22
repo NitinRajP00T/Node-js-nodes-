@@ -1,0 +1,42 @@
+
+11.9 Real-World System Design Problems
+Subtopics
+1. URL Shortener
+2. Authentication System
+3. E-Commerce Backend
+4. Shopping Cart System
+5. Notification System
+6. Chat Application
+7. Food Delivery System
+8. Ride Booking System
+9. Payment Processing System
+10. File Upload System
+11. Video Streaming Platform
+12. Social Media Feed
+13. Inventory Management System
+14. Online Ticket Booking
+15. Logging and Monitoring System
+16. Rate Limiter
+17. Distributed Cache
+18. Job Scheduling System
+Interview Questions
+161. How would you design a URL shortener like Bitly?
+162. How would you design a scalable authentication system?
+163. How would you design an e-commerce backend?
+164. How would you design a shopping cart system?
+165. How would you design a real-time notification system?
+166. How would you design a WhatsApp-like chat application?
+167. How would you design a food delivery application?
+168. How would you design a ride-booking application?
+169. How would you design a payment processing system?
+170. How would you design a scalable file upload service?
+171. How would you design a video streaming platform?
+172. How would you design a social media news feed?
+173. How would you design an inventory management system?
+174. How would you design an online ticket booking system?
+175. How would you design a centralized logging system?
+176. How would you design a distributed rate limiter?
+177. How would you design a distributed cache?
+178. How would you design a background job scheduling system?
+179. How would you handle millions of users in an application?
+180. How would you design a system that handles high traffic and frequent database updates?

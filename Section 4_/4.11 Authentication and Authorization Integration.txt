@@ -1,0 +1,22 @@
+
+4.11 Authentication and Authorization Integration
+231. How do you implement authentication in Express.js?
+232. How do you implement authorization in Express.js?
+233. What is the difference between authentication and authorization?
+234. How do you protect private routes?
+235. How do you implement JWT authentication middleware?
+236. How do you extract a JWT from the Authorization header?
+237. How do you verify a JWT inside middleware?
+238. How do you attach the authenticated user to the request object?
+239. Why do we use req.user?
+240. How do you implement role-based access control?
+241. How do you implement permission-based authorization?
+242. How do you implement resource-level authorization?
+243. How do you handle expired access tokens?
+244. How do you implement refresh-token middleware?
+245. How do you protect admin-only routes?
+246. How do you handle authentication errors consistently?
+247. How do you prevent users from accessing another user's resources?
+248. How do you implement optional authentication?
+249. How do you implement API key authentication?
+250. How do you organize authentication and authorization middleware in a large application?

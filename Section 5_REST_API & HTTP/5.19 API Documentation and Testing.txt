@@ -1,0 +1,27 @@
+
+5.19 API Documentation and Testing
+436. What is API documentation?
+437. Why is API documentation important?
+438. What is OpenAPI?
+439. What is Swagger?
+440. What is Swagger UI?
+441. What is the difference between Swagger and OpenAPI?
+442. What is an API specification?
+443. What is an API contract?
+444. What is contract testing?
+445. What is Postman?
+446. What is the difference between Postman and Swagger?
+447. What is an environment in Postman?
+448. What are collections in Postman?
+449. What are pre-request scripts in Postman?
+450. What are Postman tests?
+451. How do you test authentication APIs?
+452. How do you test pagination APIs?
+453. How do you test error responses?
+454. How do you test API rate limits?
+455. How do you test API backward compatibility?
+456. What is automated API testing?
+457. What is integration testing for REST APIs?
+458. What is load testing?
+459. What is stress testing?
+460. How do you test an API under concurrent requests?

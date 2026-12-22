@@ -1,0 +1,17 @@
+
+2.7 process.nextTick() and setImmediate()
+1. What is process.nextTick()?
+2. What is setImmediate()?
+3. Why does Node.js provide process.nextTick()?
+4. When does process.nextTick() execute?
+5. When does setImmediate() execute?
+6. What is the difference between process.nextTick() and setImmediate()?
+7. Which executes first: process.nextTick() or setImmediate()?
+8. Which executes first: process.nextTick() or Promise.resolve().then()?
+9. What is the nextTick Queue?
+10. Is the nextTick Queue part of the Event Loop phases?
+11. Can process.nextTick() block the Event Loop?
+12. What is nextTick starvation?
+13. When should you use process.nextTick()?
+14. When should you use setImmediate()?
+15. Why is excessive use of process.nextTick() dangerous?

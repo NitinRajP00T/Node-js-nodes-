@@ -1,0 +1,22 @@
+
+4.4 Express Router
+66. What is express.Router()?
+67. Why do we use Express Router?
+68. What is the difference between app and router?
+69. How do you create a separate router file?
+70. How do you import and register a router?
+71. What is router-level middleware?
+72. What is the purpose of router.use()?
+73. Can one router use another router?
+74. What is nested routing?
+75. What are nested routes?
+76. What is the purpose of mergeParams?
+77. How do you access parent router parameters inside a child router?
+78. How do you organize routes for users, products, and orders?
+79. How do you apply middleware to a specific router?
+80. How do you protect all routes inside a router?
+81. How do you create public and private route groups?
+82. How do you version routes using Express Router?
+83. How do you handle route-specific error handling?
+84. How do you avoid duplicate route definitions?
+85. How would you design routing for a large REST API?

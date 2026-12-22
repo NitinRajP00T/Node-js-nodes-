@@ -1,0 +1,40 @@
+
+2.16 Path, OS and Process Modules
+Path module
+1. What is the Path module?
+2. What is path.join()?
+3. What is path.resolve()?
+4. Difference between path.join() and path.resolve()?
+5. What is path.basename()?
+6. What is path.dirname()?
+7. What is path.extname()?
+8. What is path.normalize()?
+9. What is __dirname?
+10. What is __filename?
+11. What is process.cwd()?
+12. Difference between __dirname and process.cwd()?
+OS module
+13. What is the OS module?
+14. What is os.cpus()?
+15. What is os.totalmem()?
+16. What is os.freemem()?
+17. What is os.platform()?
+18. What is os.arch()?
+19. What is os.hostname()?
+20. How can you detect the number of CPU cores?
+Process module
+21. What is the Process object?
+22. What is process.argv?
+23. What is process.env?
+24. What is process.pid?
+25. What is process.cwd()?
+26. What is process.exit()?
+27. What is process.exitCode?
+28. What is process.memoryUsage()?
+29. What is process.uptime()?
+30. What is process.nextTick()?
+31. What is process.on()?
+32. What are process signals?
+33. What are SIGINT and SIGTERM?
+34. What is graceful process shutdown?
+35. What is the difference between process.exit() and process.exitCode?

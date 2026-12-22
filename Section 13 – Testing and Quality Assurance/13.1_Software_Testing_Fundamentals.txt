@@ -1,0 +1,44 @@
+13.1 Software Testing Fundamentals
+Subtopics
+1. Introduction to Software Testing
+2. Importance of Software Testing
+3. Manual Testing vs Automation Testing
+4. Verification vs Validation
+5. Quality Assurance vs Quality Control
+6. Testing Life Cycle (STLC)
+7. Software Development Life Cycle (SDLC)
+8. Test Cases
+9. Test Scenarios
+10. Test Plans
+11. Bug Life Cycle
+12. Severity vs Priority
+13. Regression Testing
+14. Smoke Testing
+15. Sanity Testing
+16. Exploratory Testing
+Interview Questions
+1. What is software testing?
+2. Why is software testing important?
+3. What is the difference between manual and automation testing?
+4. What is verification?
+5. What is validation?
+6. What is the difference between verification and validation?
+7. What is Quality Assurance?
+8. What is Quality Control?
+9. What is the difference between QA and QC?
+10. What is SDLC?
+11. What is STLC?
+12. Explain the different phases of STLC.
+13. What is a test case?
+14. What is a test scenario?
+15. What is the difference between a test case and a test scenario?
+16. What is a test plan?
+17. What is the bug life cycle?
+18. What is the difference between severity and priority?
+19. What is regression testing?
+20. What is smoke testing?
+21. What is sanity testing?
+22. What is exploratory testing?
+23. What is the difference between smoke and sanity testing?
+24. When should regression testing be performed?
+25. What makes a good test case?

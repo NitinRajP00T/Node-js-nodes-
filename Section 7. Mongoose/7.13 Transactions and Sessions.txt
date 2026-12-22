@@ -1,0 +1,125 @@
+7.13.1 Project Setup and Database Connection
+1. How do you integrate Mongoose into an Express.js application?
+2. How do you install Mongoose in a Node.js project?
+3. How do you connect MongoDB using mongoose.connect()?
+4. What is the purpose of a separate database connection file?
+5. How do you manage MongoDB connection strings using environment variables?
+6. How do you handle database connection errors?
+7. What is the difference between connecting MongoDB before starting the server and connecting after starting it?
+8. How do you check whether the MongoDB connection is established?
+9. What are Mongoose connection events?
+10. How do you handle MongoDB disconnection and reconnection?
+11. How do you gracefully close a Mongoose connection?
+12. How do you organize database configuration in a production application?
+7.13.2 Models, Controllers, Services and Routes
+13. Why should Mongoose models be separated from controllers?
+14. What is the responsibility of a controller in an Express application?
+15. What is the responsibility of a service layer?
+16. What is the difference between a controller and a service?
+17. How do you import and use a Mongoose model inside a controller?
+18. Why should database queries not be repeated across multiple controllers?
+19. How do you organize routes, controllers, models and services in a scalable project?
+20. How do you implement a reusable database service?
+21. How do you handle model dependencies across different modules?
+22. What problems can occur when circular dependencies exist between models and services?
+7.13.3 CRUD API Integration
+23. How do you create a document through an Express POST API?
+24. How do you retrieve all documents through a GET API?
+25. How do you retrieve a document using its MongoDB ObjectId?
+26. How do you update a document using findByIdAndUpdate()?
+27. How do you delete a document using findByIdAndDelete()?
+28. What is the difference between save() and findByIdAndUpdate() in an API?
+29. How do you return the newly updated document from an API?
+30. How do you handle a document that does not exist?
+31. How do you prevent duplicate records during user registration?
+32. How do you handle duplicate key errors in Express?
+33. How do you implement soft deletion using Mongoose?
+34. How do you prevent users from updating protected fields?
+35. How do you implement bulk insert operations through an API?
+7.13.4 Request Validation and Error Handling
+36. How do you validate request data before saving it to MongoDB?
+37. What is the difference between Express request validation and Mongoose schema validation?
+38. How do you handle Mongoose validation errors in a controller?
+39. How do you handle CastError in an Express application?
+40. How do you handle duplicate key errors?
+41. How do you create a centralized error-handling middleware?
+42. Why should controllers use try-catch with asynchronous database operations?
+43. What is the purpose of next(error) in Express?
+44. How do you create custom application errors?
+45. How do you return consistent API error responses?
+46. How do you handle database connection failures during API requests?
+47. How do you prevent sensitive database error details from reaching clients?
+7.13.5 Pagination, Filtering and Searching
+48. How do you implement pagination using Mongoose and Express?
+49. What is the difference between skip() and limit()?
+50. How do you calculate the total number of pages?
+51. How do you implement sorting through query parameters?
+52. How do you implement filtering using request query parameters?
+53. How do you implement case-insensitive searching?
+54. How do you search across multiple fields using $or?
+55. How do you implement date-range filtering?
+56. How do you combine pagination, filtering and sorting in one API?
+57. What problems can occur when using large values with skip()?
+58. What is cursor-based pagination, and when would you use it?
+59. How do you prevent users from passing unsafe MongoDB query operators?
+7.13.6 Authentication and Authorization Integration
+60. How do you integrate a Mongoose User model with JWT authentication?
+61. How do you check whether a user already exists during registration?
+62. How do you store passwords securely before saving users?
+63. Why should passwords never be returned in API responses?
+64. How do you exclude password fields from Mongoose query results?
+65. How do you retrieve the currently authenticated user from the database?
+66. How do you implement user-specific data retrieval?
+67. How do you ensure one user cannot update another user's document?
+68. How do you implement role-based access control using Mongoose?
+69. How do you handle deleted or deactivated users during authentication?
+70. How do you implement refresh-token storage using Mongoose?
+7.13.7 Population and Aggregation in APIs
+71. How do you use populate() inside an Express controller?
+72. How do you populate multiple references in a single API?
+73. How do you select specific fields while populating?
+74. How do you populate nested references?
+75. How do you handle missing referenced documents?
+76. What is the difference between populate() and $lookup?
+77. How do you implement aggregation pipelines inside Express controllers?
+78. How do you return grouped and summarized data through an API?
+79. How do you implement dashboard statistics using aggregation?
+80. How do you paginate populated results?
+81. How do you optimize APIs that use multiple population operations?
+7.13.8 Transactions and Multiple Database Operations
+82. How do you use Mongoose transactions inside an Express controller?
+83. What is the purpose of startSession()?
+84. How do you perform multiple database operations atomically?
+85. How do you commit a transaction?
+86. How do you abort a transaction when an operation fails?
+87. What happens if one database operation fails inside a transaction?
+88. How do you use withTransaction()?
+89. How do you implement a bank transfer using Mongoose transactions?
+90. How do you maintain data consistency when creating related documents?
+91. What happens if a transaction is not properly committed or aborted?
+7.13.9 Production Integration and Performance
+92. How do you manage MongoDB connections in a production Express application?
+93. What is connection pooling, and why is it important?
+94. How do you prevent unnecessary database queries in controllers?
+95. How do you use .lean() to optimize read-heavy APIs?
+96. How do you implement caching for frequently requested MongoDB data?
+97. How do you handle database timeouts in an API?
+98. How do you prevent multiple API requests from creating duplicate records?
+99. How do you implement request-level database logging?
+100. How do you handle graceful shutdown when an Express server receives a termination signal?
+101. How do you monitor slow MongoDB queries in production?
+102. How do you manage database migrations when changing Mongoose schemas?
+103. How do you configure Mongoose for a scalable application?
+7.13.10 Testing and Real-World Scenarios
+104. How do you test Express controllers that use Mongoose?
+105. How do you mock Mongoose models during unit testing?
+106. How do you perform integration testing with a test MongoDB database?
+107. How do you test API validation failures?
+108. How do you test duplicate key errors?
+109. How do you test an API when MongoDB is unavailable?
+110. How do you test transaction-based APIs?
+111. How would you debug an API that successfully responds but does not save data?
+112. How would you debug an API that returns duplicate records?
+113. How would you handle a situation where an API becomes slow as the database grows?
+114. How would you design a user registration API with validation, duplicate checking and password hashing?
+115. How would you design an order API that saves an order and updates product inventory consistently?

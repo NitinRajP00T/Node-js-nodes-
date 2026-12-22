@@ -1,0 +1,33 @@
+
+
+
+14.8 Nginx, Reverse Proxy, SSL and Domain Configuration
+Subtopics
+- Web servers and reverse proxies
+- Nginx fundamentals
+- Reverse proxy configuration
+- Domain and DNS configuration
+- HTTP and HTTPS
+- SSL/TLS certificates
+- Load balancing with Nginx
+Interview Questions
+141. What is a web server?
+142. What is Nginx?
+143. What is the difference between Nginx and Apache?
+144. What is a reverse proxy?
+145. Why is Nginx commonly used with Node.js applications?
+146. What is the difference between a forward proxy and a reverse proxy?
+147. How does Nginx forward requests to a Node.js application?
+148. What is a domain name?
+149. What is DNS?
+150. What is the purpose of an A record?
+151. What is the difference between A, CNAME and MX records?
+152. What is the purpose of a DNS nameserver?
+153. What is the difference between HTTP and HTTPS?
+154. What is SSL/TLS?
+155. What is an SSL certificate?
+156. What is Let's Encrypt?
+157. What is the purpose of HTTPS in production applications?
+158. What is a reverse proxy configuration in Nginx?
+159. How can Nginx perform load balancing?
+160. How would you configure a domain and HTTPS for a deployed Node.js application?

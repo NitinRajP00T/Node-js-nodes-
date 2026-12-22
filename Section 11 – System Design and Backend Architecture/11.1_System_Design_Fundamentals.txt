@@ -1,0 +1,38 @@
+11.1 System Design Fundamentals
+Subtopics
+1. Introduction to System Design
+2. What is System Design?
+3. High-Level Design (HLD)
+4. Low-Level Design (LLD)
+5. Functional Requirements
+6. Non-Functional Requirements
+7. Scalability
+8. Availability
+9. Reliability
+10. Maintainability
+11. Performance
+12. Fault Tolerance
+13. Bottleneck Identification
+14. Capacity Estimation
+15. Trade-offs in System Design
+Interview Questions
+1. What is system design?
+2. Why is system design important for backend developers?
+3. What is High-Level Design?
+4. What is Low-Level Design?
+5. What is the difference between HLD and LLD?
+6. What are functional requirements?
+7. What are non-functional requirements?
+8. What is scalability?
+9. What is availability?
+10. What is reliability?
+11. What is fault tolerance?
+12. What is maintainability?
+13. What are system design trade-offs?
+14. How do you identify system bottlenecks?
+15. What is capacity estimation?
+16. How do you estimate the storage requirements of an application?
+17. What is throughput in system design?
+18. What is latency in system design?
+19. How do you design a system for high availability?
+20. What factors should you consider before designing a backend system?

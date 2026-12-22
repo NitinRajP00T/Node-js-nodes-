@@ -1,0 +1,27 @@
+
+4.7 Request Object (req)
+136. What is the Express request object?
+137. What information does req contain?
+138. What is req.params?
+139. What is req.query?
+140. What is req.body?
+141. What is req.headers?
+142. What is req.method?
+143. What is req.url?
+144. What is req.originalUrl?
+145. What is req.baseUrl?
+146. What is req.path?
+147. What is req.hostname?
+148. What is req.ip?
+149. What is req.protocol?
+150. What is req.secure?
+151. What is req.get()?
+152. What is req.header()?
+153. What is req.cookies?
+154. What is req.signedCookies?
+155. What is req.is()?
+156. What is req.accepts()?
+157. What is req.route?
+158. What is req.app?
+159. What is the difference between req.url and req.originalUrl?
+160. What is the difference between req.params, req.query, and req.body?

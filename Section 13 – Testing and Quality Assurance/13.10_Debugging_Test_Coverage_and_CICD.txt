@@ -1,0 +1,36 @@
+
+13.10 Debugging, Test Coverage and CI/CD Testing
+Subtopics
+1. Debugging Fundamentals
+2. Node.js Debugger
+3. Chrome DevTools
+4. VS Code Debugger
+5. Breakpoints
+6. Stack Traces
+7. Error Reproduction
+8. Test Coverage
+9. Coverage Thresholds
+10. Code Quality
+11. ESLint
+12. Prettier
+13. GitHub Actions
+14. Automated Test Execution
+15. CI/CD Pipeline Testing
+16. Test Reports
+17. Regression Test Automation
+Interview Questions
+186. What is debugging?
+187. How do you debug a Node.js application?
+188. What is a breakpoint?
+189. What is a stack trace?
+190. How do you reproduce a production bug locally?
+191. What is code coverage?
+192. What is a coverage threshold?
+193. How do you improve test coverage?
+194. What is ESLint?
+195. What is Prettier?
+196. What is the difference between ESLint and Prettier?
+197. How do you execute tests automatically using GitHub Actions?
+198. How do you integrate Jest into a CI/CD pipeline?
+199. What happens when automated tests fail during deployment?
+200. How do you generate and maintain test reports?

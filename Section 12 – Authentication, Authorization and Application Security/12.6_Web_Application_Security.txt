@@ -1,0 +1,48 @@
+
+12.6 Web Application Security and Common Attacks
+Subtopics
+1. OWASP Top 10
+2. SQL Injection
+3. NoSQL Injection
+4. Cross-Site Scripting (XSS)
+5. Cross-Site Request Forgery (CSRF)
+6. Cross-Origin Resource Sharing (CORS)
+7. Clickjacking
+8. Broken Access Control
+9. Server-Side Request Forgery (SSRF)
+10. Path Traversal
+11. Brute Force Attacks
+12. Credential Stuffing
+13. Denial of Service (DoS)
+14. Distributed Denial of Service (DDoS)
+15. Input Validation
+16. Output Encoding
+17. Security Headers
+18. Helmet.js
+Interview Questions
+103. What is the OWASP Top 10?
+104. What is SQL injection?
+105. What is NoSQL injection?
+106. How do you prevent NoSQL injection in MongoDB?
+107. What is Cross-Site Scripting?
+108. What are the different types of XSS?
+109. How do you prevent XSS attacks?
+110. What is CSRF?
+111. How does CSRF work?
+112. How do you prevent CSRF attacks?
+113. What is CORS?
+114. What is the difference between CORS and CSRF?
+115. What is clickjacking?
+116. What is broken access control?
+117. What is SSRF?
+118. What is path traversal?
+119. What is a brute force attack?
+120. What is credential stuffing?
+121. What is a DoS attack?
+122. What is a DDoS attack?
+123. How do you protect APIs against brute force attacks?
+124. What is input validation?
+125. What is output encoding?
+126. What are HTTP security headers?
+127. What is Helmet.js?
+128. How does Helmet improve Express application security?

@@ -1,0 +1,31 @@
+
+14.5 Docker Compose and Container Networking
+Subtopics
+- Docker Compose fundamentals
+- Multi-container applications
+- Container networking
+- Port mapping
+- Docker volumes and persistence
+- Container communication
+- Node.js and MongoDB with Docker
+Interview Questions
+81. What is Docker Compose?
+82. Why do we use Docker Compose?
+83. What is a docker-compose.yml file?
+84. What is the difference between Docker and Docker Compose?
+85. What is a Docker service?
+86. How do you run multiple containers using Docker Compose?
+87. What is the purpose of docker compose up?
+88. What is the difference between docker compose up and docker compose down?
+89. What is the purpose of docker compose logs?
+90. What is container networking?
+91. How do Docker containers communicate with each other?
+92. What is port mapping in Docker?
+93. What is the difference between container ports and host ports?
+94. What are Docker network drivers?
+95. What is a bridge network?
+96. What are Docker volumes?
+97. Why are volumes important for database containers?
+98. What is the difference between a bind mount and a named volume?
+99. How would you run a Node.js application and MongoDB together using Docker Compose?
+100. How would you debug a Node.js container that cannot connect to MongoDB?

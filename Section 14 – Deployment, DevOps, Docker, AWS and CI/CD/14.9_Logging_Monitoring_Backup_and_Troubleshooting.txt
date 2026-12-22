@@ -1,0 +1,33 @@
+
+
+
+14.9 Logging, Monitoring, Backup and Production Troubleshooting
+Subtopics
+- Production logging
+- Application monitoring
+- Server monitoring
+- Error tracking
+- Database backup and recovery
+- Performance monitoring
+- Production incident troubleshooting
+Interview Questions
+161. What is application logging?
+162. Why is logging important in production?
+163. What are the different log levels?
+164. What is the difference between application logs and server logs?
+165. What is structured logging?
+166. What is Winston in Node.js?
+167. What is Morgan middleware?
+168. What is log rotation?
+169. What is application monitoring?
+170. What is the difference between logging and monitoring?
+171. What is error tracking?
+172. What is the purpose of health-check endpoints?
+173. How do you monitor CPU and memory usage on a Linux server?
+174. What is server uptime?
+175. Why are database backups important?
+176. What is the difference between a full backup and an incremental backup?
+177. What is database recovery?
+178. How would you troubleshoot a production application returning a 500 Internal Server Error?
+179. How would you investigate high CPU and memory usage in a Node.js application?
+180. What steps would you follow if a production server suddenly became unavailable?

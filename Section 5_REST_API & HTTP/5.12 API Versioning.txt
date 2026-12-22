@@ -1,0 +1,22 @@
+
+5.12 API Versioning
+281. What is API versioning?
+282. Why is API versioning important?
+283. What are the different API versioning strategies?
+284. What is URI path versioning?
+285. What is query parameter versioning?
+286. What is header-based versioning?
+287. What is media-type versioning?
+288. What are the advantages of URI versioning?
+289. What are the disadvantages of URI versioning?
+290. How do you maintain backward compatibility?
+291. What is a breaking API change?
+292. How do you deprecate an API endpoint?
+293. How do you communicate API version changes to clients?
+294. How do you support multiple API versions simultaneously?
+295. How do you migrate clients from API v1 to API v2?
+296. How do you prevent old API versions from affecting new functionality?
+297. What is the Sunset HTTP response header?
+298. How do you handle version-specific validation?
+299. How do you organize versioned routes in Express?
+300. What are common API versioning mistakes?

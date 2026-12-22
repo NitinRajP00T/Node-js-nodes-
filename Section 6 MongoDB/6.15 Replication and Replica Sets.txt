@@ -1,0 +1,27 @@
+
+6.15 Replication and Replica Sets
+351. What is replication in MongoDB?
+352. Why is replication important?
+353. What is a replica set?
+354. What are the components of a replica set?
+355. What is a primary node?
+356. What is a secondary node?
+357. What is an arbiter node?
+358. What is the role of the primary node?
+359. What is the role of secondary nodes?
+360. How does data synchronization work?
+361. What is the oplog?
+362. What is the purpose of the oplog?
+363. What is replication lag?
+364. What is automatic failover?
+365. How does an election happen in a replica set?
+366. What is a replica set heartbeat?
+367. What happens when the primary node goes down?
+368. What happens when a secondary node goes down?
+369. What is read preference?
+370. What is write concern?
+371. What is read concern?
+372. What is the difference between read preference and read concern?
+373. What is majority write concern?
+374. What is rollback in MongoDB replication?
+375. How do you configure a replica set?

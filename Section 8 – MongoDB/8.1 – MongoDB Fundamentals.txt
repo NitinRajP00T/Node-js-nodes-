@@ -1,0 +1,90 @@
+Basic Interview Questions
+1. What is MongoDB?
+2. What is a NoSQL database?
+3. Why is MongoDB called a NoSQL database?
+4. What are the main features of MongoDB?
+5. What is the difference between SQL and NoSQL databases?
+6. What is the difference between MongoDB and MySQL?
+7. What is a database in MongoDB?
+8. What is a collection in MongoDB?
+9. What is a document in MongoDB?
+10. What is BSON?
+11. What is the difference between JSON and BSON?
+12. What is the structure of a MongoDB document?
+13. What is the purpose of the _id field?
+14. What is an ObjectId?
+15. How is an ObjectId generated?
+16. Can two MongoDB documents have the same _id?
+17. What are the supported data types in MongoDB?
+18. Does MongoDB support arrays?
+19. Does MongoDB support nested documents?
+20. What is a flexible schema?
+21. What is schema-less architecture?
+22. Is MongoDB completely schema-less?
+23. What is the default port of MongoDB?
+24. What is MongoDB Atlas?
+25. What is MongoDB Compass?
+Intermediate Interview Questions
+26. What is the difference between a document and a relational table?
+27. What is the difference between a row and a MongoDB document?
+28. What is the difference between a column and a field?
+29. What is the maximum BSON document size?
+30. What is the purpose of the MongoDB shell (mongosh)?
+31. What is the difference between MongoDB Server and MongoDB Shell?
+32. What is the difference between MongoDB Community and Enterprise editions?
+33. What is MongoDB Atlas and how does it work?
+34. What are the advantages of using MongoDB?
+35. What are the disadvantages of MongoDB?
+36. What are embedded documents?
+37. What are referenced documents?
+38. What is the difference between embedding and referencing?
+39. What is a replica set?
+40. What is sharding in MongoDB?
+41. What is horizontal scaling?
+42. What is vertical scaling?
+43. What is the difference between a standalone server and a replica set?
+44. What is atomicity in MongoDB?
+45. What is the difference between a MongoDB database and a cluster?
+Advanced Interview Questions
+46. How does MongoDB store data internally?
+47. What is the WiredTiger storage engine?
+48. What is the role of the storage engine in MongoDB?
+49. What is journaling in MongoDB?
+50. What is the MongoDB architecture?
+51. How does MongoDB handle concurrent database operations?
+52. What is document-level locking?
+53. What is write concern?
+54. What is read concern?
+55. What is read preference?
+56. What is the difference between consistency and availability?
+57. How does MongoDB provide high availability?
+58. What happens when the primary node goes down?
+59. What is automatic failover in MongoDB?
+60. How does MongoDB handle large-scale data storage?
+Practical / Scenario-Based Questions
+61. When would you choose MongoDB over MySQL?
+62. When should you avoid using MongoDB?
+63. How would you design a database for an e-commerce application?
+64. How would you store user information with multiple addresses?
+65. How would you store orders containing multiple products?
+66. How would you decide whether to embed or reference documents?
+67. How would you handle millions of documents in a collection?
+68. How would you ensure unique email addresses in MongoDB?
+69. How would you handle database scaling for a growing application?
+70. How would you design a MongoDB database for a real-time chat application?
+Output-Based / Coding Questions
+71. Write a command to display all databases.
+72. Write a command to create a database.
+73. Write a command to create a collection.
+74. Write a command to display all collections.
+75. Write a command to insert a single document.
+76. Write a command to insert multiple documents.
+77. Write a command to retrieve all documents.
+78. Write a command to retrieve a document using _id.
+79. Write a command to delete a collection.
+80. Write a command to delete a database.
+81. Create a document containing nested objects and arrays.
+82. Write a query to retrieve documents containing a specific nested field.
+83. Write a query to retrieve documents based on an array value.
+84. Write a query to check the BSON type of a field.
+85. Write a command to inspect the structure of documents in a collection.

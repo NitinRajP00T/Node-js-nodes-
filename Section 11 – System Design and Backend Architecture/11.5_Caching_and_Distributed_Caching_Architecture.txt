@@ -1,0 +1,40 @@
+
+11.5 Caching and Distributed Caching Architecture
+Subtopics
+1. Caching Fundamentals
+2. Application-Level Caching
+3. Database Caching
+4. Client-Side Caching
+5. CDN Caching
+6. Redis Architecture
+7. Cache-Aside Pattern
+8. Read-Through Caching
+9. Write-Through Caching
+10. Write-Behind Caching
+11. Cache Invalidation
+12. Cache Expiration
+13. Distributed Caching
+14. Cache Consistency
+15. Cache Stampede
+16. Cache Warming
+Interview Questions
+81. What is caching in system design?
+82. Why is caching important?
+83. What are the different caching layers?
+84. What is client-side caching?
+85. What is CDN caching?
+86. What is application-level caching?
+87. What is distributed caching?
+88. How does Redis fit into system architecture?
+89. What is cache-aside architecture?
+90. What is read-through caching?
+91. What is write-through caching?
+92. What is write-behind caching?
+93. How do you invalidate cached data?
+94. How do you maintain cache consistency?
+95. What is cache stampede?
+96. How do you prevent cache stampede?
+97. How do you design a caching strategy for an e-commerce application?
+98. How do you handle stale cache data?
+99. When should you avoid caching?
+100. How would you design a distributed caching system?

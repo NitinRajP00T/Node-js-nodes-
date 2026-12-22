@@ -1,0 +1,23 @@
+
+
+5.21 Advanced API Architecture
+481. What is HATEOAS?
+482. What is hypermedia in REST?
+483. What is Richardson Maturity Model?
+484. What are the levels of the Richardson Maturity Model?
+485. What is the difference between REST Level 2 and Level 3?
+486. What is API composition?
+487. What is the Backend-for-Frontend pattern?
+488. What is an API facade?
+489. What is the strangler pattern?
+490. What is event-driven API architecture?
+491. What is asynchronous API processing?
+492. What is long polling?
+493. What is server-sent events?
+494. What is the difference between SSE and WebSockets?
+495. What is an asynchronous request-reply pattern?
+496. What is the purpose of the 202 Accepted response in asynchronous APIs?
+497. What is an API callback?
+498. What is eventual consistency in distributed APIs?
+499. What is service discovery?
+500. How do you design APIs for microservices communication?

@@ -1,0 +1,97 @@
+7.7 – Mongoose Middleware and Hooks
+Next section
+ Questions only
+
+
+File name: 7.7 Mongoose Middleware and Hooks.txt
+7.7.1 – Middleware Fundamentals
+1. What is middleware in Mongoose?
+2. Why do we use middleware in Mongoose?
+3. What are hooks in Mongoose?
+4. What is the difference between Mongoose middleware and Express middleware?
+5. How does Mongoose middleware work internally?
+6. When does Mongoose execute middleware?
+7. What are the different types of Mongoose middleware?
+8. What is the difference between document, query, model and aggregate middleware?
+9. What is the purpose of next() in Mongoose middleware?
+10. Can middleware execute asynchronous operations?
+11. How do you register middleware in a Mongoose schema?
+12. Why should middleware generally be registered before compiling a model?
+13. Can multiple middleware functions be registered for the same operation?
+14. What happens if middleware throws an error?
+15. How do you debug Mongoose middleware?
+7.7.2 – Document Middleware
+16. What is document middleware in Mongoose?
+17. What is the difference between pre() and post() middleware?
+18. What is pre('save') middleware?
+19. What is post('save') middleware?
+20. When does pre('validate') execute?
+21. When does post('validate') execute?
+22. What is the execution order of validation and save middleware?
+23. How do you hash a password using pre('save')?
+24. How do you automatically generate a slug before saving a document?
+25. How do you modify document fields inside middleware?
+26. How do you access the current document using this?
+27. How do you prevent a document from being saved through middleware?
+28. Can you use async/await inside document middleware?
+29. What happens if you call save() inside a pre('save') hook?
+30. Does pre('save') execute when using updateOne()?
+7.7.3 – Query Middleware
+31. What is query middleware in Mongoose?
+32. What is pre('find') middleware?
+33. What is pre('findOne') middleware?
+34. What is post('find') middleware?
+35. What is pre('findOneAndUpdate') middleware?
+36. What is pre('updateOne') middleware?
+37. What is pre('deleteOne') middleware?
+38. How do you access the current query inside query middleware?
+39. What is the purpose of this.getQuery()?
+40. What is the purpose of this.getUpdate()?
+41. How do you automatically exclude soft-deleted documents from queries?
+42. How do you add conditions to a query using middleware?
+43. Can you access the actual document using this in query middleware?
+44. What is the difference between document middleware and query middleware for deleteOne()?
+45. How do you configure deleteOne middleware to execute as document middleware?
+7.7.4 – Model and Aggregate Middleware
+46. What is model middleware in Mongoose?
+47. Which operations support model middleware?
+48. What is pre('insertMany') middleware?
+49. What is post('insertMany') middleware?
+50. What is aggregate middleware in Mongoose?
+51. What is pre('aggregate') middleware?
+52. How do you access an aggregation pipeline inside middleware?
+53. What is the purpose of this.pipeline()?
+54. How do you automatically filter soft-deleted records in aggregation middleware?
+55. What is the difference between query middleware and aggregate middleware?
+56. When would you use model middleware instead of document middleware?
+57. Does insertMany() trigger save() middleware?
+58. Why is middleware behavior different across Mongoose model operations?
+7.7.5 – Middleware Execution and Error Handling
+59. What is the difference between synchronous and asynchronous middleware?
+60. How do you handle errors inside Mongoose middleware?
+61. What happens when you pass an error to next()?
+62. Can you use both next() and async/await in the same middleware?
+63. What happens when an asynchronous middleware function rejects?
+64. How do you stop the middleware execution chain?
+65. Can a post middleware prevent a database operation from completing?
+66. What is the execution order when multiple hooks are registered?
+67. How do you handle errors in post middleware?
+68. What is the difference between error-handling middleware and regular middleware?
+69. Can middleware modify the result returned by a query?
+70. How do you avoid infinite middleware execution loops?
+7.7.6 – Practical Middleware Scenarios
+71. How would you hash a user's password before saving it?
+72. How would you prevent password hashing from happening again when unrelated user fields are updated?
+73. How would you automatically update an updatedAt field?
+74. How would you implement soft deletion using query middleware?
+75. How would you automatically exclude sensitive fields from query results?
+76. How would you generate a unique slug before saving a blog post?
+77. How would you log database operations using middleware?
+78. How would you maintain an audit trail of document changes?
+79. How would you send a notification after an order is successfully saved?
+80. How would you validate business rules before saving a document?
+81. How would you automatically populate a reference field using middleware?
+82. How would you prevent unauthorized changes to specific document fields?
+83. How would you implement automatic cleanup after deleting a document?
+84. How would you handle asynchronous external API calls inside middleware?
+85. When should you avoid using Mongoose middleware and implement the logic in a service layer instead?

@@ -1,0 +1,134 @@
+7.5 – Mongoose Query Methods and Operators
+Next section
+ Questions only
+
+
+File name: 7.5 Query Methods and Operators.txt
+7.5.1 – Query Fundamentals
+1. What is a query in Mongoose?
+2. What is a Mongoose Query object?
+3. How does Mongoose execute database queries?
+4. What is the difference between a Mongoose Query and a JavaScript Promise?
+5. What is lazy execution in Mongoose queries?
+6. When does a Mongoose query actually execute?
+7. What is the purpose of the exec() method?
+8. What is the difference between exec() and await?
+9. Can you execute the same Mongoose query multiple times?
+10. What is query chaining in Mongoose?
+11. What is the difference between query conditions and query options?
+12. How do you build dynamic queries in Mongoose?
+13. How do you reuse a Mongoose query?
+14. What is the purpose of clone() in Mongoose queries?
+15. How do you debug a Mongoose query?
+7.5.2 – Comparison Operators
+16. What are comparison operators in MongoDB?
+17. What is the $eq operator?
+18. What is the $ne operator?
+19. What is the $gt operator?
+20. What is the $gte operator?
+21. What is the $lt operator?
+22. What is the $lte operator?
+23. What is the $in operator?
+24. What is the $nin operator?
+25. What is the difference between $in and $nin?
+26. How do you find documents where a field value is greater than a specific number?
+27. How do you retrieve documents within a specific price range?
+28. How do you find documents whose status matches one of multiple values?
+29. How do comparison operators behave when a field is missing?
+30. How do you combine multiple comparison operators in one query?
+7.5.3 – Logical Operators
+31. What are logical operators in MongoDB?
+32. What is the $and operator?
+33. What is the $or operator?
+34. What is the $not operator?
+35. What is the $nor operator?
+36. What is the difference between $and and $or?
+37. What is the difference between $not and $nor?
+38. How do you combine multiple conditions using $and?
+39. How do you retrieve documents matching at least one condition?
+40. How do you combine $and and $or in a single query?
+41. When does MongoDB implicitly apply AND conditions?
+42. How do you write complex conditional queries?
+43. How do logical operators behave with missing fields?
+44. How would you find users who are active and belong to either of two cities?
+45. How would you find products that are either in stock or on sale?
+7.5.4 – Element and Evaluation Operators
+46. What is the $exists operator?
+47. What is the $type operator?
+48. What is the $regex operator?
+49. What is the $expr operator?
+50. What is the $mod operator?
+51. What is the $jsonSchema operator?
+52. What is the difference between $exists and checking for null?
+53. How do you find documents where a field exists?
+54. How do you find documents where a field does not exist?
+55. How do you perform case-insensitive string searches?
+56. How do you match documents using regular expressions?
+57. How do you compare two fields within the same document?
+58. How do you find documents where a numeric field is divisible by a given number?
+59. How do you check the data type of a field during querying?
+60. What are the performance considerations when using $regex?
+7.5.5 – Array Query Operators
+61. What are array query operators in MongoDB?
+62. What is the $all operator?
+63. What is the $elemMatch operator?
+64. What is the $size operator?
+65. What is the $in operator when applied to array fields?
+66. What is the difference between $all and $in?
+67. What is the difference between $elemMatch and normal array matching?
+68. How do you find documents containing a specific array element?
+69. How do you find documents containing all specified array values?
+70. How do you find arrays containing an exact number of elements?
+71. How do you query an array of embedded documents?
+72. How do you match multiple conditions against the same embedded array element?
+73. How do you find documents where an array contains at least one matching value?
+74. How do you find documents where an array does not contain a specific value?
+75. What happens when you query an array field using multiple conditions without $elemMatch?
+7.5.6 – Query Modifiers and Methods
+76. What is the purpose of sort() in Mongoose?
+77. How do you sort documents in ascending order?
+78. How do you sort documents in descending order?
+79. What is the purpose of limit()?
+80. What is the purpose of skip()?
+81. What is the difference between limit() and skip()?
+82. What is the purpose of select()?
+83. What is the difference between select() and projection?
+84. What is the purpose of lean()?
+85. What is the difference between lean objects and Mongoose documents?
+86. What are the advantages and disadvantages of using lean()?
+87. What is the purpose of distinct()?
+88. What is the purpose of where()?
+89. What is the purpose of populate()?
+90. What is the purpose of hint()?
+91. What is the purpose of maxTimeMS()?
+92. What is the purpose of setOptions()?
+93. How do you combine sort(), skip() and limit()?
+94. How do you retrieve unique values from a collection?
+95. How do you improve query performance using Mongoose query methods?
+7.5.7 – Query Casting and Validation
+96. What is query casting in Mongoose?
+97. How does Mongoose convert query values into schema-defined types?
+98. What is a CastError?
+99. When does a CastError occur?
+100. How does Mongoose handle invalid ObjectId values in queries?
+101. What is strict query mode in Mongoose?
+102. What is the purpose of strictQuery?
+103. What happens when a query contains a field that is not defined in the schema?
+104. What is the difference between schema validation and query casting?
+105. How do you handle query casting errors?
+7.5.8 – Practical Query Scenarios
+106. How would you search users by name using partial matching?
+107. How would you implement case-insensitive search?
+108. How would you filter products by minimum and maximum price?
+109. How would you retrieve active users from multiple cities?
+110. How would you find users who registered within a specific date range?
+111. How would you implement search, sorting and pagination in one API?
+112. How would you filter products based on multiple categories?
+113. How would you find orders containing a particular product?
+114. How would you retrieve users who have at least one matching skill in an array?
+115. How would you implement dynamic filtering based on query parameters?
+116. How would you avoid unnecessary database queries when filters are empty?
+117. How would you optimize a query that returns thousands of documents?
+118. How would you debug a query that returns unexpected results?
+119. How would you prevent inefficient regular-expression searches?
+120. How would you implement a reusable filtering utility for Express APIs?

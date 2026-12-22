@@ -1,0 +1,31 @@
+
+15.7 Kafka Producers, Consumers and Advanced Concepts
+Subtopics
+- Producer configuration
+- Consumer groups
+- Offset management
+- Message ordering
+- Delivery semantics
+- Retention and compaction
+- Kafka reliability and performance
+Interview Questions
+121. How does a Kafka producer send messages?
+122. What is a producer acknowledgment configuration?
+123. What are acks=0, acks=1 and acks=all?
+124. What is a Kafka consumer group?
+125. How are partitions assigned to consumers?
+126. What happens when consumers are added to a consumer group?
+127. What is consumer rebalancing?
+128. What is the difference between automatic and manual offset commits?
+129. What happens if a consumer fails before committing an offset?
+130. How does Kafka maintain message ordering?
+131. Is message ordering guaranteed across multiple partitions?
+132. What is a Kafka retention policy?
+133. What is log compaction?
+134. What is the difference between retention and log compaction?
+135. What is the difference between RabbitMQ acknowledgment and Kafka offset commit?
+136. What is the difference between at-most-once and at-least-once delivery in Kafka?
+137. How can duplicate processing occur in Kafka?
+138. What is idempotent production in Kafka?
+139. What is Kafka consumer lag?
+140. How would you troubleshoot increasing consumer lag?

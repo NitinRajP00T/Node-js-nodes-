@@ -1,0 +1,27 @@
+
+5.17 HTTP Protocol Versions and Connection Management
+391. What is HTTP/1.0?
+392. What is HTTP/1.1?
+393. What is HTTP/2?
+394. What is HTTP/3?
+395. What are the major differences between HTTP/1.1 and HTTP/2?
+396. What are the major differences between HTTP/2 and HTTP/3?
+397. What is persistent connection in HTTP?
+398. What is keep-alive?
+399. What is connection reuse?
+400. What is pipelining in HTTP/1.1?
+401. What is multiplexing in HTTP/2?
+402. What is header compression in HTTP/2?
+403. What is HPACK?
+404. What is QPACK?
+405. What is server push in HTTP/2?
+406. What is QUIC?
+407. Why does HTTP/3 use QUIC?
+408. What is head-of-line blocking?
+409. How does HTTP/2 reduce head-of-line blocking?
+410. How does HTTP/3 address transport-level head-of-line blocking?
+411. What is TLS?
+412. What is the TLS handshake?
+413. What is the difference between TLS and SSL?
+414. What is ALPN?
+415. What is the role of DNS in HTTP communication?

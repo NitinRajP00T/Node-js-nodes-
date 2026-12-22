@@ -1,0 +1,150 @@
+8.4.1 Subtopics
+1. Introduction to MongoDB Update Operators
+2. $set Operator
+3. $unset Operator
+4. $inc Operator
+5. $mul Operator
+6. $min and $max Operators
+7. $rename Operator
+8. $currentDate Operator
+9. $setOnInsert Operator
+10. $push Operator
+11. $pop Operator
+12. $pull Operator
+13. $pullAll Operator
+14. $addToSet Operator
+15. $each Modifier
+16. $position Modifier
+17. $slice Modifier
+18. $sort Modifier
+19. $[] All Positional Operator
+20. $ Positional Operator
+21. $[identifier] Filtered Positional Operator
+22. arrayFilters Option
+23. Updating Nested Documents
+24. Updating Array of Objects
+25. Updating Multiple Fields
+26. updateOne() vs updateMany()
+27. replaceOne() vs Update Operators
+28. findOneAndUpdate()
+29. upsert Option
+30. runValidators and Update Validation
+31. Update Operator Conflicts
+32. Atomic Updates
+33. Practical Update Scenarios
+8.4.2 Complete Interview Questions
+BASIC QUESTIONS — 1–25
+1. What are MongoDB update operators?
+2. Why do we use update operators instead of replacing an entire document?
+3. What is the $set operator?
+4. How does $set update an existing field?
+5. What happens when $set is used on a field that does not exist?
+6. What is the $unset operator?
+7. What is the difference between $set and $unset?
+8. What is the $inc operator?
+9. How does $inc work with numeric fields?
+10. What happens when $inc is applied to a field that does not exist?
+11. What happens when $inc is applied to a non-numeric field?
+12. What is the $mul operator?
+13. What is the difference between $inc and $mul?
+14. What are $min and $max operators?
+15. What is the $rename operator?
+16. What is the $currentDate operator?
+17. What is the $setOnInsert operator?
+18. What is the difference between $set and $setOnInsert?
+19. What is the $push operator?
+20. What is the $pop operator?
+21. What is the $pull operator?
+22. What is the $pullAll operator?
+23. What is the $addToSet operator?
+24. What is the difference between $push and $addToSet?
+25. What is the difference between $pull and $pop?
+INTERMEDIATE QUESTIONS — 26–50
+26. How do you add multiple elements to an array using $push?
+27. What is the $each modifier?
+28. How does $position work with $push?
+29. What is the $slice modifier?
+30. How can you maintain only the latest five elements in an array?
+31. What is the $sort modifier?
+32. How can you insert elements into an array in sorted order?
+33. Can $each be used with $addToSet?
+34. How do you remove the first element from an array using $pop?
+35. How do you remove the last element from an array using $pop?
+36. How do you remove an array element based on a condition using $pull?
+37. How do you remove multiple specific values using $pullAll?
+38. How do you prevent duplicate values while updating an array?
+39. How do you update multiple fields in a single MongoDB query?
+40. How do you update nested document fields using dot notation?
+41. What happens when you use $set on an entire nested object?
+42. How do you update a specific field inside an array of objects?
+43. What is the positional $ operator?
+44. What is the difference between $ and $[]?
+45. What is the $[identifier] filtered positional operator?
+46. What is the arrayFilters option?
+47. How do you update all elements of an array?
+48. How do you update only matching elements in an array?
+49. What is the difference between updateOne() and updateMany()?
+50. What is the difference between updateOne() and findOneAndUpdate()?
+ADVANCED QUESTIONS — 51–70
+51. Explain how MongoDB handles atomic updates.
+52. Are MongoDB update operations atomic at the document level?
+53. What is the difference between atomicity and transactions?
+54. What is an upsert operation?
+55. How does the upsert: true option work?
+56. What happens when an upsert operation does not find a matching document?
+57. How does $setOnInsert behave during an upsert?
+58. What is the difference between replaceOne() and updateOne()?
+59. What happens when you use replaceOne() with fields missing from the replacement document?
+60. What is the runValidators option in Mongoose?
+61. Do Mongoose update validators run by default?
+62. What is the difference between document validation and update validation?
+63. Why can update validators behave differently from save() validation?
+64. What happens when two update operators target conflicting paths?
+65. Can multiple update operators be used in a single update query?
+66. How do you handle concurrent updates to the same document?
+67. How can you prevent lost updates in MongoDB?
+68. What is optimistic concurrency control?
+69. How do update operators affect document performance?
+70. When should you use update operators instead of replacing a document?
+PRACTICAL / SCENARIO-BASED QUESTIONS — 71–90
+71. How would you increase a user's account balance by a specific amount?
+72. How would you decrease a product's stock quantity after an order?
+73. How would you update a user's profile without modifying other fields?
+74. How would you remove an optional field from a user document?
+75. How would you update the last login timestamp automatically?
+76. How would you maintain a user's unique list of skills?
+77. How would you add multiple products to a shopping cart?
+78. How would you remove a particular product from a shopping cart?
+79. How would you update the quantity of a specific product inside a cart array?
+80. How would you update the status of all pending orders?
+81. How would you update only those array elements whose status is pending?
+82. How would you keep only the latest ten notifications in an array?
+83. How would you insert comments into an array in chronological order?
+84. How would you remove all expired sessions from an array?
+85. How would you update a specific employee's salary inside a department array?
+86. How would you increment the view count of an article without reading the document first?
+87. How would you update multiple documents matching a particular condition?
+88. How would you prevent duplicate entries when multiple requests add the same item?
+89. How would you implement a stock update that prevents the quantity from becoming negative?
+90. How would you implement an atomic wallet debit operation?
+OUTPUT-BASED / CODING QUESTIONS — 91–110
+91. What will be the output after applying $set to an existing field?
+92. What will happen if $unset is applied to a field that does not exist?
+93. Predict the result of applying $inc to a numeric field.
+94. What happens when $inc is applied to a missing field?
+95. Predict the result of applying $mul to a field.
+96. What will $min do when the new value is smaller than the existing value?
+97. What will $max do when the new value is smaller than the existing value?
+98. Predict the result of $push with $each.
+99. What will happen when $addToSet receives duplicate values?
+100. Predict the result of $pop: 1 and $pop: -1.
+101. What will be the output of $pull with a condition?
+102. Predict the array after applying $pullAll.
+103. What will $push with $position: 0 do?
+104. Predict the result of $push with $slice: -3.
+105. What will happen when $push uses $sort and $slice together?
+106. Write a query to update the price of a product using $set.
+107. Write a query to increment a product's stock using $inc.
+108. Write a query to add a unique skill using $addToSet.
+109. Write a query to update a specific object inside an array using arrayFilters.
+110. Write a query to update multiple matching documents using updateMany().

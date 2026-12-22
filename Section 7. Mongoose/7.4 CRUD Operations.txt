@@ -1,0 +1,131 @@
+7.4 – Mongoose CRUD Operations
+Starting section
+ Questions only
+
+
+File name: 7.4 CRUD Operations.txt
+
+This section covers Create, Read, Update and Delete operations using Mongoose, from basic interview questions to practical production-level scenarios.
+7.4.1 – CRUD Fundamentals
+1. What are CRUD operations in Mongoose?
+2. What is the difference between CRUD operations and MongoDB operations?
+3. How does Mongoose communicate with MongoDB?
+4. What is the difference between Mongoose methods and native MongoDB methods?
+5. What is the role of a Mongoose Model in CRUD operations?
+6. Why do we perform CRUD operations using models instead of directly accessing collections?
+7. What is the difference between synchronous and asynchronous database operations?
+8. Why do Mongoose CRUD methods return Promises?
+9. How do you handle errors during CRUD operations?
+10. What happens if a CRUD operation is executed before the database connection is established?
+7.4.2 – Create Operations
+11. How do you insert a single document using Mongoose?
+12. What is the difference between Model.create() and new Model().save()?
+13. How does Model.insertMany() work?
+14. What is the difference between create() and insertMany()?
+15. Can insertMany() insert multiple documents in a single operation?
+16. How does Mongoose apply schema validation during document creation?
+17. What happens when you try to insert a document with missing required fields?
+18. How do default values work during document creation?
+19. How do you create a document and return the newly inserted document?
+20. What is the difference between ordered and unordered insertion in insertMany()?
+21. What happens when one document fails validation during insertMany()?
+22. How do you prevent duplicate records during document creation?
+23. How do you handle duplicate key errors in Mongoose?
+24. Can you create a document without using save()?
+25. How do you create multiple documents efficiently in Mongoose?
+7.4.3 – Read Operations
+26. How do you retrieve all documents from a collection?
+27. What is the difference between find() and findOne()?
+28. What does findById() do?
+29. What happens when findById() receives an invalid ObjectId?
+30. What happens when findOne() does not find a matching document?
+31. What is the difference between returning null and an empty array?
+32. How do you retrieve a single document based on multiple conditions?
+33. How do you retrieve only selected fields from a document?
+34. What is field projection in Mongoose?
+35. How do you exclude specific fields from query results?
+36. What is the difference between inclusive and exclusive projection?
+37. How do you retrieve the latest inserted document?
+38. How do you retrieve documents in ascending and descending order?
+39. How do you implement pagination using Mongoose?
+40. What is the difference between skip() and limit()?
+41. How do you count documents matching a condition?
+42. What is the difference between countDocuments() and estimatedDocumentCount()?
+43. How do you check whether a document exists without retrieving the complete document?
+44. How do you retrieve documents based on a date range?
+45. How do you handle large result sets efficiently?
+7.4.4 – Update Operations
+46. How do you update a single document using Mongoose?
+47. What is the difference between updateOne() and updateMany()?
+48. What is the difference between updateOne() and findOneAndUpdate()?
+49. What is the difference between findByIdAndUpdate() and findOneAndUpdate()?
+50. What is the difference between updateOne() and save()?
+51. How do you update a document using its ObjectId?
+52. How do you update multiple fields in a document?
+53. What happens when you update a field that does not exist in the schema?
+54. What is the purpose of the new option in findOneAndUpdate()?
+55. What is the difference between returning the old document and the updated document?
+56. What is the purpose of runValidators during update operations?
+57. Why does Mongoose not run all schema validators by default during update operations?
+58. How do you update a document only when certain conditions are satisfied?
+59. What is the purpose of the upsert option?
+60. What happens when upsert: true is used and no matching document exists?
+61. What is the difference between set() and updateOne()?
+62. How do you update nested objects in Mongoose?
+63. How do you update array fields in a document?
+64. How do you update a document and return its updated value?
+65. What is the difference between findByIdAndUpdate() and retrieving a document followed by save()?
+7.4.5 – Delete Operations
+66. How do you delete a single document using Mongoose?
+67. What is the difference between deleteOne() and deleteMany()?
+68. What is the difference between findOneAndDelete() and deleteOne()?
+69. What is the difference between findByIdAndDelete() and findOneAndDelete()?
+70. How do you delete a document using its ObjectId?
+71. What happens when deleteOne() does not find a matching document?
+72. Does deleteMany() delete all documents when an empty filter is provided?
+73. How do you delete documents based on multiple conditions?
+74. How do you retrieve a deleted document using findOneAndDelete()?
+75. How do you prevent accidental deletion of all documents?
+7.4.6 – CRUD Operations with Async/Await
+76. How do you perform CRUD operations using async/await?
+77. How do you handle database errors using try/catch?
+78. What is the difference between using .then() and async/await?
+79. How do you return a proper response after a successful database operation?
+80. How do you handle cases where a requested document does not exist?
+81. Why should database operations be awaited before sending an API response?
+82. What happens if you forget to use await with a Mongoose query?
+83. How do you handle multiple independent database operations concurrently?
+84. What is the difference between Promise.all() and sequential database execution?
+85. How do you prevent sending multiple responses from a CRUD controller?
+7.4.7 – Advanced CRUD Operations
+86. What is bulkWrite() in Mongoose?
+87. When should you use bulkWrite() instead of individual CRUD methods?
+88. What operations can be performed using bulkWrite()?
+89. What is the difference between bulkWrite() and insertMany()?
+90. What is the difference between ordered and unordered bulkWrite()?
+91. What is an atomic database operation?
+92. What is the difference between atomic updates and read-modify-save operations?
+93. How do you prevent race conditions during update operations?
+94. What is optimistic concurrency control in Mongoose?
+95. What is the purpose of the versionKey field?
+96. What happens when two users update the same document simultaneously?
+97. How do you implement soft delete in Mongoose?
+98. What is the difference between soft delete and hard delete?
+99. How do you restore a soft-deleted document?
+100. How do you maintain createdAt and updatedAt fields during CRUD operations?
+7.4.8 – Practical CRUD Scenarios
+101. How would you implement a REST API to create a user?
+102. How would you implement an API to retrieve a user by ID?
+103. How would you implement an API to update user information?
+104. How would you implement an API to delete a user?
+105. How would you prevent users from updating records belonging to other users?
+106. How would you implement a product inventory update?
+107. How would you prevent duplicate user registration?
+108. How would you implement pagination for an API returning thousands of records?
+109. How would you handle a request to update a document that does not exist?
+110. How would you handle partial updates in a REST API?
+111. How would you implement a bulk status update for multiple records?
+112. How would you prevent accidental deletion of important records?
+113. How would you ensure that an order and its related payment records are updated consistently?
+114. How would you handle a database failure during a CRUD operation?
+115. How would you optimize a CRUD API experiencing slow database responses?

@@ -1,0 +1,32 @@
+
+4.12 Express Security
+251. What are the major security risks in an Express.js application?
+252. What is Helmet?
+253. Why do we use Helmet middleware?
+254. What are HTTP security headers?
+255. What is Cross-Site Scripting (XSS)?
+256. How can XSS affect an Express application?
+257. What is Cross-Site Request Forgery (CSRF)?
+258. How can CSRF attacks be prevented?
+259. What is Cross-Origin Resource Sharing (CORS)?
+260. Why is CORS required?
+261. How does CORS work?
+262. What is a preflight request?
+263. What is the purpose of the OPTIONS method in CORS?
+264. What is the difference between simple and preflighted CORS requests?
+265. What is the purpose of the Access-Control-Allow-Origin header?
+266. What is the purpose of credentials: true in CORS configuration?
+267. Why can wildcard origins be dangerous with credentials?
+268. How do you configure CORS for multiple trusted origins?
+269. What is HTTP Parameter Pollution?
+270. How can Express applications prevent HTTP Parameter Pollution?
+271. What is NoSQL injection?
+272. How can request validation prevent injection attacks?
+273. Why should user input be sanitized?
+274. What is the purpose of express-rate-limit?
+275. How do you protect login routes from brute-force attacks?
+276. How do you hide Express server information?
+277. Why should stack traces not be exposed in production?
+278. How do you secure cookies in Express?
+279. What are httpOnly, secure, and sameSite cookie attributes?
+280. How do you prevent open redirect vulnerabilities?

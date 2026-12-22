@@ -1,0 +1,27 @@
+
+5.2 HTTP Methods
+26. What are HTTP methods?
+27. What are the different HTTP methods?
+28. What is the GET method?
+29. What is the POST method?
+30. What is the PUT method?
+31. What is the PATCH method?
+32. What is the DELETE method?
+33. What is the HEAD method?
+34. What is the OPTIONS method?
+35. What is the TRACE method?
+36. What is the CONNECT method?
+37. What is the difference between GET and POST?
+38. What is the difference between PUT and PATCH?
+39. What is the difference between POST and PUT?
+40. What is the difference between DELETE and PATCH?
+41. Can GET requests contain a request body?
+42. Why should GET requests not modify server data?
+43. Can POST requests be idempotent?
+44. Which HTTP methods are considered safe?
+45. Which HTTP methods are considered idempotent?
+46. What is the difference between safe and idempotent methods?
+47. Which HTTP methods are cacheable?
+48. Why is DELETE considered idempotent?
+49. Why is POST generally not idempotent?
+50. When would you use the OPTIONS method?

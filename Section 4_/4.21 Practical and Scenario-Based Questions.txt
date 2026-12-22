@@ -1,0 +1,27 @@
+
+4.21 Practical and Scenario-Based Questions
+436. Your Express API returns 404 even though the route exists. How would you debug it?
+437. Your req.body is undefined. What could be the reasons?
+438. Your middleware executes but the controller never runs. How would you investigate?
+439. Your API sends two responses and throws a headers-already-sent error. How would you fix it?
+440. Your authentication middleware works on one route but not another. What would you check?
+441. Your API works in Postman but fails from the browser because of CORS. How would you debug it?
+442. Your Express server works locally but fails after deployment. What would you investigate?
+443. Your API becomes slow when multiple users send requests simultaneously. How would you investigate?
+444. Your application receives thousands of requests per minute. How would you protect it?
+445. Your login endpoint receives repeated failed attempts. How would you secure it?
+446. Your application needs separate permissions for admin, manager, and user roles. How would you design the middleware?
+447. Your API needs to return paginated product results. How would you design the endpoint?
+448. Your application needs to upload profile pictures and documents. How would you design the upload flow?
+449. Your application must support public and private file downloads. How would you implement access control?
+450. Your API returns sensitive stack traces in production. How would you fix this?
+451. Your application has repeated route definitions across multiple files. How would you refactor it?
+452. Your Express application has duplicated validation logic. How would you centralize it?
+453. Your application needs to support multiple API versions. How would you structure routes?
+454. Your API must prevent duplicate order creation when a client retries a request. How would you implement idempotency?
+455. Your Express server must stop accepting requests safely during deployment. How would you implement graceful shutdown?
+456. Your application needs centralized logging, error handling, and request tracing. How would you design it?
+457. Your API is behind Nginx, but client IP addresses are incorrect. What would you investigate?
+458. Your Express application uses Redis sessions and Redis becomes unavailable. How should the application behave?
+459. Your application needs to handle a large CSV upload without exhausting memory. How would you approach it?
+460. Your team wants a consistent architecture for 20+ API modules. How would you design the Express project?

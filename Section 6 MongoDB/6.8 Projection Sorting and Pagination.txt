@@ -1,0 +1,27 @@
+
+6.8 Projection, Sorting and Pagination
+166. What is projection in MongoDB?
+167. Why is projection important?
+168. How do you include specific fields in query results?
+169. How do you exclude specific fields from query results?
+170. What is the difference between inclusion and exclusion projection?
+171. Why can inclusion and exclusion projection not generally be mixed?
+172. What is the exception for the _id field?
+173. What is sorting in MongoDB?
+174. How do you sort documents in ascending order?
+175. How do you sort documents in descending order?
+176. How do you sort using multiple fields?
+177. What is the purpose of limit()?
+178. What is the purpose of skip()?
+179. What is the difference between limit() and skip()?
+180. How do you implement pagination using skip() and limit()?
+181. What are the disadvantages of skip-based pagination?
+182. What is cursor-based pagination?
+183. What is keyset pagination?
+184. How do you implement pagination for millions of records?
+185. How do you calculate the total document count?
+186. What is the purpose of countDocuments()?
+187. What is the purpose of estimatedDocumentCount()?
+188. What is the difference between countDocuments() and estimatedDocumentCount()?
+189. How do you combine projection, sorting, and pagination?
+190. Why should you use a deterministic sort order for pagination?

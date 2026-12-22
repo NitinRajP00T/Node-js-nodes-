@@ -1,0 +1,30 @@
+1. Explain the complete architecture of Node.js.
+2. What are the main components of Node.js architecture?
+3. What is V8 Engine?
+4. What is the role of V8 in Node.js?
+5. How does V8 execute JavaScript?
+6. What is JIT compilation?
+7. What is the difference between interpretation and compilation?
+8. What is Ignition in V8?
+9. What is TurboFan in V8?
+10. What is the Call Stack?
+11. What is the Heap?
+12. What is the Task Queue?
+13. What is the Callback Queue?
+14. What is the Microtask Queue?
+15. What is libuv?
+16. Why does Node.js use libuv?
+17. What are the responsibilities of libuv?
+18. What is the relationship between V8 and libuv?
+19. What is the role of the operating system in Node.js architecture?
+20. What is the role of the kernel in asynchronous I/O?
+21. What is the Node.js C++ binding layer?
+22. What are Node.js native bindings?
+23. How does JavaScript communicate with native C++ code?
+24. What happens when Node.js performs a file-system operation?
+25. Explain the complete execution flow of an asynchronous operation in Node.js.
+26. How does Node.js handle multiple client requests?
+27. How does Node.js achieve concurrency?
+28. What is the difference between concurrency and parallelism?
+29. Why is Node.js considered event-driven?
+30. Draw and explain the Node.js architecture diagram.

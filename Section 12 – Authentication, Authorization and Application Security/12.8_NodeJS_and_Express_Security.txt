@@ -1,0 +1,40 @@
+
+12.8 Security in Node.js and Express.js
+Subtopics
+1. Node.js Security Best Practices
+2. Express Security Best Practices
+3. Environment Variables
+4. dotenv
+5. Secrets Management
+6. Helmet Middleware
+7. CORS Configuration
+8. express-rate-limit
+9. express-validator
+10. Zod Validation
+11. MongoDB Sanitization
+12. Secure Cookie Configuration
+13. Dependency Vulnerabilities
+14. npm audit
+15. Secure File Uploads
+16. Error Handling
+17. Production Security Configuration
+Interview Questions
+146. What are Node.js security best practices?
+147. How do you secure an Express.js application?
+148. Why should secrets not be hardcoded?
+149. What is dotenv?
+150. How do you manage environment variables in production?
+151. What is secrets management?
+152. How do you configure Helmet?
+153. How do you configure CORS securely?
+154. What is express-rate-limit?
+155. What is express-validator?
+156. What is Zod?
+157. What is the difference between validation and sanitization?
+158. How do you prevent MongoDB injection?
+159. What is npm audit?
+160. How do you identify vulnerable dependencies?
+161. How do you secure file uploads?
+162. Why should stack traces not be exposed in production?
+163. How do you handle sensitive information in application logs?
+164. What security checks should be performed before deployment?

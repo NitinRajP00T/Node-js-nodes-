@@ -1,0 +1,27 @@
+
+6.7 Update Operators
+141. What are update operators in MongoDB?
+142. What is the $set operator?
+143. What is the $unset operator?
+144. What is the $inc operator?
+145. What is the $mul operator?
+146. What is the $rename operator?
+147. What is the $min operator?
+148. What is the $max operator?
+149. What is the $currentDate operator?
+150. What is the $push operator?
+151. What is the $pop operator?
+152. What is the $pull operator?
+153. What is the $pullAll operator?
+154. What is the $addToSet operator?
+155. What is the difference between $push and $addToSet?
+156. What is the difference between $pull and $pop?
+157. What is the $each modifier?
+158. What is the $slice modifier?
+159. What is the $sort modifier in array updates?
+160. What is the $position modifier?
+161. How do you update a nested array element?
+162. How do you increment a numeric field atomically?
+163. How do you remove a field from a document?
+164. How do you update multiple fields in one operation?
+165. How do you avoid overwriting existing document fields?

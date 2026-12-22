@@ -1,0 +1,31 @@
+
+15.2 RabbitMQ Fundamentals and Architecture
+Subtopics
+- RabbitMQ introduction
+- RabbitMQ architecture
+- Exchanges and queues
+- Bindings and routing keys
+- Virtual hosts
+- Channels and connections
+- RabbitMQ message lifecycle
+Interview Questions
+21. What is RabbitMQ?
+22. Why is RabbitMQ used in backend applications?
+23. Explain RabbitMQ architecture.
+24. What are the main components of RabbitMQ?
+25. What is an exchange in RabbitMQ?
+26. What is a queue in RabbitMQ?
+27. What is a binding in RabbitMQ?
+28. What is a routing key?
+29. What is the relationship between an exchange, queue and binding?
+30. What is a virtual host in RabbitMQ?
+31. What is a RabbitMQ connection?
+32. What is a RabbitMQ channel?
+33. What is the difference between a connection and a channel?
+34. What is a message in RabbitMQ?
+35. What is the lifecycle of a RabbitMQ message?
+36. What is the default exchange in RabbitMQ?
+37. What is a durable queue?
+38. What is a persistent message?
+39. What is the difference between durable queues and persistent messages?
+40. How does RabbitMQ route messages to queues?

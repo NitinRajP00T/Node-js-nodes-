@@ -1,0 +1,384 @@
+7.3 Schema Types and Configuration
+Node.js Backend Developer Interview Question Bank (0–3 Years Experience)
+
+This section focuses specifically on Mongoose Schema Types, their declarations, configurations, type casting, nested structures, and practical implementation. Dedicated validation, virtuals, middleware, and CRUD questions will remain in their respective sections.
+1. Schema Type Fundamentals
+1. What are Schema Types in Mongoose?
+2. Why do we need Schema Types in Mongoose?
+3. What is the difference between a JavaScript data type and a Mongoose Schema Type?
+4. What are the built-in Schema Types supported by Mongoose?
+5. How do you define a String Schema Type?
+6. How do you define a Number Schema Type?
+7. How do you define a Boolean Schema Type?
+8. How do you define a Date Schema Type?
+9. How do you define a Buffer Schema Type?
+10. How do you define an ObjectId Schema Type?
+11. How do you define an Array Schema Type?
+12. How do you define a Map Schema Type?
+13. What is the Mixed Schema Type?
+14. What is the Decimal128 Schema Type?
+15. What is the BigInt Schema Type?
+16. What is the UUID Schema Type?
+17. What is the difference between mongoose.Schema.Types and mongoose.Types?
+18. What is the difference between Schema.Types.ObjectId and Types.ObjectId?
+19. How do you access built-in Schema Types through the Mongoose library?
+20. Can you define a schema field without explicitly specifying its type?
+21. What happens when you define a field using an empty object {}?
+22. What happens when you define a field using an empty array []?
+23. Can a Schema Type represent more than one JavaScript data type?
+24. What is the role of SchemaType in Mongoose internally?
+25. How does Mongoose determine the type of a schema path?
+2. String Schema Type
+26. How do you define a String field in a Mongoose schema?
+27. What happens when you assign a number to a String field?
+28. Does Mongoose automatically cast numbers into strings?
+29. What happens when you assign an object to a String field?
+30. What is the purpose of the lowercase option?
+31. What is the purpose of the uppercase option?
+32. What is the purpose of the trim option?
+33. How does the minlength option work?
+34. How does the maxlength option work?
+35. What is the difference between minlength and maxlength?
+36. How do you define an enum for a String field?
+37. Can a String field store an empty string?
+38. What is the difference between an empty string and null in a String field?
+39. How do you define a String field with multiple configuration options?
+40. What happens when you use lowercase: true and uppercase: true together?
+41. How does Mongoose handle whitespace in String fields?
+42. Can a String field contain special characters and Unicode characters?
+43. How do you define a field that stores email addresses?
+44. How do you define a field that stores a username with a specific length?
+45. What happens when a String field receives an invalid value?
+3. Number Schema Type
+46. How do you define a Number field in Mongoose?
+47. Which JavaScript values can Mongoose cast into a Number?
+48. What happens when you assign a numeric string to a Number field?
+49. What happens when you assign a non-numeric string to a Number field?
+50. What is the purpose of the min option?
+51. What is the purpose of the max option?
+52. What is the difference between min and max?
+53. How do you define an integer-like field in Mongoose?
+54. Does Mongoose's Number Schema Type automatically restrict decimal values?
+55. How do you handle decimal values using the Number Schema Type?
+56. What is the difference between Number and Decimal128?
+57. How does Mongoose handle NaN in a Number field?
+58. Can a Number field store negative values?
+59. How do you define an age field with a minimum and maximum value?
+60. How do you define a price field with a numeric configuration?
+61. What happens when a Boolean value is assigned to a Number field?
+62. How does Mongoose handle null in a Number field?
+63. What is the difference between an undefined Number field and a Number field containing zero?
+4. Boolean Schema Type
+64. How do you define a Boolean field in Mongoose?
+65. What values can be cast into Boolean by Mongoose?
+66. Does Mongoose cast the string "true" into Boolean true?
+67. Does Mongoose cast the string "false" into Boolean false?
+68. What happens when you assign "yes" to a Boolean field?
+69. What happens when you assign "no" to a Boolean field?
+70. What is the difference between true, false, and null in a Boolean field?
+71. How do you define an account status field using Boolean?
+72. How does Mongoose handle Boolean type casting internally?
+73. What is convertToTrue in Mongoose?
+74. What is convertToFalse in Mongoose?
+75. How can you customize the values Mongoose recognizes as true or false?
+5. Date Schema Type
+76. How do you define a Date field in Mongoose?
+77. What JavaScript object is used to represent dates?
+78. Can you assign a date string to a Date Schema Type?
+79. How does Mongoose cast a date string into a JavaScript Date object?
+80. Can you assign a timestamp to a Date field?
+81. What happens when an invalid date string is assigned?
+82. What is the difference between Date.now and Date.now() when defining a schema field?
+83. How do you define a date field with the current date as its default value?
+84. What is the difference between UTC and local time when storing dates?
+85. Does MongoDB store Date values with timezone information?
+86. How do you retrieve a Date field as a JavaScript Date object?
+87. What is the difference between a date string and a JavaScript Date object?
+88. How do you define createdAt and updatedAt manually?
+89. What is the difference between a Date Schema Type and Mongoose timestamps?
+90. How do you compare two Date values in JavaScript?
+91. How does Mongoose handle date values outside the valid JavaScript Date range?
+6. Buffer Schema Type
+92. What is a Buffer in Node.js?
+93. What is the purpose of the Buffer Schema Type in Mongoose?
+94. How do you define a Buffer field in a Mongoose schema?
+95. How do you store binary data using a Buffer field?
+96. What types of data can be stored in a Buffer field?
+97. How do you convert a string into a Buffer?
+98. How do you convert a Buffer into a string?
+99. How do you store an image's binary data using Mongoose?
+100. What is the difference between storing an image as a Buffer and storing its URL?
+101. What are the limitations of storing large files directly in MongoDB documents?
+102. When should you use GridFS instead of a Buffer field?
+103. How does Mongoose handle Buffer type casting?
+7. ObjectId Schema Type
+104. What is ObjectId in MongoDB?
+105. Why does MongoDB use ObjectId?
+106. How do you define an ObjectId field in a Mongoose schema?
+107. What is the difference between _id and ObjectId?
+108. Is ObjectId automatically generated for MongoDB documents?
+109. What is the structure of a MongoDB ObjectId?
+110. How many bytes does an ObjectId contain?
+111. What is the difference between an ObjectId and a String ID?
+112. How do you create an ObjectId manually?
+113. How do you check whether a value is a valid ObjectId?
+114. What is the difference between mongoose.Types.ObjectId and mongoose.Schema.Types.ObjectId?
+115. What happens when you assign an invalid string to an ObjectId field?
+116. How does Mongoose cast a string into an ObjectId?
+117. How do you compare two ObjectId values?
+118. Why should you use .equals() when comparing ObjectIds?
+119. Can two ObjectId values represent the same document?
+120. How do you convert an ObjectId into a string?
+121. How do you define an ObjectId field that references another collection?
+122. What is the purpose of the ref option in an ObjectId field?
+123. Can an ObjectId field reference a model from another database connection?
+8. Array Schema Type
+124. How do you define an Array field in Mongoose?
+125. How do you define an array of Strings?
+126. How do you define an array of Numbers?
+127. How do you define an array of ObjectIds?
+128. How do you define an array of embedded objects?
+129. What is the difference between an array of primitive values and an array of subdocuments?
+130. What happens when you define a field using []?
+131. What is the default value of an array field in Mongoose?
+132. How can you prevent an array field from defaulting to an empty array?
+133. How do you define an array with a specific element type?
+134. How does Mongoose cast array elements?
+135. What happens when an array contains elements of different data types?
+136. Can an array contain nested arrays?
+137. How do you define a two-dimensional array?
+138. What is the difference between Array and [Schema.Types.Mixed]?
+139. What is the difference between an array of objects and an array of subdocuments?
+140. How do you define an array of references to another collection?
+141. What is the purpose of the of option in an array Schema Type?
+142. How does Mongoose handle an array containing null values?
+143. How do you access an individual element's schema type?
+144. What is the difference between an array path and a document array?
+9. Map Schema Type
+145. What is a Map Schema Type in Mongoose?
+146. Why would you use a Map instead of a regular object?
+147. How do you define a Map field in a Mongoose schema?
+148. How do you define a Map of Strings?
+149. How do you define a Map of Numbers?
+150. How do you define a Map of ObjectIds?
+151. What is the purpose of the of option in a Map Schema Type?
+152. How do you set a value inside a Mongoose Map?
+153. How do you retrieve a value from a Mongoose Map?
+154. How do you delete a key from a Mongoose Map?
+155. How do you iterate over a Mongoose Map?
+156. What is the difference between a JavaScript Map and a Mongoose Map?
+157. How does Mongoose cast values stored inside a Map?
+158. What restrictions apply to keys in a Mongoose Map?
+159. Can a Mongoose Map store nested objects?
+160. When would you use a Map for dynamic user settings?
+10. Mixed Schema Type
+161. What is the Mixed Schema Type in Mongoose?
+162. Why is Mixed considered a flexible Schema Type?
+163. How do you define a Mixed field?
+164. What is the difference between Mixed and Object Schema Types?
+165. Can a Mixed field store strings, numbers, arrays, and objects?
+166. How does Mongoose handle type casting for Mixed fields?
+167. Does Mongoose automatically detect changes inside a Mixed object?
+168. What is the purpose of markModified()?
+169. Why might changes inside a Mixed field not be persisted?
+170. How do you mark a nested Mixed property as modified?
+171. What are the disadvantages of using Mixed fields?
+172. When should you avoid using Mixed?
+173. How can excessive use of Mixed affect application maintainability?
+174. When would you use Mixed for dynamic metadata?
+175. What is the difference between Mixed and Map?
+11. Decimal128 and BigInt Schema Types
+176. What is Decimal128 in MongoDB?
+177. Why is Decimal128 useful for financial calculations?
+178. What is the difference between Number and Decimal128 in Mongoose?
+179. How do you define a Decimal128 field?
+180. How do you create a Decimal128 value in Mongoose?
+181. How do you convert Decimal128 into a string?
+182. Why can JavaScript floating-point arithmetic produce precision errors?
+183. Why should financial applications avoid relying on floating-point Number values for exact decimal calculations?
+184. What is the BigInt Schema Type?
+185. How do you define a BigInt field in Mongoose?
+186. What is the difference between BigInt and Number in JavaScript?
+187. What are the limitations of JavaScript BigInt?
+188. Can JSON.stringify directly serialize a BigInt value?
+189. How does Mongoose handle BigInt values when storing them in MongoDB?
+190. When would you choose Decimal128 over BigInt?
+12. Schema Type Configuration Options
+191. What are Schema Type options?
+192. How do you configure a Schema Type using an object?
+193. What is the purpose of the type property?
+194. What is the purpose of the default option?
+195. What is the purpose of the required option?
+196. What is the purpose of the select option?
+197. What is the purpose of the alias option?
+198. What is the purpose of the immutable option?
+199. What is the purpose of the ref option?
+200. What is the purpose of the refPath option?
+201. What is the purpose of the index option?
+202. What is the purpose of the unique option?
+203. What is the purpose of the sparse option?
+204. What is the purpose of the expires option?
+205. What is the purpose of the collation option?
+206. What is the difference between a Schema Type option and a Schema-level option?
+207. Can different fields have different configuration options?
+208. How do you define multiple options for a single field?
+209. What happens when you specify an unsupported Schema Type option?
+210. How can you inspect the configuration of a schema path?
+13. Nested Objects and Embedded Structures
+211. How do you define a nested object inside a Mongoose schema?
+212. What is the difference between a nested path and a subdocument?
+213. How do you define a nested address object?
+214. How do you define multiple levels of nested objects?
+215. What is the difference between a nested object and an embedded document?
+216. How do you define an array of nested objects?
+217. How do you define an array of subdocuments?
+218. What is the difference between Schema.Types.Array and Schema.Types.DocumentArray?
+219. What is the purpose of Schema.Types.Subdocument?
+220. How do you create a separate schema for an embedded object?
+221. How do you reuse an embedded schema in multiple parent schemas?
+222. How do you disable the _id field for embedded subdocuments?
+223. Why does Mongoose generate _id for subdocuments by default?
+224. What is the difference between a single nested subdocument and a nested object?
+225. How does Mongoose represent deeply nested schema paths?
+226. What happens when a nested object is missing from a document?
+227. How do you define a nested object with different field types?
+228. When should you use embedded documents instead of references?
+14. Type Casting and Schema Type Internals
+229. What is type casting in Mongoose?
+230. Why does Mongoose perform type casting?
+231. When does Mongoose perform type casting?
+232. What is the difference between casting and validation?
+233. What happens when type casting fails?
+234. What is a CastError?
+235. How do you identify which schema path caused a CastError?
+236. Does Mongoose cast values during document creation?
+237. Does Mongoose cast values during query execution?
+238. How does Mongoose handle type casting for nested objects?
+239. How does Mongoose handle type casting for arrays?
+240. What is the role of the cast() method in Schema Types?
+241. Can you customize type casting behavior?
+242. What is the difference between document casting and query casting?
+243. How does Mongoose handle undefined values during casting?
+244. How does Mongoose handle null values during casting?
+245. What is the difference between an unset field and a field with a null value?
+246. How can incorrect schema type definitions cause runtime errors?
+15. Schema Path Inspection and Type APIs
+247. What is a schema path in Mongoose?
+248. What does schema.path() return?
+249. How do you inspect the type of a schema path?
+250. What is the purpose of schema.eachPath()?
+251. What is the purpose of schema.paths?
+252. What is the difference between schema.path() and schema.paths?
+253. How do you check whether a schema contains a particular path?
+254. What is the purpose of schema.pathType()?
+255. What does schema.pathType() return for nested paths?
+256. How do you inspect a path's options?
+257. What is the purpose of schema.remove()?
+258. What is the purpose of schema.add()?
+259. How do you add a new field to a schema?
+260. What are the limitations of modifying a schema after model compilation?
+261. How do you inspect a document's schema path?
+262. What is the difference between a schema path and a document property?
+16. Special Schema Type Behaviors
+263. What is the purpose of the _id field?
+264. How do you disable automatic _id generation?
+265. What is the difference between _id: false and id: false?
+266. What is the purpose of the id virtual property?
+267. What is the purpose of the versionKey schema option?
+268. How do schema types behave when strict mode is enabled?
+269. What is the difference between strict: true and strict: false?
+270. What is the purpose of strictQuery?
+271. What happens when an unknown field is assigned to a strict schema?
+272. What is the difference between a missing field and an undefined field?
+273. How does Mongoose handle fields that are not declared in the schema?
+274. What is the purpose of the typeKey option?
+275. Why might the key type cause a problem when storing an object?
+276. How can you configure Mongoose to use a different type key?
+277. What is the difference between minimize: true and minimize: false?
+278. How does Mongoose handle empty objects in nested schema paths?
+17. Schema Type Differences and Comparisons
+279. What is the difference between String and ObjectId?
+280. What is the difference between Number and Decimal128?
+281. What is the difference between Date and String for storing dates?
+282. What is the difference between Buffer and String?
+283. What is the difference between Mixed and Map?
+284. What is the difference between Array and DocumentArray?
+285. What is the difference between a nested object and a subdocument?
+286. What is the difference between an ObjectId reference and an embedded subdocument?
+287. What is the difference between a JavaScript object and a Mongoose document?
+288. What is the difference between a Mongoose Map and a plain JavaScript object?
+289. What is the difference between a single nested schema and a document array?
+290. What factors should you consider when selecting a Schema Type?
+18. Practical and Real-World Scenario Questions
+291. How would you define a User schema containing name, email, age, and active status?
+292. How would you define a Product schema containing name, price, quantity, and category?
+293. How would you define an Order schema containing an array of products?
+294. How would you define an Employee schema containing a nested address?
+295. How would you define a Blog schema containing an array of tags?
+296. How would you define a User schema containing multiple social media links?
+297. How would you define a settings field that supports dynamic key-value pairs?
+298. How would you store flexible metadata for different product categories?
+299. How would you store a profile picture's binary data in MongoDB?
+300. How would you represent a user's date of birth?
+301. How would you store precise monetary values in an e-commerce application?
+302. How would you define a schema containing an array of ObjectId references?
+303. How would you model a student's marks for multiple subjects?
+304. How would you model an employee's multiple phone numbers?
+305. How would you design a schema for user preferences with dynamic properties?
+306. How would you design a schema for a vehicle containing nested engine information?
+307. How would you define a schema for an inventory system with different product attributes?
+308. How would you decide between Mixed, Map, and nested schemas for dynamic data?
+309. How would you handle a field that may contain different types of data?
+310. How would you choose suitable Schema Types for a payment transaction?
+19. Output-Based Questions
+311. What will be the output when a numeric string is assigned to a Number field?
+312. What happens when a number is assigned to a String field?
+313. What happens when "TRUE" is assigned to a Boolean field?
+314. What happens when "false" is assigned to a Boolean field?
+315. What happens when an invalid date string is assigned to a Date field?
+316. What happens when an invalid string is assigned to an ObjectId field?
+317. What will be the default value of an array field when no value is provided?
+318. What happens when you define an array field using []?
+319. What happens when you define a field using {}?
+320. What happens when you modify a nested Mixed object without calling markModified()?
+321. What will schema.path('name') return?
+322. What will schema.pathType('unknownField') return?
+323. What happens when you assign an unknown property to a strict schema?
+324. What happens when you assign null to an optional String field?
+325. What happens when you assign undefined to a Number field?
+326. What happens when you use Date.now() instead of Date.now as a default?
+327. What happens when you define an ObjectId field without specifying a default?
+328. What happens when you create a subdocument without explicitly providing _id?
+329. What happens when a nested field is missing from a document?
+330. What happens when a Mongoose Map receives a value that does not match its configured type?
+20. Debugging and Coding Questions
+331. Write a Mongoose schema containing String, Number, Boolean, and Date fields.
+332. Write a schema containing an array of Strings.
+333. Write a schema containing an array of ObjectIds.
+334. Write a schema containing an array of embedded subdocuments.
+335. Write a schema containing a nested address object.
+336. Write a schema containing a Map of String values.
+337. Write a schema containing a Mixed field.
+338. Write a schema containing a Decimal128 field for product prices.
+339. Write a schema containing a BigInt field.
+340. Write a schema containing an ObjectId reference to a User model.
+341. Write a schema containing multiple nested objects.
+342. Write a schema for an e-commerce product with dynamic attributes.
+343. Write a schema for a bank transaction with precise decimal amounts.
+344. Write a schema for a student with subject-wise marks.
+345. Write a schema for an employee with multiple addresses.
+346. Write code to create an ObjectId manually.
+347. Write code to check whether a string is a valid ObjectId.
+348. Write code to convert an ObjectId into a string.
+349. Write code to inspect all paths in a Mongoose schema.
+350. Write code to inspect the type of a particular schema path.
+351. Write code to add a new path to an existing schema.
+352. Write code to remove a path from a schema.
+353. Write code to configure a custom typeKey.
+354. Write code to prevent automatic _id generation for subdocuments.
+355. Write code to mark a Mixed field as modified.
+356. Debug a schema where numeric strings are causing unexpected type-casting behavior.
+357. Debug an ObjectId CastError caused by an invalid ID.
+358. Debug a schema where an array field unexpectedly defaults to an empty array.
+359. Debug a schema where changes inside a Mixed object are not saved.
+360. Debug a schema where nested object fields are not behaving as expected.

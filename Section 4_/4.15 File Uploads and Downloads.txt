@@ -1,0 +1,22 @@
+
+4.15 File Uploads and Downloads
+321. How do you handle file uploads in Express?
+322. What is Multer?
+323. Why do we use Multer?
+324. What is multipart/form-data?
+325. What is the difference between memoryStorage and diskStorage?
+326. What is upload.single()?
+327. What is upload.array()?
+328. What is upload.fields()?
+329. How do you upload multiple files?
+330. How do you restrict file types?
+331. How do you restrict file sizes?
+332. How do you validate uploaded files?
+333. What is the difference between MIME type and file extension?
+334. How do you prevent malicious file uploads?
+335. How do you upload files to cloud storage from Express?
+336. How do you upload files to AWS S3?
+337. How do you serve private uploaded files?
+338. How do you download files using Express?
+339. What is the difference between res.download() and res.sendFile()?
+340. How do you handle upload failures and clean up temporary files?

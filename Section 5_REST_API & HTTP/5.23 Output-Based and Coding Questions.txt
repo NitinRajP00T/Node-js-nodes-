@@ -1,0 +1,27 @@
+
+5.23 Output-Based and Coding Questions
+526. Design GET, POST, PUT, PATCH, and DELETE endpoints for a product resource.
+527. Write an Express REST API for user CRUD operations.
+528. Create a consistent JSON success-response structure.
+529. Create a consistent JSON error-response structure.
+530. Implement pagination using limit and offset.
+531. Implement cursor-based pagination.
+532. Implement filtering and sorting through query parameters.
+533. Implement search across multiple database fields.
+534. Implement API versioning using Express Router.
+535. Implement idempotency-key handling for a POST endpoint.
+536. Implement rate limiting using Redis.
+537. Implement request validation for a REST endpoint.
+538. Implement centralized API error handling.
+539. Implement conditional GET using ETag.
+540. Implement cache-control headers for a public API.
+541. Implement a webhook endpoint with signature verification.
+542. Implement duplicate webhook event prevention.
+543. Create a payment API with idempotency protection.
+544. Create a bulk-update endpoint with partial failure handling.
+545. Create an API that returns appropriate HTTP status codes.
+546. Implement an API health-check and readiness endpoint.
+547. Create a REST API with Swagger documentation.
+548. Write a script to test API response status codes.
+549. Write a script to send concurrent requests to an API.
+550. Design a REST API for an e-commerce order management system.

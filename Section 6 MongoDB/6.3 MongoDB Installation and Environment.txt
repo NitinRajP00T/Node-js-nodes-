@@ -1,0 +1,22 @@
+
+6.3 MongoDB Installation and Environment
+51. How do you install MongoDB locally?
+52. What is MongoDB Community Edition?
+53. What is MongoDB Enterprise Edition?
+54. What is MongoDB Atlas?
+55. What is the difference between MongoDB Community Server and Atlas?
+56. What is MongoDB Compass?
+57. What is MongoDB Shell (mongosh)?
+58. What is the difference between MongoDB Shell and MongoDB Compass?
+59. How do you start the MongoDB server?
+60. What is mongod?
+61. What is mongosh?
+62. What is the purpose of the MongoDB connection string?
+63. What is the default MongoDB port?
+64. What is the purpose of the dbPath configuration?
+65. What is the purpose of the MongoDB configuration file?
+66. How do you check the MongoDB server version?
+67. How do you connect to a local MongoDB instance?
+68. How do you connect to MongoDB Atlas?
+69. What is the purpose of a database user in MongoDB?
+70. How do you configure network access in MongoDB Atlas?

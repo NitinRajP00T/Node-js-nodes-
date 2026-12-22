@@ -1,0 +1,38 @@
+
+13.5 Unit Testing in Node.js
+Subtopics
+1. Unit Testing Fundamentals
+2. Testing Pure Functions
+3. Testing Utility Functions
+4. Testing Business Logic
+5. Testing Service Layers
+6. Testing Controllers
+7. Testing Error Handling
+8. Testing Edge Cases
+9. Dependency Isolation
+10. Mocking Dependencies
+11. Stubbing Functions
+12. Spying on Functions
+13. Test Data Preparation
+14. Unit Testing Best Practices
+Interview Questions
+91. What is unit testing in Node.js?
+92. How do you write unit tests for Node.js functions?
+93. How do you test a pure function?
+94. How do you test utility functions?
+95. How do you test business logic?
+96. How do you test service-layer functions?
+97. How do you test controller functions?
+98. How do you test error-handling logic?
+99. How do you test edge cases?
+100. Why should unit tests isolate dependencies?
+101. What is mocking?
+102. What is stubbing?
+103. What is spying?
+104. What is the difference between mocking, stubbing and spying?
+105. How do you mock an external API call?
+106. How do you mock a database dependency?
+107. How do you test functions that depend on environment variables?
+108. How do you test functions that use Date or timestamps?
+109. How do you maintain reusable test data?
+110. What are the best practices for unit testing Node.js applications?

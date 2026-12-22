@@ -1,0 +1,17 @@
+
+5.6 REST vs Other API Architectures
+146. What is the difference between REST and SOAP?
+147. What is the difference between REST and GraphQL?
+148. What is the difference between REST and gRPC?
+149. What is the difference between REST and RPC?
+150. What is the difference between REST and WebSockets?
+151. What is the difference between REST and Webhooks?
+152. When would you choose REST over GraphQL?
+153. When would you choose GraphQL over REST?
+154. When would you choose gRPC over REST?
+155. What are the advantages of SOAP?
+156. What are the limitations of SOAP?
+157. What is over-fetching in APIs?
+158. What is under-fetching in APIs?
+159. How does GraphQL address over-fetching and under-fetching?
+160. Why is REST commonly used for public APIs?

@@ -1,0 +1,22 @@
+
+4.16 API Design and HTTP Integration
+341. How do you design REST APIs using Express?
+342. What are RESTful routes?
+343. What is the difference between PUT and PATCH?
+344. How do you choose appropriate HTTP status codes?
+345. What is the difference between 200, 201, and 204?
+346. What is the difference between 400, 401, 403, and 404?
+347. What is the difference between 409 and 422?
+348. When should an API return 500?
+349. How do you implement pagination in Express?
+350. How do you implement filtering and sorting?
+351. How do you implement search functionality?
+352. How do you implement API versioning?
+353. What is the difference between URI versioning and header versioning?
+354. How do you maintain backward compatibility?
+355. How do you standardize API response structures?
+356. What is idempotency in API design?
+357. How do you implement idempotent endpoints?
+358. How do you prevent duplicate form submissions?
+359. How do you implement request validation?
+360. How do you document Express APIs using Swagger or OpenAPI?

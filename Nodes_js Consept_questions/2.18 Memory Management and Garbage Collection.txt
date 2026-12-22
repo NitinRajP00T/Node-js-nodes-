@@ -1,0 +1,35 @@
+
+2.18 Memory Management and Garbage Collection
+1. How does Node.js manage memory?
+2. What is memory management?
+3. What is the V8 Heap?
+4. What is Stack Memory?
+5. What is Heap Memory?
+6. What is the difference between Stack and Heap?
+7. What is garbage collection?
+8. Why does JavaScript need garbage collection?
+9. How does garbage collection work in V8?
+10. What is the Mark-and-Sweep algorithm?
+11. What is generational garbage collection?
+12. What are Young Generation and Old Generation?
+13. What is Minor GC?
+14. What is Major GC?
+15. What is memory allocation?
+16. What is memory deallocation?
+17. What is a memory leak?
+18. What are common causes of memory leaks in Node.js?
+19. How can global variables cause memory leaks?
+20. How can closures cause memory leaks?
+21. How can EventEmitter listeners cause memory leaks?
+22. How can timers cause memory leaks?
+23. What is a heap snapshot?
+24. What is the --inspect flag?
+25. How do you detect memory leaks in Node.js?
+26. What is process.memoryUsage()?
+27. What is RSS memory?
+28. What is heapUsed?
+29. What is heapTotal?
+30. What is external memory?
+31. How do you optimize memory usage in Node.js?
+32. What happens when Node.js runs out of memory?
+33. What is the --max-old-space-size flag?

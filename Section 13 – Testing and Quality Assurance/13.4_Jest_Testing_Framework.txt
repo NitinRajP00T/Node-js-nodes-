@@ -1,0 +1,44 @@
+
+13.4 Jest Testing Framework
+Subtopics
+1. Introduction to Jest
+2. Jest Installation
+3. Jest Configuration
+4. Jest Test Files
+5. test() and it()
+6. describe()
+7. expect()
+8. Matchers
+9. toBe()
+10. toEqual()
+11. toContain()
+12. toHaveLength()
+13. toThrow()
+14. beforeEach()
+15. afterEach()
+16. beforeAll()
+17. afterAll()
+18. Async Testing in Jest
+19. Mock Functions
+20. Jest Coverage
+Interview Questions
+71. What is Jest?
+72. Why is Jest used in Node.js applications?
+73. How do you install Jest?
+74. How do you configure Jest?
+75. What is the purpose of the .test.js extension?
+76. What is the difference between test() and it()?
+77. What is describe()?
+78. What is expect()?
+79. What are Jest matchers?
+80. What is the difference between toBe() and toEqual()?
+81. What does toContain() do?
+82. How do you test array length using Jest?
+83. How do you test whether a function throws an error?
+84. What is beforeEach()?
+85. What is afterEach()?
+86. What is the difference between beforeAll() and beforeEach()?
+87. How do you test asynchronous functions using Jest?
+88. How do you test rejected Promises?
+89. What is a mock function in Jest?
+90. How do you generate a coverage report using Jest?

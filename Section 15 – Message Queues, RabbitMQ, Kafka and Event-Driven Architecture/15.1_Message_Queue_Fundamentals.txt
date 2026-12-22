@@ -1,0 +1,30 @@
+15.1 Message Queue Fundamentals
+Subtopics
+- Message queue concepts
+- Synchronous vs asynchronous communication
+- Producer and consumer
+- Message broker
+- Queue architecture
+- Message delivery guarantees
+- Real-world use cases
+Interview Questions
+1. What is a message queue?
+2. Why do backend applications use message queues?
+3. What is asynchronous communication?
+4. What is the difference between synchronous and asynchronous communication?
+5. What is a message broker?
+6. What are producers and consumers?
+7. What is a queue?
+8. How does a message move from a producer to a consumer?
+9. What is the difference between a message queue and a database?
+10. What is the difference between a message queue and a REST API?
+11. What are the advantages of asynchronous processing?
+12. What are the disadvantages of message queues?
+13. What is message acknowledgment?
+14. What is message delivery guarantee?
+15. What is at-most-once delivery?
+16. What is at-least-once delivery?
+17. What is exactly-once processing?
+18. What is message persistence?
+19. What is message ordering?
+20. Give real-world examples where message queues are useful.

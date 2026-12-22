@@ -1,0 +1,42 @@
+
+11.3 Monolithic and Microservices Architecture
+Subtopics
+1. Monolithic Architecture
+2. Microservices Architecture
+3. Modular Monolith
+4. Service Independence
+5. Service Boundaries
+6. Domain-Driven Design Fundamentals
+7. Bounded Context
+8. Service Communication
+9. Synchronous Communication
+10. Asynchronous Communication
+11. REST Communication
+12. gRPC
+13. Inter-Service Communication
+14. Service Discovery
+15. API Gateway Pattern
+16. Database per Service
+17. Microservices Deployment
+18. Microservices Challenges
+Interview Questions
+41. What is monolithic architecture?
+42. What is microservices architecture?
+43. What is the difference between monolithic and microservices architecture?
+44. What is a modular monolith?
+45. What are the advantages of microservices?
+46. What are the disadvantages of microservices?
+47. When should you use a monolithic architecture?
+48. When should you migrate to microservices?
+49. What is service independence?
+50. What is service decomposition?
+51. What is Domain-Driven Design?
+52. What is a bounded context?
+53. What is the database-per-service pattern?
+54. How do microservices communicate with each other?
+55. What is the difference between synchronous and asynchronous communication?
+56. What is gRPC?
+57. What is the difference between REST and gRPC?
+58. What is service discovery?
+59. What are the challenges of microservices deployment?
+60. How do you handle failures between microservices?

@@ -1,0 +1,22 @@
+
+2.6 Timers and Scheduling
+1. What is the Node.js Timers module?
+2. What is setTimeout()?
+3. What is setInterval()?
+4. What is setImmediate()?
+5. What is clearTimeout()?
+6. What is clearInterval()?
+7. What is clearImmediate()?
+8. What is the difference between setTimeout() and setInterval()?
+9. What is the difference between setTimeout() and setImmediate()?
+10. What is the difference between setImmediate() and process.nextTick()?
+11. What happens when setTimeout() receives a delay of 0?
+12. Does setTimeout(fn, 1000) guarantee execution after exactly one second?
+13. What happens when a timer callback takes a long time?
+14. What is timer drift?
+15. What is recursive setTimeout()?
+16. What is the difference between recursive setTimeout() and setInterval()?
+17. What is ref() on a timer?
+18. What is unref() on a timer?
+19. What happens when an unreferenced timer is pending?
+20. How do you schedule a task without blocking the Event Loop?

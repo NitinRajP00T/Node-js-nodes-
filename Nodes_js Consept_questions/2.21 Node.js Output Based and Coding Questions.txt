@@ -1,0 +1,22 @@
+
+2.21 Output-Based and Coding Interview Questions
+1. Predict the output of code involving setTimeout() and setImmediate().
+2. Predict the output involving process.nextTick() and Promise.then().
+3. Predict the output involving nested Promises.
+4. Predict the output involving asynchronous callbacks.
+5. Predict the output involving synchronous and asynchronous file operations.
+6. Write a program using EventEmitter.
+7. Implement a custom EventEmitter.
+8. Write a program using Worker Threads.
+9. Implement a Worker Thread Pool.
+10. Write a program using child_process.spawn().
+11. Read a large file using Streams.
+12. Copy a file using createReadStream() and createWriteStream().
+13. Implement a Transform Stream.
+14. Implement a file compression pipeline.
+15. Write a program to detect Event Loop blocking.
+16. Write a program to measure Event Loop delay.
+17. Implement a concurrency limiter.
+18. Implement a task scheduler using setImmediate().
+19. Implement a retry mechanism for asynchronous operations.
+20. Implement graceful shutdown using SIGTERM and SIGINT.

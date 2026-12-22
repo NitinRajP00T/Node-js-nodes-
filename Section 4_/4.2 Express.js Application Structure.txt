@@ -1,0 +1,22 @@
+
+4.2 Express.js Application Structure
+21. What is a typical Express.js project structure?
+22. Why should we separate routes, controllers, services, and models?
+23. What is the responsibility of the routes folder?
+24. What is the responsibility of the controllers folder?
+25. What is the responsibility of the services folder?
+26. What is the responsibility of the models folder?
+27. What is the responsibility of the middleware folder?
+28. What is the responsibility of the config folder?
+29. What is the responsibility of the utils folder?
+30. What is the responsibility of the validators folder?
+31. What is the responsibility of the repositories folder?
+32. What is the difference between a controller and a service?
+33. What is the difference between a service and a repository?
+34. Why should business logic not be written directly inside routes?
+35. What is separation of concerns?
+36. What is modular architecture in Express.js?
+37. How do you organize a large Express application?
+38. How do you manage shared functionality across multiple modules?
+39. What is a feature-based folder structure?
+40. How would you structure an Express application with multiple business modules?

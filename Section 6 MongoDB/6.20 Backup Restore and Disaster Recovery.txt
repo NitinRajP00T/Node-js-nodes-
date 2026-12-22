@@ -1,0 +1,27 @@
+
+6.20 Backup, Restore and Disaster Recovery
+481. Why are database backups important?
+482. What are the different MongoDB backup strategies?
+483. What is a logical backup?
+484. What is a physical backup?
+485. What is mongodump?
+486. What is mongorestore?
+487. What is the difference between mongodump and mongorestore?
+488. What is the purpose of --archive?
+489. What is the purpose of --gzip?
+490. How do you back up a specific database?
+491. How do you restore a specific database?
+492. How do you back up a single collection?
+493. How do you restore a single collection?
+494. What is point-in-time recovery?
+495. What is continuous backup?
+496. What is the role of the oplog in point-in-time recovery?
+497. What is the difference between backup and replication?
+498. Why is replication not a replacement for backup?
+499. What is a disaster recovery plan?
+500. What are Recovery Point Objective (RPO) and Recovery Time Objective (RTO)?
+501. How do you test database backups?
+502. How do you restore data after accidental deletion?
+503. How do you handle database corruption?
+504. How do you plan backups for a production MongoDB cluster?
+505. How do you implement backup retention policies?

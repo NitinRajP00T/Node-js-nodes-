@@ -1,0 +1,27 @@
+
+4.8 Response Object (res)
+161. What is the Express response object?
+162. What is the purpose of res.send()?
+163. What is the purpose of res.json()?
+164. What is the purpose of res.status()?
+165. What is the purpose of res.sendStatus()?
+166. What is the purpose of res.end()?
+167. What is the purpose of res.redirect()?
+168. What is the purpose of res.render()?
+169. What is the purpose of res.download()?
+170. What is the purpose of res.sendFile()?
+171. What is the purpose of res.set()?
+172. What is the purpose of res.get()?
+173. What is the purpose of res.append()?
+174. What is the purpose of res.cookie()?
+175. What is the purpose of res.clearCookie()?
+176. What is the purpose of res.location()?
+177. What is the purpose of res.type()?
+178. What is the purpose of res.format()?
+179. What is the purpose of res.locals?
+180. What is the purpose of res.headersSent?
+181. What is the difference between res.send() and res.json()?
+182. What is the difference between res.end() and res.send()?
+183. Can you send multiple responses to one request?
+184. What happens when you try to send a response twice?
+185. How do you avoid the "Cannot set headers after they are sent" error?

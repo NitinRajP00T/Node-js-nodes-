@@ -1,0 +1,27 @@
+
+5.22 Practical and Scenario-Based Questions
+501. You need to design CRUD APIs for a user management system. How would you define the endpoints?
+502. A client sends a POST request twice because of a network timeout. How would you prevent duplicate records?
+503. A payment API receives the same request multiple times. How would you ensure the payment is processed only once?
+504. Your API returns 401 even though the user is logged in. How would you debug it?
+505. Your API returns 403 for an authorized user. What would you investigate?
+506. Your API returns 500 for invalid user input. How would you improve error handling?
+507. Your API has millions of records. How would you implement efficient pagination?
+508. Your database receives many expensive search requests. How would you optimize the API?
+509. Your API response contains sensitive database fields. How would you prevent this?
+510. Your API must support mobile and web clients with different response requirements. How would you design it?
+511. A third-party API is frequently unavailable. How would you make your integration resilient?
+512. Your webhook provider sends the same event multiple times. How would you handle it?
+513. Webhook events arrive out of order. How would you maintain correct business state?
+514. Your API must support old and new clients simultaneously. How would you manage versioning?
+515. Your API is receiving too many requests from one client. How would you restrict it?
+516. Your API is deployed across five instances. How would you implement shared rate limiting?
+517. A browser request fails because of CORS, but the same request works in Postman. How would you investigate?
+518. Your API must upload large files without consuming excessive memory. How would you design the upload flow?
+519. Your application needs to return cached responses but keep data fresh. How would you implement cache validation?
+520. Two users update the same record simultaneously. How would you prevent lost updates?
+521. Your API depends on three microservices, and one service is slow. How would you handle the request?
+522. Your API needs to process long-running operations. How would you design asynchronous request handling?
+523. Your API must be available during deployment. How would you handle graceful shutdown and traffic draining?
+524. Your public API is being abused by automated bots. What security and traffic controls would you introduce?
+525. You need to integrate a payment provider through webhooks. How would you design the complete flow?

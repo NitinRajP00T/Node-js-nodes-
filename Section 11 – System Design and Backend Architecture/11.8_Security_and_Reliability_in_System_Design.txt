@@ -1,0 +1,44 @@
+
+11.8 Security and Reliability in System Design
+Subtopics
+1. Authentication Architecture
+2. Authorization Architecture
+3. JWT Authentication
+4. OAuth 2.0
+5. Role-Based Access Control
+6. Rate Limiting
+7. API Security
+8. Encryption at Rest
+9. Encryption in Transit
+10. TLS/HTTPS
+11. Secrets Management
+12. Input Validation
+13. SQL Injection
+14. NoSQL Injection
+15. Cross-Site Scripting
+16. CSRF
+17. Circuit Breaker
+18. Retry and Timeout
+19. Idempotency
+20. Audit Logging
+Interview Questions
+141. How do you design authentication in a distributed system?
+142. What is authorization?
+143. What is the difference between authentication and authorization?
+144. How does JWT authentication work?
+145. What is OAuth 2.0?
+146. What is role-based access control?
+147. How do you secure APIs?
+148. What is rate limiting?
+149. What is encryption at rest?
+150. What is encryption in transit?
+151. What is TLS?
+152. How do you manage secrets in production?
+153. What is SQL injection?
+154. What is NoSQL injection?
+155. How do you prevent XSS attacks?
+156. What is CSRF?
+157. What is the circuit breaker pattern?
+158. Why are timeouts important in distributed systems?
+159. What is idempotency in system design?
+160. How do you design a reliable payment processing system?

@@ -1,0 +1,32 @@
+
+14.7 AWS Cloud Fundamentals
+Subtopics
+- Cloud computing fundamentals
+- AWS architecture and services
+- EC2 and server deployment
+- S3 object storage
+- IAM and access management
+- RDS and database hosting
+- VPC, security groups and CloudWatch
+Interview Questions
+121. What is cloud computing?
+122. What is AWS?
+123. What are the major benefits of using AWS?
+124. What is the difference between IaaS, PaaS and SaaS?
+125. What is an AWS Region?
+126. What is an Availability Zone?
+127. What is Amazon EC2?
+128. What is an EC2 instance?
+129. How would you deploy a Node.js application on an EC2 instance?
+130. What is an AMI in AWS?
+131. What is an EC2 key pair?
+132. What is a security group?
+133. What is Amazon S3?
+134. What is an S3 bucket?
+135. What is the difference between S3 and EC2?
+136. What is AWS IAM?
+137. What are IAM users, groups, roles and policies?
+138. What is the principle of least privilege?
+139. What is Amazon RDS?
+140. What is Amazon CloudWatch, and how is it used for monitoring?
+

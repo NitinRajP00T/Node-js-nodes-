@@ -1,0 +1,27 @@
+
+5.13 Pagination, Filtering, Sorting and Searching
+301. What is API pagination?
+302. Why is pagination important?
+303. What is offset-based pagination?
+304. What is limit-offset pagination?
+305. What is cursor-based pagination?
+306. What is keyset pagination?
+307. What is the difference between offset and cursor pagination?
+308. What are the disadvantages of offset pagination?
+309. How does cursor pagination work internally?
+310. What is the purpose of limit and skip?
+311. How do you calculate total pages?
+312. How do you return pagination metadata?
+313. What is the purpose of a next-page cursor?
+314. What is the purpose of a previous-page cursor?
+315. What is filtering in REST APIs?
+316. How do you implement multiple filters?
+317. What is sorting in REST APIs?
+318. How do you implement ascending and descending sorting?
+319. How do you implement search across multiple fields?
+320. How do you handle case-insensitive search?
+321. How do you prevent expensive search queries?
+322. How do you validate pagination parameters?
+323. How do you set a maximum page size?
+324. How do you handle pagination when records are frequently inserted or deleted?
+325. How do you optimize pagination for large datasets?

@@ -1,0 +1,32 @@
+
+4.22 Output-Based and Coding Questions
+461. What will happen if you call next() without sending a response?
+462. What will happen if you forget to call next() in middleware?
+463. What will happen if you register middleware after the route definitions?
+464. What will happen if two routes have the same HTTP method and path?
+465. What will happen if a route handler sends a response and then calls next()?
+466. What will happen if error middleware is declared before the routes?
+467. What will happen if express.json() is not registered?
+468. What will happen if you use res.send() twice?
+469. What will happen if an async route handler throws an error in Express 4?
+470. What will happen if an async route handler rejects a promise in Express 5?
+471. Write a basic Express server with a health-check endpoint.
+472. Create CRUD APIs for a user resource.
+473. Create a separate router for user and product APIs.
+474. Create custom request-logging middleware.
+475. Create authentication middleware using JWT.
+476. Create role-based authorization middleware.
+477. Create centralized error-handling middleware.
+478. Create a custom error class for API errors.
+479. Create a request-validation middleware.
+480. Create a global 404 handler.
+481. Create pagination, filtering, and sorting middleware.
+482. Create a rate-limiting middleware for login routes.
+483. Create an API that supports file uploads using Multer.
+484. Create an API that uploads files to cloud storage.
+485. Create an API with Redis caching.
+486. Create an Express application with separate development and production configurations.
+487. Create an Express application with versioned routes.
+488. Create an Express application with session-based authentication.
+489. Create an Express application with public and protected routes.
+490. Create an Express application with graceful shutdown handling.

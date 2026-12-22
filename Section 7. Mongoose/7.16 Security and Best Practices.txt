@@ -1,0 +1,111 @@
+7.16 – Mongoose Performance Optimization
+Next Section
+ Questions Only
+
+
+Question List
+Basic Interview Questions
+1. What is performance optimization in Mongoose?
+2. Why is query optimization important in MongoDB?
+3. What are the common reasons for slow Mongoose queries?
+4. What is the purpose of lean() in performance optimization?
+5. How does lean() improve query performance?
+6. What is the difference between hydrated documents and plain JavaScript objects?
+7. What is database indexing?
+8. Why are indexes important for query performance?
+9. What happens when a query does not use an index?
+10. What is a collection scan?
+11. What is an index scan?
+12. How do you create an index using Mongoose Schema?
+13. What is a compound index?
+14. What is a unique index?
+15. What is a sparse index?
+16. What is a TTL index?
+17. What is the difference between single-field and compound indexes?
+18. What is the purpose of .select() in Mongoose?
+19. How does field projection improve performance?
+20. What is the purpose of .limit() in Mongoose?
+Intermediate Interview Questions
+21. How do you optimize find() queries in Mongoose?
+22. How do you optimize findOne() queries?
+23. How do you optimize findById() queries?
+24. How does sorting affect query performance?
+25. Why should indexes be created on frequently queried fields?
+26. What is index selectivity?
+27. What is a covered query?
+28. What is the purpose of MongoDB's explain() method?
+29. How do you analyze query execution using explain()?
+30. What is the difference between executionStats and queryPlanner?
+31. How do you optimize pagination in Mongoose?
+32. Why can large skip() values cause performance issues?
+33. What is cursor-based pagination?
+34. What is the difference between offset-based and cursor-based pagination?
+35. How do you optimize queries involving populate()?
+36. What is the impact of deeply nested population?
+37. How can excessive populate() calls affect performance?
+38. What is the difference between populate() and $lookup?
+39. When should you use aggregation instead of populate()?
+40. How do you avoid unnecessary database queries?
+41. What is connection pooling?
+42. How does connection pooling improve database performance?
+43. What is the purpose of maxPoolSize?
+44. How do you optimize bulk inserts using insertMany()?
+45. What is the purpose of bulkWrite()?
+46. How do you optimize update operations?
+47. How do unnecessary indexes affect write performance?
+48. What is the impact of large documents on query performance?
+49. How do you reduce network payload size in Mongoose?
+50. What is the role of caching in Mongoose applications?
+Advanced Interview Questions
+51. How do you implement Redis caching with Mongoose?
+52. How do you handle cache invalidation after database updates?
+53. What is the difference between cache-aside and write-through caching?
+54. How do you optimize frequently accessed read operations?
+55. How do you optimize write-heavy MongoDB collections?
+56. What is the difference between read preference and read concern?
+57. How does replica set architecture affect read performance?
+58. What is database sharding?
+59. How does sharding improve scalability?
+60. What is a shard key?
+61. How do you choose an effective shard key?
+62. What is the difference between horizontal and vertical scaling?
+63. How do you optimize aggregation pipelines?
+64. Why should $match generally appear early in an aggregation pipeline?
+65. How do $project and $match help reduce processing overhead?
+66. What is aggregation pipeline optimization?
+67. What is the purpose of allowDiskUse?
+68. How do you optimize queries involving large arrays?
+69. What is the bucket pattern in MongoDB?
+70. How do you monitor Mongoose query performance?
+Practical / Scenario-Based Questions
+71. An API takes five seconds to fetch 10,000 records. How would you optimize it?
+72. A MongoDB query is performing a collection scan. How would you fix it?
+73. Your application has thousands of users accessing the same data. How would you improve read performance?
+74. Your API uses multiple nested populate() calls and responds slowly. How would you optimize it?
+75. How would you design efficient pagination for millions of records?
+76. How would you optimize a product-search API with multiple filters?
+77. How would you optimize an e-commerce order-history API?
+78. How would you handle high database traffic during peak hours?
+79. How would you reduce database load using Redis?
+80. How would you identify and remove unnecessary database queries?
+81. How would you optimize a collection containing millions of documents?
+82. How would you optimize a system that performs frequent bulk updates?
+83. How would you handle memory issues caused by fetching large datasets?
+84. How would you design a scalable database architecture for a high-traffic application?
+85. How would you troubleshoot a Mongoose API that becomes slower as data increases?
+Output-Based / Coding Questions
+86. Predict the output of a Mongoose query using lean().
+87. Predict the execution behavior of a query with skip(), limit(), and sort().
+88. Write code to create a compound index.
+89. Write code to create a TTL index.
+90. Write an optimized query using select(), lean(), and limit().
+91. Implement cursor-based pagination using Mongoose.
+92. Write a query using explain('executionStats').
+93. Implement Redis caching for a Mongoose findById() query.
+94. Implement cache invalidation after updating a document.
+95. Write an optimized aggregation pipeline for fetching order statistics.
+96. Implement bulk updates using bulkWrite().
+97. Write a query that retrieves only required fields from a collection.
+98. Implement efficient pagination for a large collection.
+99. Optimize a nested population query.
+100. Write a reusable Mongoose query optimization utility.

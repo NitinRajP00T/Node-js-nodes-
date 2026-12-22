@@ -1,0 +1,22 @@
+
+2.8 Thread Pool and libuv
+1. What is the libuv Thread Pool?
+2. Why does Node.js need a Thread Pool?
+3. Is the Thread Pool the same as the main JavaScript thread?
+4. What is the default size of the libuv Thread Pool?
+5. How can you change the Thread Pool size?
+6. What is UV_THREADPOOL_SIZE?
+7. Which Node.js operations use the Thread Pool?
+8. Does every asynchronous operation use the Thread Pool?
+9. Do network socket operations use the libuv Thread Pool?
+10. Do file-system operations use the Thread Pool?
+11. Does DNS lookup use the Thread Pool?
+12. What is the difference between dns.lookup() and dns.resolve()?
+13. How does the Thread Pool handle multiple operations?
+14. What happens when all Thread Pool workers are busy?
+15. What is Thread Pool starvation?
+16. Can increasing Thread Pool size improve performance?
+17. What are the disadvantages of increasing Thread Pool size?
+18. How do you monitor Thread Pool performance?
+19. What is the difference between the Event Loop and Thread Pool?
+20. Explain the complete flow of fs.readFile() internally.

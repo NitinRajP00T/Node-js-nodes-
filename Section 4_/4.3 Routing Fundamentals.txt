@@ -1,0 +1,27 @@
+
+4.3 Routing Fundamentals
+41. What is routing in Express.js?
+42. What is the purpose of app.get()?
+43. What is the purpose of app.post()?
+44. What is the purpose of app.put()?
+45. What is the purpose of app.patch()?
+46. What is the purpose of app.delete()?
+47. What is the difference between app.use() and app.get()?
+48. What is the difference between app.all() and app.use()?
+49. What is route matching?
+50. How does Express identify which route should handle a request?
+51. What happens when multiple routes match the same request?
+52. What is route order in Express.js?
+53. Why is route ordering important?
+54. What is a route parameter?
+55. How do you access route parameters?
+56. What is the difference between route parameters and query parameters?
+57. What are optional route parameters?
+58. How do you define wildcard routes?
+59. What is route chaining?
+60. What is the purpose of router.route()?
+61. What is the difference between app.route() and router.route()?
+62. How do you handle routes with multiple HTTP methods?
+63. How do you handle unknown routes?
+64. How do you create a fallback route?
+65. How do you prevent route conflicts?

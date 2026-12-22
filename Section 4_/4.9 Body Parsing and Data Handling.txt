@@ -1,0 +1,17 @@
+
+4.9 Body Parsing and Data Handling
+186. What is body parsing?
+187. Why does Express need body-parsing middleware?
+188. What is express.json()?
+189. What is express.urlencoded()?
+190. What is the difference between JSON and URL-encoded request bodies?
+191. What is the purpose of the extended option?
+192. What is the difference between express.json() and express.urlencoded()?
+193. What happens if body-parsing middleware is not registered?
+194. Why does req.body sometimes return undefined?
+195. How do you handle large request bodies?
+196. What is the limit option in body-parser middleware?
+197. How do you handle form submissions?
+198. How do you handle nested form data?
+199. How do you validate incoming request data?
+200. Why should request bodies never be trusted directly?

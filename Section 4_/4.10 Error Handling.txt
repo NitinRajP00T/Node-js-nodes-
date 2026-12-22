@@ -1,0 +1,32 @@
+
+4.10 Error Handling
+201. What is error handling in Express.js?
+202. Why is centralized error handling important?
+203. What is error-handling middleware?
+204. How do you define error-handling middleware?
+205. Why does error middleware have four parameters?
+206. What is the purpose of next(error)?
+207. How does Express identify error-handling middleware?
+208. What is the difference between synchronous and asynchronous errors?
+209. How are synchronous errors handled in Express?
+210. How are asynchronous errors handled in Express 4?
+211. How does Express 5 handle rejected promises in route handlers?
+212. What is an operational error?
+213. What is a programming error?
+214. What is a custom error class?
+215. How do you create an AppError class?
+216. What is the difference between operational and programmer errors?
+217. How do you handle validation errors?
+218. How do you handle database errors?
+219. How do you handle duplicate-key errors?
+220. How do you handle cast errors?
+221. How do you handle unauthorized errors?
+222. How do you handle not-found errors?
+223. How do you create a centralized error response format?
+224. How do you prevent sensitive error details from reaching clients?
+225. How do you log errors in production?
+226. What happens if an error occurs after response headers have been sent?
+227. What is the purpose of the default Express error handler?
+228. How do you handle errors in nested middleware?
+229. How do you handle errors in asynchronous middleware?
+230. How do you handle unhandled promise rejections in an Express application?

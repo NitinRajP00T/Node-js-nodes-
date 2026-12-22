@@ -1,0 +1,22 @@
+
+5.20 API Gateway, Reverse Proxy and Load Balancing
+461. What is an API Gateway?
+462. Why do we use an API Gateway?
+463. What are the responsibilities of an API Gateway?
+464. What is a reverse proxy?
+465. What is the difference between a forward proxy and a reverse proxy?
+466. What is the difference between an API Gateway and a reverse proxy?
+467. What is load balancing?
+468. What is the difference between Layer 4 and Layer 7 load balancing?
+469. What is round-robin load balancing?
+470. What is least-connections load balancing?
+471. What is IP-hash load balancing?
+472. What is health checking?
+473. What is a circuit breaker?
+474. What is the retry pattern?
+475. What is the timeout pattern?
+476. What is the bulkhead pattern?
+477. How does an API Gateway handle authentication?
+478. How does an API Gateway handle rate limiting?
+479. How do microservices communicate through an API Gateway?
+480. What happens when an API Gateway becomes unavailable?

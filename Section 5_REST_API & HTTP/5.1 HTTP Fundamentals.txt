@@ -1,0 +1,26 @@
+5.1 HTTP Fundamentals
+1. What is HTTP?
+2. Why do we use HTTP in web applications?
+3. What is the difference between HTTP and HTTPS?
+4. How does HTTP communication work?
+5. What is the client-server architecture?
+6. What is an HTTP request?
+7. What is an HTTP response?
+8. What are the major components of an HTTP request?
+9. What are the major components of an HTTP response?
+10. What is an HTTP message?
+11. What is the structure of an HTTP request?
+12. What is the structure of an HTTP response?
+13. What is an HTTP request line?
+14. What is an HTTP status line?
+15. What are HTTP headers?
+16. What is the HTTP request body?
+17. What is the HTTP response body?
+18. What is the purpose of the Host header?
+19. What is the purpose of the User-Agent header?
+20. What is the purpose of the Content-Type header?
+21. What is the purpose of the Content-Length header?
+22. What is the purpose of the Accept header?
+23. What is the purpose of the Authorization header?
+24. What is the purpose of the Cache-Control header?
+25. What is the purpose of the Connection header?

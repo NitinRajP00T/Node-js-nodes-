@@ -1,0 +1,22 @@
+
+2.5 Microtasks and Macrotasks
+1. What is a Microtask?
+2. What is a Macrotask?
+3. What is the Microtask Queue?
+4. What is the Macrotask Queue?
+5. What is the difference between Microtasks and Macrotasks?
+6. What is Promise callback scheduling?
+7. Where does Promise.then() execute?
+8. Where does Promise.catch() execute?
+9. Where does Promise.finally() execute?
+10. What is queueMicrotask()?
+11. What is process.nextTick()?
+12. What is the relationship between Microtasks and Event Loop phases?
+13. Which executes first: process.nextTick() or Promise.then()?
+14. Which executes first: setTimeout() or Promise.then()?
+15. Which executes first: setImmediate() or Promise.then()?
+16. What happens when Microtasks continuously generate more Microtasks?
+17. What is Microtask starvation?
+18. How can Microtask starvation affect application performance?
+19. What is the difference between the Node.js and browser Microtask Queues?
+20. How are Microtasks processed between Event Loop phases?

@@ -1,0 +1,27 @@
+
+2.17 Child Process Module
+1. What is the Child Process module?
+2. Why do we use child processes?
+3. What is a child process?
+4. What is the difference between a process and a thread?
+5. What is spawn()?
+6. What is exec()?
+7. What is execFile()?
+8. What is fork()?
+9. What is the difference between spawn() and exec()?
+10. What is the difference between exec() and execFile()?
+11. What is the difference between spawn() and fork()?
+12. What is IPC in child processes?
+13. How do you send messages to a child process?
+14. How do you receive messages from a child process?
+15. What is standard input?
+16. What is standard output?
+17. What is standard error?
+18. What is the stdio option?
+19. What happens when an exec() output exceeds maxBuffer?
+20. How do you handle child-process errors?
+21. How do you terminate a child process?
+22. What are the security risks of using exec()?
+23. When should you use spawn() instead of exec()?
+24. How do you execute a shell command safely?
+25. How can child processes improve application performance?

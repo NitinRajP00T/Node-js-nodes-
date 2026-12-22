@@ -1,0 +1,22 @@
+
+5.16 Rate Limiting and Throttling
+371. What is rate limiting?
+372. What is API throttling?
+373. What is the difference between rate limiting and throttling?
+374. Why is rate limiting important?
+375. What is a fixed-window rate limiter?
+376. What is a sliding-window rate limiter?
+377. What is a token-bucket algorithm?
+378. What is a leaky-bucket algorithm?
+379. What is the difference between token bucket and leaky bucket?
+380. How do you implement rate limiting using Redis?
+381. How do you rate-limit requests by IP address?
+382. How do you rate-limit requests by authenticated user?
+383. How do you rate-limit login attempts?
+384. How do you return HTTP 429 responses?
+385. What are Retry-After and RateLimit headers?
+386. How do you handle rate limits across multiple application instances?
+387. How do you prevent attackers from bypassing IP-based rate limiting?
+388. What is distributed rate limiting?
+389. How do you monitor rate-limit violations?
+390. How do you decide appropriate API rate limits?

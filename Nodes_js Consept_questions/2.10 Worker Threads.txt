@@ -1,0 +1,27 @@
+
+2.10 Worker Threads
+1. What are Worker Threads?
+2. Why were Worker Threads introduced?
+3. What is the worker_threads module?
+4. How do Worker Threads work internally?
+5. What is the main thread?
+6. What is a worker thread?
+7. Can Worker Threads execute JavaScript in parallel?
+8. What is Worker?
+9. What is parentPort?
+10. What is workerData?
+11. What is MessageChannel?
+12. What is MessagePort?
+13. How does message passing work between threads?
+14. What is structured cloning?
+15. What is SharedArrayBuffer?
+16. What is Atomics?
+17. What is the difference between shared memory and message passing?
+18. What is the purpose of worker.terminate()?
+19. What is a Worker Thread Pool?
+20. Why should you reuse Worker Threads instead of creating one for every task?
+21. When should you use Worker Threads?
+22. When should you avoid Worker Threads?
+23. How do you handle Worker Thread errors?
+24. How do you handle Worker Thread communication?
+25. How do you implement CPU-intensive operations using Worker Threads?

@@ -1,0 +1,42 @@
+
+11.6 Load Balancing, Scaling and High Availability
+Subtopics
+1. Vertical Scaling
+2. Horizontal Scaling
+3. Load Balancing
+4. Reverse Proxy
+5. Round Robin
+6. Least Connections
+7. IP Hash
+8. Layer 4 Load Balancing
+9. Layer 7 Load Balancing
+10. Stateless Services
+11. Sticky Sessions
+12. Auto Scaling
+13. Health Checks
+14. Failover
+15. High Availability
+16. Redundancy
+17. Fault Tolerance
+18. Disaster Recovery
+Interview Questions
+101. What is load balancing?
+102. What is the difference between vertical and horizontal scaling?
+103. What are common load balancing algorithms?
+104. What is Layer 4 load balancing?
+105. What is Layer 7 load balancing?
+106. What is the difference between Layer 4 and Layer 7 load balancing?
+107. Why is stateless architecture important?
+108. What are sticky sessions?
+109. What is auto scaling?
+110. What are health checks?
+111. What is failover?
+112. What is redundancy?
+113. What is high availability?
+114. What is fault tolerance?
+115. What is disaster recovery?
+116. How do you avoid a single point of failure?
+117. How do you scale a Node.js application?
+118. How do you manage sessions across multiple servers?
+119. How do you handle server failures?
+120. How would you design a highly available backend system?

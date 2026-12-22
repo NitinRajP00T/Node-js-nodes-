@@ -1,0 +1,38 @@
+12.1 Authentication Fundamentals
+Subtopics
+1. Introduction to Authentication
+2. Authentication vs Authorization
+3. User Authentication Flow
+4. Registration and Login Flow
+5. Password-Based Authentication
+6. Password Hashing
+7. Encryption vs Hashing
+8. Salt and Pepper
+9. bcrypt
+10. bcryptjs
+11. Argon2
+12. Password Verification
+13. Password Reset Flow
+14. Account Verification
+15. Multi-Factor Authentication
+Interview Questions
+1. What is authentication?
+2. What is authorization?
+3. What is the difference between authentication and authorization?
+4. How does user authentication work in a backend application?
+5. Explain the complete registration and login flow.
+6. Why should passwords never be stored in plain text?
+7. What is password hashing?
+8. What is the difference between hashing and encryption?
+9. What is salting in password hashing?
+10. What is pepper in password security?
+11. What is bcrypt?
+12. How does bcrypt work internally?
+13. What is the difference between bcrypt and bcryptjs?
+14. What is Argon2?
+15. What is the difference between bcrypt and Argon2?
+16. What is a salt round?
+17. How do you verify a hashed password?
+18. Why is password hashing a one-way process?
+19. How do you implement password reset functionality?
+20. What is multi-factor authentication?
